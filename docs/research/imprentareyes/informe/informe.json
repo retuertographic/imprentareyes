@@ -13,7 +13,7 @@
  "estados_portada": [
   "imprentareyes.es",
   "velocidad, textos y móvil",
-  "lista de presupuesto, WhatsApp y filtros"
+  "precio al momento, WhatsApp y filtros"
  ],
  "portada": {
   "escritorio": "assets/nov-inicio.jpg",
@@ -22,7 +22,7 @@
  },
  "resumen": {
   "titulo": "Tres estados de una misma web",
-  "intro": "La nueva versión <b>mantiene la imagen, los textos y los 38 productos</b>, los carga con mucho menos peso y cambia la compra con registro por un <b>presupuesto directo por WhatsApp o email</b>.",
+  "intro": "La nueva versión <b>mantiene la imagen, los textos y los 38 productos</b>, los carga con mucho menos peso y cambia la compra con registro por un <b>precio orientativo al momento y un pedido por WhatsApp o email</b>.",
   "actual": [
    "38 productos con carrito, registro y pago online.",
    "El catálogo descarga 16,97 MB de imágenes.",
@@ -36,14 +36,14 @@
    "0 incidencias de accesibilidad (axe-core)."
   ],
   "novedades": [
-   "Lista de presupuesto con varios productos.",
+   "Precio orientativo al momento en los 38 productos.",
+   "Lista de presupuesto con total de varios productos.",
    "Pedido por WhatsApp o email ya redactado.",
-   "Buscador con sugerencias y filtros por categoría.",
-   "Guía de archivos y 7 preguntas frecuentes."
+   "Buscador, filtros, guía de archivos y 7 preguntas."
   ],
   "kpis": [
    {
-    "valor": "−84 %",
+    "valor": "−83 %",
     "texto": "de peso al abrir la portada en escritorio"
    },
    {
@@ -52,7 +52,7 @@
    },
    {
     "valor": "38",
-    "texto": "productos que se configuran y se piden por WhatsApp",
+    "texto": "productos con precio orientativo al momento",
     "novedad": true
    },
    {
@@ -103,16 +103,16 @@
    "titulo": "Negocio: pedidos, contacto y móvil",
    "filas": [
     [
-     "Pedido",
-     "Carrito, registro y pago online",
+     "Precio y pedido",
+     "Precio en la ficha; carrito, registro y pago online",
      "Mismas opciones de producto, sin registro",
-     "Pedido por WhatsApp o email ya redactado"
+     "Precio orientativo al momento y pedido por WhatsApp o email"
     ],
     [
      "Varios productos",
      "En el carrito",
      "—",
-     "Lista de presupuesto que se guarda y se envía de una vez"
+     "Lista de presupuesto con total, que se envía de una vez"
     ],
     [
      "Encontrar un producto",
@@ -200,23 +200,23 @@
  ],
  "novedades": [
   {
-   "titulo": "Pedir presupuesto en un paso",
+   "titulo": "Precio al momento y pedido en un paso",
    "capturas": [
     {
      "img": "assets/nov-configurador.jpg",
      "url": "/folletos/díptico",
-     "texto": "<b>Configurador.</b> El resumen se actualiza al elegir medida, papel, tintas y entrega."
+     "texto": "<b>Precio al momento.</b> Cambia al elegir cantidad, medida, papel, tintas y acabados."
     },
     {
      "img": "assets/nov-lista.jpg",
      "url": "/lista-presupuesto",
-     "texto": "<b>Lista de presupuesto.</b> Varios productos en una sola solicitud."
+     "texto": "<b>Lista de presupuesto.</b> Suma varios productos en una sola solicitud."
     }
    ],
    "destacado": {
     "titulo": "Cómo llega un pedido.",
     "texto": "Al pulsar «Pedir por WhatsApp», el cliente envía un mensaje ya redactado:",
-    "mensaje": "Hola, Imprenta Reyes. Quiero presupuesto para este pedido: Díptico. Cantidad: 500. Medida: DIN A4. Papel: Estucado Brillo 115 g. Tintas cara: 4. Tintas dorso: 4. Entrega: Envío a Tenerife. Diseño: Envío mi propio PDF."
+    "mensaje": "Hola, Imprenta Reyes. Quiero presupuesto para este pedido: Díptico. Cantidad: 500. Medida: DIN A4. Papel: Estucado Brillo 115 g. Tintas cara: 4. Tintas dorso: 4. Entrega: Envío a Tenerife. Diseño: Envío mi propio PDF. Precio orientativo en la web: 214,98 €."
    }
   },
   {
@@ -250,7 +250,7 @@
     {
      "img": "assets/nov-movil.jpg",
      "url": "Inicio · móvil",
-     "texto": "<b>Barra fija.</b> Presupuesto, Llamar y WhatsApp siempre a mano."
+     "texto": "<b>Precio y barra fija.</b> El total se ve al configurar; Llamar y WhatsApp, a mano."
     },
     {
      "img": "assets/nov-movil-catalogo.jpg",

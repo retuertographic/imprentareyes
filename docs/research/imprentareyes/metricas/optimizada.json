@@ -1,16 +1,16 @@
 {
  "/es/inicio/ · desktop": {
-  "kb": 662,
+  "kb": 667,
   "requests": 85,
-  "ttfb": 48,
-  "lcp": 176,
+  "ttfb": 51,
+  "lcp": 216,
   "cls": 0,
   "types": {
    "Document": 14,
-   "Stylesheet": 9,
-   "Font": 88,
    "Image": 263,
-   "Script": 201,
+   "Font": 88,
+   "Stylesheet": 9,
+   "Script": 205,
    "Fetch": 87
   },
   "hosts": [
@@ -19,17 +19,17 @@
   "cookies": []
  },
  "/es/todos-los-productos/ · desktop": {
-  "kb": 502,
+  "kb": 507,
   "requests": 77,
-  "ttfb": 45,
-  "lcp": 232,
+  "ttfb": 46,
+  "lcp": 268,
   "cls": 0,
   "types": {
    "Document": 18,
    "Stylesheet": 9,
    "Font": 88,
    "Image": 134,
-   "Script": 201,
+   "Script": 205,
    "Fetch": 51
   },
   "hosts": [
@@ -38,17 +38,17 @@
   "cookies": []
  },
  "/es/folletos/folletos-plegados/diptico/ · desktop": {
-  "kb": 420,
+  "kb": 429,
   "requests": 59,
-  "ttfb": 152,
-  "lcp": 316,
+  "ttfb": 146,
+  "lcp": 324,
   "cls": 0,
   "types": {
-   "Document": 14,
+   "Document": 15,
+   "Font": 88,
    "Stylesheet": 9,
    "Image": 42,
-   "Font": 88,
-   "Script": 204,
+   "Script": 213,
    "Fetch": 62
   },
   "hosts": [
@@ -58,17 +58,17 @@
   "cookies": []
  },
  "/es/contacto/ · desktop": {
-  "kb": 402,
+  "kb": 406,
   "requests": 53,
-  "ttfb": 40,
-  "lcp": 152,
+  "ttfb": 47,
+  "lcp": 180,
   "cls": 0,
   "types": {
    "Document": 10,
    "Stylesheet": 9,
    "Font": 88,
+   "Script": 205,
    "Image": 21,
-   "Script": 201,
    "Fetch": 72
   },
   "hosts": [
@@ -77,17 +77,17 @@
   "cookies": []
  },
  "/es/inicio/ · mobile": {
-  "kb": 638,
+  "kb": 643,
   "requests": 63,
-  "ttfb": 171,
-  "lcp": 688,
+  "ttfb": 177,
+  "lcp": 760,
   "cls": 0,
   "types": {
    "Document": 14,
    "Stylesheet": 9,
    "Image": 272,
    "Font": 88,
-   "Script": 198,
+   "Script": 203,
    "Fetch": 57
   },
   "hosts": [
@@ -96,17 +96,17 @@
   "cookies": []
  },
  "/es/todos-los-productos/ · mobile": {
-  "kb": 496,
+  "kb": 501,
   "requests": 40,
   "ttfb": 171,
-  "lcp": 884,
+  "lcp": 940,
   "cls": 0,
   "types": {
    "Document": 18,
    "Stylesheet": 9,
    "Image": 163,
-   "Script": 198,
    "Font": 88,
+   "Script": 203,
    "Fetch": 19
   },
   "hosts": [
@@ -115,16 +115,16 @@
   "cookies": []
  },
  "/es/folletos/folletos-plegados/diptico/ · mobile": {
-  "kb": 374,
+  "kb": 383,
   "requests": 39,
-  "ttfb": 170,
-  "lcp": 648,
+  "ttfb": 173,
+  "lcp": 740,
   "cls": 0,
   "types": {
-   "Document": 14,
+   "Document": 15,
    "Stylesheet": 9,
    "Image": 23,
-   "Script": 202,
+   "Script": 210,
    "Font": 88,
    "Fetch": 37
   },
@@ -135,16 +135,16 @@
   "cookies": []
  },
  "/es/contacto/ · mobile": {
-  "kb": 309,
+  "kb": 313,
   "requests": 31,
-  "ttfb": 170,
-  "lcp": 552,
+  "ttfb": 171,
+  "lcp": 580,
   "cls": 0,
   "types": {
    "Document": 10,
    "Stylesheet": 9,
    "Image": 4,
-   "Script": 158,
+   "Script": 162,
    "Font": 88,
    "Fetch": 39
   },

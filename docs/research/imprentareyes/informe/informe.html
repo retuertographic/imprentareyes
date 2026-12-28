@@ -2,7 +2,7 @@
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Web actual, después de optimizar y novedades · Web Imprenta Reyes · Retuerto Graphic Design</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
 @page { size: A4; margin: 0; }
 :root { --acc:#0A0A0A; --acc-d:#0A0A0A; --ink:#0A0A0A; --ink2:#3F4247; --muted:#6B7079; --gray:#F3F3F4; --line:#E2E3E5; --orig:#B9BEC5; }
@@ -11,7 +11,7 @@ html, body { background: #e9eaec; }
 body { font-family: "Figtree", system-ui, sans-serif; color: var(--ink2); font-size: 9.6pt; line-height: 1.5; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 .page { position: relative; width: 210mm; height: 297mm; overflow: hidden; background: #fff; margin: 0 auto 10mm; page-break-after: always; break-after: page; }
 @media print { html, body { background: #fff; } .page { margin: 0; } }
-h1, h2, h3, h4, .kpi b { font-family: "Space Grotesk", sans-serif; color: var(--ink); font-weight: 600; }
+h1, h2, h3, h4, .kpi b { font-family: "Poppins", sans-serif; color: var(--ink); font-weight: 600; }
 b, strong { color: var(--ink); font-weight: 600; }
 .eyebrow { font-family: "Figtree", sans-serif; font-weight: 600; font-size: 8pt; letter-spacing: .14em; text-transform: uppercase; color: var(--acc-d); margin-bottom: 2.5mm; }
 .eyebrow.mt { margin-top: 9mm; }
@@ -24,7 +24,7 @@ h3 { font-size: 11pt; margin-bottom: 2mm; }
 .ph span { font-size: 8pt; color: var(--muted); letter-spacing: .02em; }
 .pc { position: absolute; top: 29mm; left: 18mm; right: 18mm; bottom: 20mm; }
 .pf { position: absolute; left: 18mm; right: 18mm; bottom: 8mm; display: flex; justify-content: space-between; align-items: center; border-top: .3mm solid var(--line); padding-top: 2.5mm; font-size: 7pt; color: var(--muted); }
-.pf b { font-family: "Space Grotesk"; font-size: 9pt; color: var(--ink); }
+.pf b { font-family: "Poppins"; font-size: 9pt; color: var(--ink); }
 /* cover */
 .cover-top { position: absolute; top: 18mm; left: 18mm; right: 18mm; display: flex; justify-content: space-between; align-items: flex-start; }
 .cover-logo { height: 15mm; }
@@ -45,7 +45,7 @@ h3 { font-size: 11pt; margin-bottom: 2mm; }
 .cover-bottom { position: absolute; left: 18mm; right: 18mm; bottom: 22mm; display: grid; grid-template-columns: 1fr 1fr; gap: 10mm; border-top: .3mm solid var(--line); padding-top: 6mm; }
 .cover-bottom small { display: block; font-size: 7.5pt; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin-bottom: 2.5mm; font-weight: 600; }
 .client-logo { height: 13mm; }
-.cover-bottom strong { display: block; font-family: "Space Grotesk"; font-size: 11pt; margin-bottom: 1mm; }
+.cover-bottom strong { display: block; font-family: "Poppins"; font-size: 11pt; margin-bottom: 1mm; }
 .cover-bottom span { font-size: 8.5pt; color: var(--ink2); line-height: 1.5; }
 .cover-band { position: absolute; left: 0; right: 0; bottom: 0; height: 9mm; background: var(--acc); }
 /* kpis */
@@ -110,10 +110,10 @@ table.cmp td.n::before { content: ""; position: absolute; left: 2.5mm; top: 3.4m
 /* steps */
 ol.steps { list-style: none; counter-reset: s; }
 ol.steps li { counter-increment: s; position: relative; padding: 0 0 3.2mm 11mm; }
-ol.steps li::before { content: counter(s); position: absolute; left: 0; top: -.4mm; width: 7mm; height: 7mm; border-radius: 50%; background: var(--acc); color: #fff; font-family: "Space Grotesk"; font-weight: 600; font-size: 9pt; display: flex; align-items: center; justify-content: center; }
+ol.steps li::before { content: counter(s); position: absolute; left: 0; top: -.4mm; width: 7mm; height: 7mm; border-radius: 50%; background: var(--acc); color: #fff; font-family: "Poppins"; font-weight: 600; font-size: 9pt; display: flex; align-items: center; justify-content: center; }
 .sign { position: absolute; left: 0; right: 0; bottom: 4mm; display: flex; align-items: center; gap: 6mm; background: var(--gray); padding: 5mm 6mm; border-left: 1.2mm solid var(--acc); }
 .sign img { height: 12mm; }
-.sign strong { display: block; font-family: "Space Grotesk"; font-size: 10.5pt; }
+.sign strong { display: block; font-family: "Poppins"; font-size: 10.5pt; }
 .sign span { display: block; font-size: 8.4pt; color: var(--ink2); }
 .shot-mob img { height: 100%; object-fit: cover; object-position: top; }
 .chart-row { height: 9.6mm; }
@@ -129,8 +129,8 @@ ol.steps li::before { content: counter(s); position: absolute; left: 0; top: -.4
 .cover h1 { font-size: 31pt; }
 .cover-states { position: absolute; top: 112mm; left: 18mm; right: 18mm; display: flex; align-items: stretch; gap: 3mm; }
 .cover-states .st { flex: 1; border-top: 1.2mm solid; padding: 2.5mm 3mm 0; }
-.cover-states .st i, .sh i, table.cmp3 thead i { display: inline-flex; align-items: center; justify-content: center; width: 5mm; height: 5mm; border-radius: 50%; color: #fff; font-style: normal; font-family: "Space Grotesk"; font-weight: 600; font-size: 7.5pt; margin-right: 1.8mm; vertical-align: middle; }
-.cover-states .st b { font-family: "Space Grotesk"; font-size: 10.5pt; }
+.cover-states .st i, .sh i, table.cmp3 thead i { display: inline-flex; align-items: center; justify-content: center; width: 5mm; height: 5mm; border-radius: 50%; color: #fff; font-style: normal; font-family: "Poppins"; font-weight: 600; font-size: 7.5pt; margin-right: 1.8mm; vertical-align: middle; }
+.cover-states .st b { font-family: "Poppins"; font-size: 10.5pt; }
 .cover-states .st span { display: block; font-size: 8pt; color: var(--muted); margin-top: .8mm; }
 .cover-states .arrow { align-self: center; font-size: 13pt; color: var(--muted); }
 .st.s1 { border-color: var(--s1); } .st.s1 i { background: var(--s1); }
@@ -143,7 +143,7 @@ ol.steps li::before { content: counter(s); position: absolute; left: 0; top: -.4
 .states3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin-bottom: 7mm; }
 .sc { border-top: 1.2mm solid; background: var(--gray); padding: 4mm 4mm 2mm; }
 .sc.s1 { border-color: var(--s1); } .sc.s2 { border-color: var(--s2); } .sc.s3 { border-color: var(--s3); background: var(--s3-soft); }
-.sh { font-family: "Space Grotesk"; font-weight: 600; font-size: 11pt; color: var(--ink); margin-bottom: 2.5mm; }
+.sh { font-family: "Poppins"; font-weight: 600; font-size: 11pt; color: var(--ink); margin-bottom: 2.5mm; }
 .sc.s1 .sh i { background: var(--s1); } .sc.s2 .sh i { background: var(--s2); } .sc.s3 .sh i { background: var(--s3); }
 .sc ul { list-style: none; }
 .sc li { font-size: 8.4pt; line-height: 1.42; padding-left: 3.5mm; position: relative; margin-bottom: 1.8mm; }
@@ -152,7 +152,7 @@ ol.steps li::before { content: counter(s); position: absolute; left: 0; top: -.4
 .kpi.k3 { border-top-color: var(--s3); }
 /* tabla de tres estados */
 table.cmp3 { font-size: 8.2pt; table-layout: fixed; }
-table.cmp3 thead th { text-align: left; vertical-align: bottom; padding: 0 2.2mm 2.2mm; border-bottom: .5mm solid var(--ink); font-family: "Space Grotesk"; font-size: 9.5pt; font-weight: 600; color: var(--ink); }
+table.cmp3 thead th { text-align: left; vertical-align: bottom; padding: 0 2.2mm 2.2mm; border-bottom: .5mm solid var(--ink); font-family: "Poppins"; font-size: 9.5pt; font-weight: 600; color: var(--ink); }
 table.cmp3 thead th:first-child { width: 22%; }
 table.cmp3 thead th small { display: block; font-family: "Figtree"; font-weight: 400; font-size: 7.3pt; color: var(--muted); margin-top: .6mm; padding-left: 6.8mm; }
 table.cmp3 thead th.s1 i { background: var(--s1); } table.cmp3 thead th.s2 i { background: var(--s2); } table.cmp3 thead th.s3 i { background: var(--s3); }
@@ -183,7 +183,7 @@ table.data.nov thead th { background: var(--s3); }
   <h1>De la web actual<br><span>a la nueva Imprenta Reyes</span></h1>
   <p class="lead">Tres estados en un mismo informe: cómo está hoy imprentareyes.es, cómo queda después de optimizarla y qué herramientas nuevas se han incorporado para pedir presupuesto.</p>
 </div>
-<div class="cover-states"><div class="st s1"><i>1</i><b>Web actual</b><span>imprentareyes.es</span></div><div class="arrow">→</div><div class="st s2"><i>2</i><b>Después de optimizar</b><span>velocidad, textos y móvil</span></div><div class="arrow">→</div><div class="st s3"><i>3</i><b>Novedades</b><span>lista de presupuesto, WhatsApp y filtros</span></div></div>
+<div class="cover-states"><div class="st s1"><i>1</i><b>Web actual</b><span>imprentareyes.es</span></div><div class="arrow">→</div><div class="st s2"><i>2</i><b>Después de optimizar</b><span>velocidad, textos y móvil</span></div><div class="arrow">→</div><div class="st s3"><i>3</i><b>Novedades</b><span>precio al momento, WhatsApp y filtros</span></div></div>
 <div class="cover-shots nov"><figure class="shot-desk"><div class="bar3"><i></i><i></i><i></i><span>Imprenta Reyes · /inicio</span></div><img src="assets/nov-inicio.jpg" alt="Web nueva en escritorio"></figure><figure class="shot-mob"><img src="assets/nov-m-producto.jpg" alt="Web nueva en móvil"></figure></div>
 <div class="cover-bottom">
   <div><small>Preparado para</small><img class="client-logo" src="assets/cliente-logo.png" alt="Imprenta Reyes"></div>
@@ -194,9 +194,9 @@ table.data.nov thead th { background: var(--s3); }
 <section class="page"><header class="ph"><img src="assets/rgd-logo.png" alt="Retuerto Graphic Design"><span>Web actual, optimización y novedades · Imprenta Reyes</span></header><div class="pc">
 <p class="eyebrow">01 · Resumen ejecutivo</p>
 <h2>Tres estados de una misma web</h2>
-<p class="intro">La nueva versión <b>mantiene la imagen, los textos y los 38 productos</b>, los carga con mucho menos peso y cambia la compra con registro por un <b>presupuesto directo por WhatsApp o email</b>.</p>
-<div class="states3"><div class="sc s1"><p class="sh"><i>1</i>Web actual</p><ul><li>38 productos con carrito, registro y pago online.</li><li>El catálogo descarga 16,97 MB de imágenes.</li><li>Ni el teléfono ni el email se pueden pulsar.</li><li>Erratas visibles en fichas de producto.</li></ul></div><div class="sc s2"><p class="sh"><i>2</i>Después de optimizar</p><ul><li>El catálogo baja a 0,14 MB de imágenes en escritorio.</li><li>Portada visible en 0,2 s en escritorio (antes, 1,7 s).</li><li>Descripción propia para buscadores en los 38 productos.</li><li>0 incidencias de accesibilidad (axe-core).</li></ul></div><div class="sc s3"><p class="sh"><i>3</i>Novedades</p><ul><li>Lista de presupuesto con varios productos.</li><li>Pedido por WhatsApp o email ya redactado.</li><li>Buscador con sugerencias y filtros por categoría.</li><li>Guía de archivos y 7 preguntas frecuentes.</li></ul></div></div>
-<div class="kpis"><div class="kpi"><b>−84 %</b><span>de peso al abrir la portada en escritorio</span></div><div class="kpi"><b>0,2 s</b><span>en mostrar la portada en escritorio; antes, 1,7 s</span></div><div class="kpi k3"><b>38</b><span>productos que se configuran y se piden por WhatsApp</span></div><div class="kpi k3"><b>0</b><span>incidencias de accesibilidad, también en lo nuevo</span></div></div>
+<p class="intro">La nueva versión <b>mantiene la imagen, los textos y los 38 productos</b>, los carga con mucho menos peso y cambia la compra con registro por un <b>precio orientativo al momento y un pedido por WhatsApp o email</b>.</p>
+<div class="states3"><div class="sc s1"><p class="sh"><i>1</i>Web actual</p><ul><li>38 productos con carrito, registro y pago online.</li><li>El catálogo descarga 16,97 MB de imágenes.</li><li>Ni el teléfono ni el email se pueden pulsar.</li><li>Erratas visibles en fichas de producto.</li></ul></div><div class="sc s2"><p class="sh"><i>2</i>Después de optimizar</p><ul><li>El catálogo baja a 0,14 MB de imágenes en escritorio.</li><li>Portada visible en 0,2 s en escritorio (antes, 1,7 s).</li><li>Descripción propia para buscadores en los 38 productos.</li><li>0 incidencias de accesibilidad (axe-core).</li></ul></div><div class="sc s3"><p class="sh"><i>3</i>Novedades</p><ul><li>Precio orientativo al momento en los 38 productos.</li><li>Lista de presupuesto con total de varios productos.</li><li>Pedido por WhatsApp o email ya redactado.</li><li>Buscador, filtros, guía de archivos y 7 preguntas.</li></ul></div></div>
+<div class="kpis"><div class="kpi"><b>−83 %</b><span>de peso al abrir la portada en escritorio</span></div><div class="kpi"><b>0,2 s</b><span>en mostrar la portada en escritorio; antes, 1,7 s</span></div><div class="kpi k3"><b>38</b><span>productos con precio orientativo al momento</span></div><div class="kpi k3"><b>0</b><span>incidencias de accesibilidad, también en lo nuevo</span></div></div>
 <p class="note">Mediciones con Chromium, diciembre de 2026. Velocidad: mediana de tres pases; móvil 390×844 con 4G y CPU ×4 más lenta. La web actual limita las visitas automáticas: su velocidad se midió en la portada en escritorio, y sus imágenes, accesibilidad y vista móvil, sobre una copia de sus páginas.</p>
 </div><footer class="pf"><span>Retuerto Graphic Design · Ricardo Retuerto Barrera | Spain-Germany | 0034 922 971 723 · 0049 30 31878629 · retuertographicdesign.com</span><b>02</b></footer></section>
 <section class="page"><header class="ph"><img src="assets/rgd-logo.png" alt="Retuerto Graphic Design"><span>Web actual, optimización y novedades · Imprenta Reyes</span></header><div class="pc">
@@ -215,8 +215,8 @@ table.data.nov thead th { background: var(--s3); }
 <p class="eyebrow">02 · Comparativa en tres estados</p>
 <h2>Negocio: pedidos, contacto y móvil</h2>
 <table class="cmp3"><thead><tr><th></th><th class="s1"><i>1</i>Web actual<small>imprentareyes.es hoy</small></th><th class="s2"><i>2</i>Después de optimizar<small>Lo mismo, hecho mejor</small></th><th class="s3"><i>3</i>Novedades<small>Lo que no existía</small></th></tr></thead><tbody>
-<tr><th>Pedido</th><td class="s1">Carrito, registro y pago online</td><td class="s2">Mismas opciones de producto, sin registro</td><td class="s3">Pedido por WhatsApp o email ya redactado</td></tr>
-<tr><th>Varios productos</th><td class="s1">En el carrito</td><td class="s2">—</td><td class="s3">Lista de presupuesto que se guarda y se envía de una vez</td></tr>
+<tr><th>Precio y pedido</th><td class="s1">Precio en la ficha; carrito, registro y pago online</td><td class="s2">Mismas opciones de producto, sin registro</td><td class="s3">Precio orientativo al momento y pedido por WhatsApp o email</td></tr>
+<tr><th>Varios productos</th><td class="s1">En el carrito</td><td class="s2">—</td><td class="s3">Lista de presupuesto con total, que se envía de una vez</td></tr>
 <tr><th>Encontrar un producto</th><td class="s1">Lista de 38 productos</td><td class="s2">Dos columnas en móvil: de 16.683 a 7.024 px de alto</td><td class="s3">Sugerencias al escribir y filtros con contador</td></tr>
 <tr><th>Teléfono y email</th><td class="s1">Texto sin enlace</td><td class="s2">Se pulsan para llamar o escribir</td><td class="s3">Barra fija en móvil: Presupuesto, Llamar y WhatsApp</td></tr>
 <tr><th>Dudas</th><td class="s1">1 pregunta frecuente</td><td class="s2">—</td><td class="s3">7 preguntas y guía para preparar archivos</td></tr>
@@ -229,10 +229,10 @@ table.data.nov thead th { background: var(--s3); }
 <p class="intro">El <b>LCP</b> mide cuánto tarda en verse el contenido principal; Google considera buena una experiencia con un LCP de 2,5 s o menos.</p>
 <div class="legend"><span><i class="sw o"></i>Web actual (imprentareyes.es)</span><span><i class="sw n"></i>Después de optimizar</span></div>
 <h4 class="chart-title">Contenido principal visible (LCP), en segundos · menos es mejor</h4><div class="chart"><div class="chart-plot"><div class="chart-grid"><span style="left:0.00%"><i>0 s</i></span><span style="left:16.67%"><i>0,5 s</i></span><span style="left:33.33%"><i>1 s</i></span><span style="left:50.00%"><i>1,5 s</i></span><span style="left:66.67%"><i>2 s</i></span><span style="left:83.33%"><i>2,5 s</i></span><span style="left:100.00%"><i>3 s</i></span></div><div class="chart-th" style="left:calc(38mm + (100% - 38mm) * 0.8333)"><b>Umbral Google 2,5 s</b></div>
-<div class="chart-row"><div class="chart-label"><strong>Inicio</strong> escritorio</div><div class="chart-bars"><div class="bar o" style="width:56.67%"></div><span class="val" style="left:56.67%">1,7 s</span><div class="bar n" style="width:5.87%"></div><span class="val n" style="left:5.87%">0,2 s</span></div></div>
+<div class="chart-row"><div class="chart-label"><strong>Inicio</strong> escritorio</div><div class="chart-bars"><div class="bar o" style="width:56.67%"></div><span class="val" style="left:56.67%">1,7 s</span><div class="bar n" style="width:7.20%"></div><span class="val n" style="left:7.20%">0,2 s</span></div></div>
 </div></div>
 <h4 class="chart-title">Peso total transferido por página, en MB · menos es mejor</h4><div class="chart"><div class="chart-plot"><div class="chart-grid"><span style="left:0.00%"><i>0 MB</i></span><span style="left:20.00%"><i>1 MB</i></span><span style="left:40.00%"><i>2 MB</i></span><span style="left:60.00%"><i>3 MB</i></span><span style="left:80.00%"><i>4 MB</i></span><span style="left:100.00%"><i>5 MB</i></span></div>
-<div class="chart-row"><div class="chart-label"><strong>Inicio</strong> escritorio</div><div class="chart-bars"><div class="bar o" style="width:82.68%"></div><span class="val" style="left:82.68%">4,13 MB</span><div class="bar n" style="width:13.56%"></div><span class="val n" style="left:13.56%">0,68 MB</span></div></div>
+<div class="chart-row"><div class="chart-label"><strong>Inicio</strong> escritorio</div><div class="chart-bars"><div class="bar o" style="width:82.68%"></div><span class="val" style="left:82.68%">4,13 MB</span><div class="bar n" style="width:13.66%"></div><span class="val n" style="left:13.66%">0,68 MB</span></div></div>
 </div></div>
 </div><footer class="pf"><span>Retuerto Graphic Design · Ricardo Retuerto Barrera | Spain-Germany | 0034 922 971 723 · 0049 30 31878629 · retuertographicdesign.com</span><b>05</b></footer></section>
 <section class="page"><header class="ph"><img src="assets/rgd-logo.png" alt="Retuerto Graphic Design"><span>Web actual, optimización y novedades · Imprenta Reyes</span></header><div class="pc">
@@ -240,7 +240,7 @@ table.data.nov thead th { background: var(--s3); }
 <h2>Datos completos</h2>
 <table class="data"><thead><tr><th>Página</th><th>Peso</th><th>Peticiones</th><th>LCP</th><th>Estabilidad (CLS)</th><th>Ahorro</th></tr></thead>
 <tbody>
-<tr><th>Inicio · escritorio</th><td>4,13 → <b>0,68 MB</b></td><td>113 → <b>85</b></td><td>1,7 → <b>0,2 s</b></td><td>0,00 → <b>0,00</b></td><td><b>−84 %</b></td></tr>
+<tr><th>Inicio · escritorio</th><td>4,13 → <b>0,68 MB</b></td><td>113 → <b>85</b></td><td>1,7 → <b>0,2 s</b></td><td>0,00 → <b>0,00</b></td><td><b>−83 %</b></td></tr>
 </tbody></table>
 <p class="tablenote">Web actual → después de optimizar. Mediana de tres pases. Umbrales de Google: LCP ≤ 2,5 s y CLS ≤ 0,1.</p>
 
@@ -253,9 +253,9 @@ table.data.nov thead th { background: var(--s3); }
 </div><footer class="pf"><span>Retuerto Graphic Design · Ricardo Retuerto Barrera | Spain-Germany | 0034 922 971 723 · 0049 30 31878629 · retuertographicdesign.com</span><b>07</b></footer></section>
 <section class="page"><header class="ph"><img src="assets/rgd-logo.png" alt="Retuerto Graphic Design"><span>Web actual, optimización y novedades · Imprenta Reyes</span></header><div class="pc">
 <p class="eyebrow">05 · Novedades</p>
-<h2>Pedir presupuesto en un paso</h2>
-<div class="shots2"><figure class="nshot "><div class="bar3"><i></i><i></i><i></i><span>/folletos/díptico</span></div><img src="assets/nov-configurador.jpg" alt="Configurador. El resumen se actualiza al elegir medida, papel, tintas y entrega."><figcaption><b>Configurador.</b> El resumen se actualiza al elegir medida, papel, tintas y entrega.</figcaption></figure><figure class="nshot "><div class="bar3"><i></i><i></i><i></i><span>/lista-presupuesto</span></div><img src="assets/nov-lista.jpg" alt="Lista de presupuesto. Varios productos en una sola solicitud."><figcaption><b>Lista de presupuesto.</b> Varios productos en una sola solicitud.</figcaption></figure></div>
-<div class="callout"><b>Cómo llega un pedido.</b> Al pulsar «Pedir por WhatsApp», el cliente envía un mensaje ya redactado:<span class="msg">Hola, Imprenta Reyes. Quiero presupuesto para este pedido: Díptico. Cantidad: 500. Medida: DIN A4. Papel: Estucado Brillo 115 g. Tintas cara: 4. Tintas dorso: 4. Entrega: Envío a Tenerife. Diseño: Envío mi propio PDF.</span></div>
+<h2>Precio al momento y pedido en un paso</h2>
+<div class="shots2"><figure class="nshot "><div class="bar3"><i></i><i></i><i></i><span>/folletos/díptico</span></div><img src="assets/nov-configurador.jpg" alt="Precio al momento. Cambia al elegir cantidad, medida, papel, tintas y acabados."><figcaption><b>Precio al momento.</b> Cambia al elegir cantidad, medida, papel, tintas y acabados.</figcaption></figure><figure class="nshot "><div class="bar3"><i></i><i></i><i></i><span>/lista-presupuesto</span></div><img src="assets/nov-lista.jpg" alt="Lista de presupuesto. Suma varios productos en una sola solicitud."><figcaption><b>Lista de presupuesto.</b> Suma varios productos en una sola solicitud.</figcaption></figure></div>
+<div class="callout"><b>Cómo llega un pedido.</b> Al pulsar «Pedir por WhatsApp», el cliente envía un mensaje ya redactado:<span class="msg">Hola, Imprenta Reyes. Quiero presupuesto para este pedido: Díptico. Cantidad: 500. Medida: DIN A4. Papel: Estucado Brillo 115 g. Tintas cara: 4. Tintas dorso: 4. Entrega: Envío a Tenerife. Diseño: Envío mi propio PDF. Precio orientativo en la web: 214,98 €.</span></div>
 </div><footer class="pf"><span>Retuerto Graphic Design · Ricardo Retuerto Barrera | Spain-Germany | 0034 922 971 723 · 0049 30 31878629 · retuertographicdesign.com</span><b>08</b></footer></section>
 <section class="page"><header class="ph"><img src="assets/rgd-logo.png" alt="Retuerto Graphic Design"><span>Web actual, optimización y novedades · Imprenta Reyes</span></header><div class="pc">
 <p class="eyebrow">05 · Novedades</p>
@@ -266,7 +266,7 @@ table.data.nov thead th { background: var(--s3); }
 <section class="page"><header class="ph"><img src="assets/rgd-logo.png" alt="Retuerto Graphic Design"><span>Web actual, optimización y novedades · Imprenta Reyes</span></header><div class="pc">
 <p class="eyebrow">05 · Novedades</p>
 <h2>Pensada para el móvil</h2>
-<div class="shots2"><figure class="nshot "><div class="bar3"><i></i><i></i><i></i><span>Inicio · móvil</span></div><img src="assets/nov-movil.jpg" alt="Barra fija. Presupuesto, Llamar y WhatsApp siempre a mano."><figcaption><b>Barra fija.</b> Presupuesto, Llamar y WhatsApp siempre a mano.</figcaption></figure><figure class="nshot "><div class="bar3"><i></i><i></i><i></i><span>Catálogo · móvil</span></div><img src="assets/nov-movil-catalogo.jpg" alt="Dos productos por fila. Con filtros que se deslizan con el dedo."><figcaption><b>Dos productos por fila.</b> Con filtros que se deslizan con el dedo.</figcaption></figure></div>
+<div class="shots2"><figure class="nshot "><div class="bar3"><i></i><i></i><i></i><span>Inicio · móvil</span></div><img src="assets/nov-movil.jpg" alt="Precio y barra fija. El total se ve al configurar; Llamar y WhatsApp, a mano."><figcaption><b>Precio y barra fija.</b> El total se ve al configurar; Llamar y WhatsApp, a mano.</figcaption></figure><figure class="nshot "><div class="bar3"><i></i><i></i><i></i><span>Catálogo · móvil</span></div><img src="assets/nov-movil-catalogo.jpg" alt="Dos productos por fila. Con filtros que se deslizan con el dedo."><figcaption><b>Dos productos por fila.</b> Con filtros que se deslizan con el dedo.</figcaption></figure></div>
 <div class="cols3 mt"><div><h3>Sin registro</h3><p>Se pide presupuesto sin crear una cuenta.</p></div><div><h3>Mismas direcciones</h3><p>Cada producto conserva la dirección que ya tenía.</p></div><div><h3>Horario en vivo</h3><p>La web indica si la imprenta está abierta.</p></div></div>
 <div class="sign"><img src="assets/rgd-logo.png" alt="Retuerto Graphic Design"><div><strong>Ricardo Retuerto Barrera</strong><span>Retuerto Graphic Design | Spain-Germany</span><span>0034 922 971 723 · 0049 30 31878629 · retuertographicdesign.com</span></div></div>
 </div><footer class="pf"><span>Retuerto Graphic Design · Ricardo Retuerto Barrera | Spain-Germany | 0034 922 971 723 · 0049 30 31878629 · retuertographicdesign.com</span><b>10</b></footer></section>

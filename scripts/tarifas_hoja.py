@@ -6,7 +6,7 @@ from openpyxl.worksheet.datavalidation import DataValidation
 import tarifas as T
 
 INK, GREY, ACCENT = "0A0A0A", "6B7280", "D9481C"
-EUR, PCT, NUM = '#,##0.00 "€"', '0.0%;-0.0%;0.0%', '#,##0.####'
+EUR, PCT, NUM = '#,##0.00 "€"', '0.0%;-0.0%;0.0%', "General"
 EDIT, REAL, HEAD, SOFT = (PatternFill("solid", fgColor=c) for c in ("FFF4C2", "DDF3E4", INK, "F2F2F2"))
 LINE = Border(bottom=Side(style="thin", color="DDDDDD"))
 IGIC = "Resumen!$C$4"
@@ -124,7 +124,7 @@ def product_tab(wb, p, t):
     # 2 · Coeficientes
     r = end + 2
     heading(ws, r, "2 · Precio inicial y coeficientes"); r += 1
-    header(ws, r, dict(A="Concepto", B="Valor", E="Qué significa")); r += 1
+    header(ws, r, dict(A="Concepto", B="Valor", C="", D="", E="Qué significa")); r += 1
     ref = {}
 
     def coef(key, label, value, fmt, note, fill=EDIT):
@@ -146,7 +146,7 @@ def product_tab(wb, p, t):
     # 3 · Cálculo
     r += 1
     heading(ws, r, "3 · Cálculo"); r += 1
-    header(ws, r, dict(A="Paso", B="Resultado", E="Fórmula")); r += 1
+    header(ws, r, dict(A="Paso", B="Resultado", C="", D="", E="Fórmula")); r += 1
     calc = {}
 
     def step(key, label, formula, fmt, note, **f):

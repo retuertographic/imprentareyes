@@ -1,0 +1,2895 @@
+[
+ {
+  "slug": "diptico",
+  "path": "/es/folletos/folletos-plegados/diptico/",
+  "category": "folletos",
+  "sub": "folletos-plegados",
+  "name": "Díptico",
+  "image": "/img/productos/diptico-product.jpg",
+  "images": [
+   "/img/productos/diptico-product.jpg"
+  ],
+  "short": "El díptico tiene cuatro caras, dos internas y dos externas: portada, página 1, página 2 y contraportada. Asimismo, el díptico puede ser horizontal o vertical.",
+  "infoHtml": "<p>En Imprenta Reyes, creamos dípticos que cuentan tu historia de manera memorable. ¿Qué ofrecemos?</p><ul><li><b>Diseño Persuasivo:</b> Dos paneles para transmitir tu mensaje con claridad y estilo.</li><li><b>Calidad Destacada:</b> Impresiones de alta resolución que resaltan tus detalles.</li><li><b>Personalización Total:</b> Formatos, papeles y acabados para reflejar tu identidad.</li></ul><p>Desde presentaciones empresariales hasta promociones especiales, nuestros dípticos capturan la atención y dejan una impresión duradera.</p><p>¿Listo para que tu mensaje se despliegue con elegancia? ¡Contáctanos y descubre cómo nuestros dípticos pueden potenciar tu impacto visual!</p>",
+  "deliveryHtml": "<p>Para envíos dentro de Tenerife no se aplicará coste de envío, es decir, son gratuitos. El plazo de entrega te lo indicamos en el presupuesto (plazos estimados no garantizados).</p><p>En cambio, las entregas con destino a las Islas conllevan un recargo que se calcula en base a la dirección, el artículo, su cantidad y peso. Este coste es una estimación inicial y podría aumentar dependiendo de las características específicas del pedido. De ser necesario un pago adicional al ya efectuado, se informará del mismo antes de iniciar la producción del pedido.</p>",
+  "quantity": {
+   "min": 100,
+   "max": 20000,
+   "step": 1,
+   "value": 100
+  },
+  "fields": [
+   {
+    "id": "d1951",
+    "label": "Medida",
+    "type": "select",
+    "options": [
+     "DIN A4",
+     "DIN A5",
+     "DIN A6",
+     "DIN A7",
+     "10x21cm",
+     "10,5x21cm",
+     "Personalizada"
+    ],
+    "value": "DIN A4"
+   },
+   {
+    "id": "d100",
+    "label": "Ancho",
+    "type": "number",
+    "value": "210",
+    "min": 1,
+    "unit": "mm",
+    "max": 2000,
+    "showIf": {
+     "id": "d1951",
+     "value": "Personalizada"
+    }
+   },
+   {
+    "id": "d101",
+    "label": "Largo",
+    "type": "number",
+    "value": "297",
+    "min": 1,
+    "unit": "mm",
+    "max": 2000,
+    "showIf": {
+     "id": "d1951",
+     "value": "Personalizada"
+    }
+   },
+   {
+    "id": "d103",
+    "label": "Papel",
+    "type": "select",
+    "options": [
+     "Estucado Brillo 90 g",
+     "Estucado Brillo 100 g",
+     "Estucado Brillo 115 g",
+     "Estucado Brillo 130 g",
+     "Estucado Brillo 150 g",
+     "Estucado Brillo 170 g",
+     "Estucado Brillo 200 g",
+     "Estucado Brillo 250 g",
+     "Estucado Brillo 300 g",
+     "Estucado Brillo 350 g",
+     "Estucado Mate 90 g",
+     "Estucado Mate 100 g",
+     "Estucado Mate 115 g",
+     "Estucado Mate 130 g",
+     "Estucado Mate 150 g",
+     "Estucado Mate 170 g",
+     "Estucado Mate 200 g",
+     "Estucado Mate 250 g",
+     "Estucado Mate 300 g",
+     "Estucado Mate 350 g"
+    ],
+    "value": "Estucado Brillo 115 g"
+   },
+   {
+    "id": "d114",
+    "label": "Tintas cara",
+    "type": "number",
+    "value": "4",
+    "min": 1,
+    "max": 4,
+    "step": 1
+   },
+   {
+    "id": "d115",
+    "label": "Tintas dorso",
+    "type": "number",
+    "value": "4",
+    "min": 1,
+    "max": 4,
+    "step": 1
+   }
+  ],
+  "delivery": true
+ },
+ {
+  "slug": "triptico",
+  "path": "/es/folletos/folletos-plegados/triptico/",
+  "category": "folletos",
+  "sub": "folletos-plegados",
+  "name": "Tríptico",
+  "image": "/img/productos/Triptico.jpg",
+  "images": [
+   "/img/productos/Triptico.jpg"
+  ],
+  "short": "Los trípticos están compuestos de 6 caras y dos pliegues y puede tener orientación vertical u horizontal.",
+  "infoHtml": "<p>En Imprenta Reyes, creamos trípticos que dan vida a tu historia en tres paneles cautivadores. ¿Qué te ofrecemos?</p><ul><li><b>Narrativa Visual:</b> Tres secciones para contar tu historia o presentar tus servicios de manera atractiva.</li><li><b>Calidad Premium:</b> Impresiones de alta resolución que resaltan tus detalles visuales.</li><li><b>Versatilidad Impactante:</b> Formatos, papeles y acabados para reflejar la identidad de tu marca.</li></ul><p>Desde presentaciones corporativas hasta promociones detalladas, nuestros trípticos son una herramienta efectiva para dejar una impresión duradera.</p><p>¿Listo para que tu mensaje se despliegue con impacto? ¡Contáctanos y descubre cómo nuestros trípticos pueden potenciar tu comunicación visual!</p>",
+  "deliveryHtml": "<p>Para envíos dentro de Tenerife no se aplicará coste de envío, es decir, son gratuitos. El plazo de entrega te lo indicamos en el presupuesto (plazos estimados no garantizados).</p><p>En cambio, las entregas con destino a las Islas conllevan un recargo que se calcula en base a la dirección, el artículo, su cantidad y peso. Este coste es una estimación inicial y podría aumentar dependiendo de las características específicas del pedido. De ser necesario un pago adicional al ya efectuado, se informará del mismo antes de iniciar la producción del pedido.</p>",
+  "quantity": {
+   "min": 100,
+   "max": 20000,
+   "step": 1,
+   "value": 100
+  },
+  "fields": [
+   {
+    "id": "d1952",
+    "label": "Medida",
+    "type": "select",
+    "options": [
+     "DIN A4",
+     "DIN A5",
+     "DIN A6",
+     "DIN A7",
+     "10x21cm",
+     "1/3 A3 14x29,7cm",
+     "Personalizada"
+    ],
+    "value": "10x21cm"
+   },
+   {
+    "id": "d127",
+    "label": "Ancho",
+    "type": "number",
+    "value": "100",
+    "min": 1,
+    "unit": "mm",
+    "max": 2000,
+    "showIf": {
+     "id": "d1952",
+     "value": "Personalizada"
+    }
+   },
+   {
+    "id": "d128",
+    "label": "Largo",
+    "type": "number",
+    "value": "210",
+    "min": 1,
+    "unit": "mm",
+    "max": 2000,
+    "showIf": {
+     "id": "d1952",
+     "value": "Personalizada"
+    }
+   },
+   {
+    "id": "d130",
+    "label": "Papel",
+    "type": "select",
+    "options": [
+     "Estucado Brillo 90 g",
+     "Estucado Brillo 100 g",
+     "Estucado Brillo 115 g",
+     "Estucado Brillo 130 g",
+     "Estucado Brillo 150 g",
+     "Estucado Brillo 170 g",
+     "Estucado Brillo 200 g",
+     "Estucado Brillo 250 g",
+     "Estucado Brillo 300 g",
+     "Estucado Brillo 350 g",
+     "Estucado Mate 90 g",
+     "Estucado Mate 100 g",
+     "Estucado Mate 115 g",
+     "Estucado Mate 130 g",
+     "Estucado Mate 150 g",
+     "Estucado Mate 170 g",
+     "Estucado Mate 200 g",
+     "Estucado Mate 250 g",
+     "Estucado Mate 300 g",
+     "Estucado Mate 350 g"
+    ],
+    "value": "Estucado Brillo 130 g"
+   },
+   {
+    "id": "d140",
+    "label": "Tintas cara",
+    "type": "number",
+    "value": "4",
+    "min": 1,
+    "max": 4,
+    "step": 1
+   },
+   {
+    "id": "d141",
+    "label": "Tintas dorso",
+    "type": "number",
+    "value": "1",
+    "min": 1,
+    "max": 4,
+    "step": 1
+   }
+  ],
+  "delivery": true
+ },
+ {
+  "slug": "carpetas-con-solapa",
+  "path": "/es/oficina/carpetas/carpetas-con-solapa/",
+  "category": "oficina",
+  "sub": "carpetas",
+  "name": "Carpetas con solapa",
+  "image": "/img/productos/Carpeta-solapa.jpg",
+  "images": [
+   "/img/productos/Carpeta-solapa.jpg"
+  ],
+  "short": "Las carpetas troqueladas con solapa son un elemento que tiene la función de guardar documentos. Estas carpetas se suelen utilizar principalmente a nivel empresarial.",
+  "infoHtml": "<p>¡Organiza tus documentos con estilo y profesionalismo con nuestras carpetas! En Imprenta Reyes, te ofrecemos la oportunidad de crear carpetas únicas que reflejen tu estilo y marca personal.</p><ul><li><b>Adaptación a tus necesidades:</b> Con una variedad de tamaños, tipos de cierre y opciones de bolsillos internos, puedes adaptarlas a tus necesidades específicas.</li><li><b>Opciones de personalización:</b> Te ofrecemos la libertad de personalizar cada aspecto: desde el diseño de la cubierta hasta la inclusión de tu logotipo, información de contacto o mensaje promocional.</li></ul><p>Perfectas para presentaciones profesionales, eventos, kits informativos o como regalos corporativos, nuestras carpetas personalizadas son una herramienta poderosa para impresionar a clientes, socios o asistentes.</p><p>¿Listo para destacarte en cualquier entorno? ¡Contáctanos y descubre cómo nuestras carpetas personalizadas pueden elevar la presentación y la percepción de tu marca o proyecto!</p>",
+  "deliveryHtml": "<p>Para envíos dentro de Tenerife no se aplicará coste de envío, es decir, son gratuitos. El plazo de entrega te lo indicamos en el presupuesto (plazos estimados no garantizados).</p><p>En cambio, las entregas con destino a las Islas conllevan un recargo que se calcula en base a la dirección, el artículo, su cantidad y peso. Este coste es una estimación inicial y podría aumentar dependiendo de las características específicas del pedido. De ser necesario un pago adicional al ya efectuado, se informará del mismo antes de iniciar la producción del pedido.</p>",
+  "quantity": {
+   "min": 100,
+   "max": 5000,
+   "step": 1,
+   "value": 100
+  },
+  "fields": [
+   {
+    "id": "d151",
+    "label": "Ancho",
+    "type": "number",
+    "value": "639",
+    "min": 1,
+    "unit": "mm",
+    "max": 2000
+   },
+   {
+    "id": "d152",
+    "label": "Largo",
+    "type": "number",
+    "value": "332",
+    "min": 1,
+    "unit": "mm",
+    "max": 2000
+   },
+   {
+    "id": "d154",
+    "label": "Papel",
+    "type": "select",
+    "options": [
+     "Estucado Brillo 170 g",
+     "Estucado Brillo 200 g",
+     "Estucado Brillo 250 g",
+     "Estucado Brillo 300 g",
+     "Estucado Brillo 350 g",
+     "Estucado Mate 170 g",
+     "Estucado Mate 200 g",
+     "Estucado Mate 250 g",
+     "Estucado Mate 300 g",
+     "Estucado Mate 350 g"
+    ],
+    "value": "Estucado Mate 300 g"
+   },
+   {
+    "id": "d164",
+    "label": "Tintas cara",
+    "type": "number",
+    "value": "4",
+    "min": 1,
+    "max": 4,
+    "step": 1
+   },
+   {
+    "id": "d165",
+    "label": "Tintas dorso (0 = solo cara)",
+    "type": "number",
+    "value": "0",
+    "min": 0,
+    "max": 4,
+    "step": 1
+   },
+   {
+    "id": "d169",
+    "label": "Plastificado",
+    "type": "select",
+    "options": [
+     "Sí",
+     "No"
+    ],
+    "value": "Sí"
+   },
+   {
+    "id": "d170",
+    "label": "Acabado del plastificado",
+    "type": "select",
+    "options": [
+     "Laminado Brillante",
+     "Laminado Mate"
+    ],
+    "value": "Laminado Mate",
+    "showIf": {
+     "id": "d169",
+     "value": "Sí"
+    }
+   },
+   {
+    "id": "d171",
+    "label": "Caras plastificadas",
+    "type": "select",
+    "options": [
+     "Cara",
+     "Cara/Dorso"
+    ],
+    "value": "Cara",
+    "showIf": {
+     "id": "d169",
+     "value": "Sí"
+    }
+   }
+  ],
+  "delivery": true
+ },
+ {
+  "slug": "abanico",
+  "path": "/es/folletos/folletos-sin-plegar/abanico/",
+  "category": "folletos",
+  "sub": "folletos-sin-plegar",
+  "name": "Abanico",
+  "image": "/img/productos/ABANICOS.png",
+  "images": [
+   "/img/productos/ABANICOS.png"
+  ],
+  "short": "Abanicos personalizados impresos en papel de alto gramaje de 350 gramos, troquelados en forma de abanico con bordes lisos.",
+  "infoHtml": "<p>¡Haz que tus eventos sean frescos y elegantes con nuestros abanicos de alta calidad! En Imprenta Reyes, te ofrecemos la oportunidad de añadir frescura a tus eventos con abanicos únicos y funcionales.</p><ul><li><b>Calidad y practicidad:</b> Empleamos materiales duraderos que aseguran un uso cómodo y una presentación impecable, además de ofrecer una agradable sensación de frescura.</li><li><b>Personalización:</b> Ofrecemos abanicos que se adaptan perfectamente a la temática de tu evento, ya sea una boda, una fiesta al aire libre o cualquier ocasión especial. Personalizamos cada detalle.</li></ul><p>Perfectos como obsequios, para decorar mesas o como accesorios durante el evento, nuestros abanicos de papel personalizados son una opción encantadora y práctica.</p><p>¿Listo para transmitir tus mensajes de una manera única y especial? ¡Contáctanos y descubre cómo nuestros abanicos de papel personalizados pueden ser el detalle ideal para refrescar y destacar en tus eventos!</p>",
+  "deliveryHtml": "<p>Para envíos dentro de Tenerife no se aplicará coste de envío, es decir, son gratuitos. El plazo de entrega te lo indicamos en el presupuesto (plazos estimados no garantizados).</p><p>En cambio, las entregas con destino a las Islas conllevan un recargo que se calcula en base a la dirección, el artículo, su cantidad y peso. Este coste es una estimación inicial y podría aumentar dependiendo de las características específicas del pedido. De ser necesario un pago adicional al ya efectuado, se informará del mismo antes de iniciar la producción del pedido.</p>",
+  "quantity": {
+   "min": 100,
+   "max": 20000,
+   "step": 1,
+   "value": 100
+  },
+  "fields": [
+   {
+    "id": "d225",
+    "label": "Ancho",
+    "type": "number",
+    "value": "325",
+    "min": 1,
+    "unit": "mm",
+    "max": 2000
+   },
+   {
+    "id": "d226",
+    "label": "Largo",
+    "type": "number",
+    "value": "197",
+    "min": 1,
+    "unit": "mm",
+    "max": 2000
+   },
+   {
+    "id": "d231",
+    "label": "Papel",
+    "type": "select",
+    "options": [
+     "Estucado Brillo 350 g",
+     "Estucado Mate 350 g"
+    ],
+    "value": "Estucado Mate 350 g"
+   },
+   {
+    "id": "d235",
+    "label": "Tintas cara",
+    "type": "number",
+    "value": "4",
+    "min": 1,
+    "max": 4,
+    "step": 1
+   },
+   {
+    "id": "d236",
+    "label": "Tintas dorso (0 = solo cara)",
+    "type": "number",
+    "value": "4",
+    "min": 0,
+    "max": 4,
+    "step": 1
+   },
+   {
+    "id": "d238",
+    "label": "Plastificado",
+    "type": "select",
+    "options": [
+     "Sí",
+     "No"
+    ],
+    "value": "Sí"
+   },
+   {
+    "id": "d239",
+    "label": "Acabado del plastificado",
+    "type": "select",
+    "options": [
+     "Laminado Brillante",
+     "Laminado Mate"
+    ],
+    "value": "Laminado Mate",
+    "showIf": {
+     "id": "d238",
+     "value": "Sí"
+    }
+   },
+   {
+    "id": "d240",
+    "label": "Caras plastificadas",
+    "type": "select",
+    "options": [
+     "Cara",
+     "Cara/Dorso"
+    ],
+    "value": "Cara/Dorso",
+    "showIf": {
+     "id": "d238",
+     "value": "Sí"
+    }
+   }
+  ],
+  "delivery": true
+ },
+ {
+  "slug": "carpetas-dipticas",
+  "path": "/es/oficina/carpetas/carpetas-dipticas/",
+  "category": "oficina",
+  "sub": "carpetas",
+  "name": "Carpetas Dípticas",
+  "image": "/img/productos/Carpeta-diptico.jpg",
+  "images": [
+   "/img/productos/Carpeta-diptico.jpg"
+  ],
+  "short": "Las subcarpetas son un tipo de carpeta corporativa que consiste en una hoja de cartulina doblada por la mitad cuya misión es contener hojas de papel, normalmente presupuestos o información comercial.",
+  "infoHtml": "<p>¡Organiza tus documentos con estilo y profesionalismo con nuestras carpetas! En Imprenta Reyes, te ofrecemos la oportunidad de crear carpetas únicas que reflejen tu estilo y marca personal.</p><ul><li><b>Adaptación a tus necesidades:</b> Con una variedad de tamaños, tipos de cierre y opciones de bolsillos internos, puedes adaptarlas a tus necesidades específicas.</li><li><b>Opciones de personalización:</b> Te ofrecemos la libertad de personalizar cada aspecto: desde el diseño de la cubierta hasta la inclusión de tu logotipo, información de contacto o mensaje promocional.</li></ul><p>Perfectas para presentaciones profesionales, eventos, kits informativos o como regalos corporativos, nuestras carpetas personalizadas son una herramienta poderosa para impresionar a clientes, socios o asistentes.</p><p>¿Listo para destacarte en cualquier entorno? ¡Contáctanos y descubre cómo nuestras carpetas personalizadas pueden elevar la presentación y la percepción de tu marca o proyecto!</p>",
+  "deliveryHtml": "<p>Para envíos dentro de Tenerife no se aplicará coste de envío, es decir, son gratuitos. El plazo de entrega te lo indicamos en el presupuesto (plazos estimados no garantizados).</p><p>En cambio, las entregas con destino a las Islas conllevan un recargo que se calcula en base a la dirección, el artículo, su cantidad y peso. Este coste es una estimación inicial y podría aumentar dependiendo de las características específicas del pedido. De ser necesario un pago adicional al ya efectuado, se informará del mismo antes de iniciar la producción del pedido.</p>",
+  "quantity": {
+   "min": 100,
+   "max": null,
+   "step": 1,
+   "value": 100
+  },
+  "fields": [
+   {
+    "id": "d285",
+    "label": "Ancho",
+    "type": "number",
+    "value": "220",
+    "min": 1,
+    "unit": "mm"
+   },
+   {
+    "id": "d286",
+    "label": "Largo",
+    "type": "number",
+    "value": "320",
+    "min": 1,
+    "unit": "mm"
+   },
+   {
+    "id": "d259",
+    "label": "Papel",
+    "type": "select",
+    "options": [
+     "Estucado Brillo 170 g",
+     "Estucado Brillo 200 g",
+     "Estucado Brillo 250 g",
+     "Estucado Brillo 300 g",
+     "Estucado Brillo 350 g",
+     "Estucado Mate 170 g",
+     "Estucado Mate 200 g",
+     "Estucado Mate 250 g",
+     "Estucado Mate 300 g",
+     "Estucado Mate 350 g"
+    ],
+    "value": "Estucado Mate 300 g"
+   },
+   {
+    "id": "d264",
+    "label": "Tintas cara",
+    "type": "number",
+    "value": "4",
+    "min": 1,
+    "max": 4,
+    "step": 1
+   },
+   {
+    "id": "d265",
+    "label": "Tintas dorso (0 = solo cara)",
+    "type": "number",
+    "value": "0",
+    "min": 0,
+    "max": 4,
+    "step": 1
+   },
+   {
+    "id": "d267",
+    "label": "Plastificado",
+    "type": "select",
+    "options": [
+     "Sí",
+     "No"
+    ],
+    "value": "Sí"
+   },
+   {
+    "id": "d268",
+    "label": "Acabado del plastificado",
+    "type": "select",
+    "options": [
+     "Laminado Brillante",
+     "Laminado Mate"
+    ],
+    "value": "Laminado Mate",
+    "showIf": {
+     "id": "d267",
+     "value": "Sí"
+    }
+   },
+   {
+    "id": "d269",
+    "label": "Caras plastificadas",
+    "type": "select",
+    "options": [
+     "Cara",
+     "Cara/Dorso"
+    ],
+    "value": "Cara",
+    "showIf": {
+     "id": "d267",
+     "value": "Sí"
+    }
+   }
+  ],
+  "delivery": true
+ },
+ {
+  "slug": "salva-manteles",
+  "path": "/es/salvamanteles-y-posavasos/menaje/salva-manteles/",
+  "category": "salvamanteles-y-posavasos",
+  "sub": "menaje",
+  "name": "Salva Manteles",
+  "image": "/img/productos/Salvamanteles.jpg",
+  "images": [
+   "/img/productos/Salvamanteles.jpg"
+  ],
+  "short": "Papel destinado a ponerse debajo de las piezas del servicio de mesa para evitar que se manche el mantel.",
+  "infoHtml": "<p>¡Realza tu presentación con nuestros manteles personalizados! En Imprenta Reyes, te ofrecemos la oportunidad de añadir un toque distintivo a tus mesas con manteles prácticos y personalizados.</p><ul><li><b>Prácticos y versátiles:</b> Utilizamos papel resistente y de calidad que garantiza una presentación impecable y funcionalidad durante el evento, manteniendo la fidelidad de los colores y diseños.</li><li><b>Personalización:</b> Ofrecemos manteles que se adaptan perfectamente a la temática de tu evento, promoción o celebración especial. Personalizamos cada detalle: desde el diseño hasta el tamaño y acabado.</li></ul><p>Perfectos para restaurantes, eventos corporativos, catering o fiestas, nuestros manteles de papel personalizados ofrecen una presentación profesional y personalizada.</p><p>¿Listo para reflejar la imagen visual de tu establecimiento o marca? ¡Contáctanos y descubre cómo nuestros manteles de papel personalizados pueden ser la solución perfecta para resaltar la identidad de tu marca o evento de manera práctica y atractiva!</p>",
+  "deliveryHtml": "<p>Para envíos dentro de Tenerife no se aplicará coste de envío, es decir, son gratuitos. El plazo de entrega te lo indicamos en el presupuesto (plazos estimados no garantizados).</p><p>En cambio, las entregas con destino a las Islas conllevan un recargo que se calcula en base a la dirección, el artículo, su cantidad y peso. Este coste es una estimación inicial y podría aumentar dependiendo de las características específicas del pedido. De ser necesario un pago adicional al ya efectuado, se informará del mismo antes de iniciar la producción del pedido.</p>",
+  "quantity": {
+   "min": 100,
+   "max": null,
+   "step": 1,
+   "value": 100
+  },
+  "fields": [
+   {
+    "id": "d292",
+    "label": "Ancho",
+    "type": "number",
+    "value": "420",
+    "min": 1,
+    "unit": "mm"
+   },
+   {
+    "id": "d293",
+    "label": "Largo",
+    "type": "number",
+    "value": "297",
+    "min": 1,
+    "unit": "mm"
+   },
+   {
+    "id": "d298",
+    "label": "Papel",
+    "type": "select",
+    "options": [
+     "Offset de 80 g"
+    ],
+    "value": "Offset de 80 g"
+   },
+   {
+    "id": "d302",
+    "label": "Tintas cara",
+    "type": "number",
+    "value": "4",
+    "min": 1,
+    "max": 4,
+    "step": 1
+   }
+  ],
+  "delivery": true
+ },
+ {
+  "slug": "postales",
+  "path": "/es/folletos/folletos-sin-plegar/postales/",
+  "category": "folletos",
+  "sub": "folletos-sin-plegar",
+  "name": "Postales",
+  "image": "/img/productos/Postal.jpg",
+  "images": [
+   "/img/productos/Postal.jpg"
+  ],
+  "short": "Postal, es una pieza rectangular de cartulina, preparada para escribir y enviar por el correo tradicional, sin necesidad de usar un sobre.",
+  "infoHtml": "<p>Postal, es una pieza rectangular de cartulina, preparada para escribir y enviar por el correo tradicional, sin necesidad de usar un sobre.</p>",
+  "deliveryHtml": "<p>Para envíos dentro de Tenerife no se aplicará coste de envío, es decir, son gratuitos. El plazo de entrega te lo indicamos en el presupuesto (plazos estimados no garantizados).</p><p>En cambio, las entregas con destino a las Islas conllevan un recargo que se calcula en base a la dirección, el artículo, su cantidad y peso. Este coste es una estimación inicial y podría aumentar dependiendo de las características específicas del pedido. De ser necesario un pago adicional al ya efectuado, se informará del mismo antes de iniciar la producción del pedido.</p>",
+  "quantity": {
+   "min": 100,
+   "max": null,
+   "step": 1,
+   "value": 100
+  },
+  "fields": [
+   {
+    "id": "d316",
+    "label": "Ancho",
+    "type": "number",
+    "value": "100",
+    "min": 1,
+    "unit": "mm"
+   },
+   {
+    "id": "d317",
+    "label": "Largo",
+    "type": "number",
+    "value": "150",
+    "min": 1,
+    "unit": "mm"
+   },
+   {
+    "id": "d322",
+    "label": "Papel",
+    "type": "select",
+    "options": [
+     "Estucado Brillo 350 g",
+     "Estucado Mate 350 g"
+    ],
+    "value": "Estucado Mate 350 g"
+   },
+   {
+    "id": "d329",
+    "label": "Plastificado",
+    "type": "select",
+    "options": [
+     "Sí",
+     "No"
+    ],
+    "value": "Sí"
+   },
+   {
+    "id": "d330",
+    "label": "Acabado del plastificado",
+    "type": "select",
+    "options": [
+     "Laminado Brillante",
+     "Laminado Mate"
+    ],
+    "value": "Laminado Mate",
+    "showIf": {
+     "id": "d329",
+     "value": "Sí"
+    }
+   },
+   {
+    "id": "d331",
+    "label": "Caras plastificadas",
+    "type": "select",
+    "options": [
+     "Cara",
+     "Cara/Dorso"
+    ],
+    "value": "Cara",
+    "showIf": {
+     "id": "d329",
+     "value": "Sí"
+    }
+   }
+  ],
+  "delivery": true
+ },
+ {
+  "slug": "pegatinas",
+  "path": "/es/adhesivos/adhesivos/pegatinas/",
+  "category": "adhesivos",
+  "sub": "adhesivos",
+  "name": "Pegatinas",
+  "image": "/img/productos/Pegatinas.jpg",
+  "images": [
+   "/img/productos/Pegatinas.jpg"
+  ],
+  "short": "Adhesivo pequeño que lleva impreso un texto o una imagen.",
+  "infoHtml": "<p>¡Expresa tu creatividad con nuestras pegatinas personalizadas de alta calidad! En Imprenta Reyes, te ofrecemos la oportunidad de crear pegatinas únicas y llamativas para promocionar tu marca, eventos o simplemente para divertirte.</p><ul><li><b>Diversidad de formas y tamaños:</b> Desde formas rectangulares, circulares o con esquinas redondeadas a pegatinas con el contorno que pueda tener tu logo o imagen a elección.</li><li><b>Calidad de impresión:</b> Garantizamos que cada detalle de tu diseño se reproduzca con nitidez y viveza.</li></ul><p>Ideales para ser utilizadas en campañas de marketing, empaques de productos, regalos promocionales o simplemente para decorar, nuestras pegatinas personalizadas son una herramienta versátil para transmitir tu mensaje.</p><p>¿Listo para aumentar la visibilidad de tu marca o mensaje de manera única? ¡Contáctanos y descubre cómo nuestras pegatinas pueden ser la herramienta perfecta para promocionar tu marca o añadir un toque de diversión y personalidad a tus proyectos!</p>",
+  "deliveryHtml": "<p>Para envíos dentro de Tenerife no se aplicará coste de envío, es decir, son gratuitos. El plazo de entrega te lo indicamos en el presupuesto (plazos estimados no garantizados).</p><p>En cambio, las entregas con destino a las Islas conllevan un recargo que se calcula en base a la dirección, el artículo, su cantidad y peso. Este coste es una estimación inicial y podría aumentar dependiendo de las características específicas del pedido. De ser necesario un pago adicional al ya efectuado, se informará del mismo antes de iniciar la producción del pedido.</p>",
+  "quantity": {
+   "min": 100,
+   "max": 20000,
+   "step": 1,
+   "value": 100
+  },
+  "fields": [
+   {
+    "id": "d822",
+    "label": "Ancho",
+    "type": "number",
+    "value": "40",
+    "min": 1,
+    "unit": "mm",
+    "max": 2000
+   },
+   {
+    "id": "d823",
+    "label": "Largo",
+    "type": "number",
+    "value": "50",
+    "min": 1,
+    "unit": "mm",
+    "max": 2000
+   },
+   {
+    "id": "d824",
+    "label": "Papel",
+    "type": "select",
+    "options": [
+     "Adhesivo brillo de 80 g",
+     "Adhesivo mate de 80 g"
+    ],
+    "value": "Adhesivo brillo de 80 g"
+   },
+   {
+    "id": "d832",
+    "label": "Tintas cara",
+    "type": "number",
+    "value": "4",
+    "min": 1,
+    "max": 4,
+    "step": 1
+   }
+  ],
+  "delivery": true
+ },
+ {
+  "slug": "pegatinas-troqueladas",
+  "path": "/es/adhesivos/adhesivos-troquelados/pegatinas-troqueladas/",
+  "category": "adhesivos",
+  "sub": "adhesivos-troquelados",
+  "name": "Pegatinas Troqueladas",
+  "image": "/img/productos/Pegatina-troquelada-reyes.jpg",
+  "images": [
+   "/img/productos/Pegatina-troquelada-reyes.jpg"
+  ],
+  "short": "Adhesivo pequeño que lleva impreso un texto o una imagen, con formas irregulares.",
+  "infoHtml": "<p>¡Expresa tu creatividad con nuestras pegatinas personalizadas de alta calidad! En Imprenta Reyes, te ofrecemos la oportunidad de crear pegatinas únicas y llamativas para promocionar tu marca, eventos o simplemente para divertirte.</p><ul><li><b>Diversidad de formas y tamaños:</b> Desde formas rectangulares, circulares o con esquinas redondeadas a pegatinas con el contorno que pueda tener tu logo o imagen a elección.</li><li><b>Calidad de impresión:</b> Garantizamos que cada detalle de tu diseño se reproduzca con nitidez y viveza.</li></ul><p>Ideales para ser utilizadas en campañas de marketing, empaques de productos, regalos promocionales o simplemente para decorar, nuestras pegatinas personalizadas son una herramienta versátil para transmitir tu mensaje.</p><p>¿Listo para aumentar la visibilidad de tu marca o mensaje de manera única? ¡Contáctanos y descubre cómo nuestras pegatinas pueden ser la herramienta perfecta para promocionar tu marca o añadir un toque de diversión y personalidad a tus proyectos!</p>",
+  "deliveryHtml": "<p>Para envíos dentro de Tenerife no se aplicará coste de envío, es decir, son gratuitos. El plazo de entrega te lo indicamos en el presupuesto (plazos estimados no garantizados).</p><p>En cambio, las entregas con destino a las Islas conllevan un recargo que se calcula en base a la dirección, el artículo, su cantidad y peso. Este coste es una estimación inicial y podría aumentar dependiendo de las características específicas del pedido. De ser necesario un pago adicional al ya efectuado, se informará del mismo antes de iniciar la producción del pedido.</p>",
+  "quantity": {
+   "min": 100,
+   "max": 20000,
+   "step": 1,
+   "value": 100
+  },
+  "fields": [
+   {
+    "id": "d792",
+    "label": "Ancho",
+    "type": "number",
+    "value": "40",
+    "min": 1,
+    "unit": "mm",
+    "max": 2000
+   },
+   {
+    "id": "d793",
+    "label": "Largo",
+    "type": "number",
+    "value": "50",
+    "min": 1,
+    "unit": "mm",
+    "max": 2000
+   },
+   {
+    "id": "d794",
+    "label": "Papel",
+    "type": "select",
+    "options": [
+     "Adhesivo brillo de 80 g",
+     "Adhesivo mate de 80 g"
+    ],
+    "value": "Adhesivo brillo de 80 g"
+   },
+   {
+    "id": "d802",
+    "label": "Tintas cara",
+    "type": "number",
+    "value": "4",
+    "min": 1,
+    "max": 4,
+    "step": 1
+   },
+   {
+    "id": "d808",
+    "label": "Tamaño del troquel",
+    "type": "select",
+    "options": [
+     "Troquel Pequeño",
+     "Troquel Mediano",
+     "Troquel Grande"
+    ],
+    "value": "Troquel Pequeño"
+   }
+  ],
+  "delivery": true
+ },
+ {
+  "slug": "cartel-a3",
+  "path": "/es/carteles-y-poster/carteles-pequenos/cartel-a3/",
+  "category": "carteles-y-poster",
+  "sub": "carteles-pequenos",
+  "name": "Cartel A3",
+  "image": "/img/productos/cartela3.png",
+  "images": [
+   "/img/productos/cartela3.png"
+  ],
+  "short": "El cartel también es un mensaje gráfico que utiliza un soporte impreso para representar, transmitir y expresar información con la finalidad de influir en el espectador.",
+  "infoHtml": "<p>¡Dale vida a tus ideas con carteles impactantes! En Imprenta Reyes, te ofrecemos la oportunidad de transmitir tu mensaje de manera vibrante y profesional.</p><ul><li><b>Impresión de vanguardia:</b> garantizamos una reproducción fiel de tus diseños.</li><li><b>Variedad de acabados y tamaños:</b> nos adaptamos a tus necesidades específicas</li></ul><p>Desde promociones hasta eventos especiales, nuestros carteles de papel de alta calidad capturan la atención y destacan tu información.</p><p>¿Listo para comunicar tu mensaje con claridad y estilo? ¡Contáctanos y descubre cómo nuestros carteles pueden elevar la presencia visual de tu marca o evento!</p>",
+  "deliveryHtml": "<p>Para envíos dentro de Tenerife no se aplicará coste de envío, es decir, son gratuitos. El plazo de entrega te lo indicamos en el presupuesto (plazos estimados no garantizados).</p><p>En cambio, las entregas con destino a las Islas conllevan un recargo que se calcula en base a la dirección, el artículo, su cantidad y peso. Este coste es una estimación inicial y podría aumentar dependiendo de las características específicas del pedido. De ser necesario un pago adicional al ya efectuado, se informará del mismo antes de iniciar la producción del pedido.</p>",
+  "quantity": {
+   "min": 10,
+   "max": 5000,
+   "step": 1,
+   "value": 10
+  },
+  "fields": [
+   {
+    "id": "d341",
+    "label": "Ancho",
+    "type": "number",
+    "value": "297",
+    "min": 1,
+    "unit": "mm",
+    "max": 2000
+   },
+   {
+    "id": "d342",
+    "label": "Largo",
+    "type": "number",
+    "value": "420",
+    "min": 1,
+    "unit": "mm",
+    "max": 2000
+   },
+   {
+    "id": "d344",
+    "label": "Papel",
+    "type": "select",
+    "options": [
+     "Estucado Brillo 90 g",
+     "Estucado Brillo 100 g",
+     "Estucado Brillo 115 g",
+     "Estucado Brillo 130 g",
+     "Estucado Brillo 150 g",
+     "Estucado Brillo 170 g",
+     "Estucado Brillo 200 g",
+     "Estucado Mate 90 g",
+     "Estucado Mate 100 g",
+     "Estucado Mate 115 g",
+     "Estucado Mate 130 g",
+     "Estucado Mate 150 g",
+     "Estucado Mate 170 g",
+     "Estucado Mate 200 g"
+    ],
+    "value": "Estucado Brillo 150 g"
+   }
+  ],
+  "delivery": true
+ },
+ {
+  "slug": "flyer",
+  "path": "/es/folletos/folletos-sin-plegar/flyer/",
+  "category": "folletos",
+  "sub": "folletos-sin-plegar",
+  "name": "Flyer",
+  "image": "/img/productos/Folleto sin plegar.jpg",
+  "images": [
+   "/img/productos/Folleto sin plegar.jpg"
+  ],
+  "short": "Un flyer es una tarjeta o folleto de pequeño tamaño que contiene un mensaje de tipo comercial. El flyer se entrega en mano a clientes potenciales, por eso es un método de publicidad directa muy efectivo.",
+  "infoHtml": "<p>¡Destaca con tus ideas! En Imprenta Reyes, creamos flyers personalizados para impulsar tu mensaje. Nuestra oferta:</p><ul><li><b>Diseño Impactante:</b> Capturamos la esencia de tu negocio en cada flyer.</li><li><b>Calidad Premium:</b> Impresiones nítidas y colores vibrantes que llaman la atención.</li><li><b>Variedad de Opciones:</b> Diferentes tamaños, papeles y acabados para destacar.</li></ul><p>¿Quieres que tu mensaje se vea y se recuerde? ¡Contáctanos para llevar tu negocio al siguiente nivel con nuestros flyers!</p>",
+  "deliveryHtml": "<p>Para envíos dentro de Tenerife no se aplicará coste de envío, es decir, son gratuitos. El plazo de entrega te lo indicamos en el presupuesto (plazos estimados no garantizados).</p><p>En cambio, las entregas con destino a las Islas conllevan un recargo que se calcula en base a la dirección, el artículo, su cantidad y peso. Este coste es una estimación inicial y podría aumentar dependiendo de las características específicas del pedido. De ser necesario un pago adicional al ya efectuado, se informará del mismo antes de iniciar la producción del pedido.</p>",
+  "quantity": {
+   "min": 50,
+   "max": 100000,
+   "step": 1,
+   "value": 50
+  },
+  "fields": [
+   {
+    "id": "d1953",
+    "label": "Medida",
+    "type": "select",
+    "options": [
+     "DIN A3",
+     "DIN A4",
+     "DIN A5",
+     "DIN A6",
+     "DIN A7",
+     "DIN A8",
+     "Cuadrado 10,5cm",
+     "Cuadrado 12cm",
+     "Cuadrado 14,8cm",
+     "Cuadrado 16cm",
+     "Cuadrado 21cm",
+     "8,5x5,5cm",
+     "21x10cm",
+     "21x10,5cm",
+     "21x7,5cm",
+     "Personalizada"
+    ],
+    "value": "DIN A5"
+   },
+   {
+    "id": "d365",
+    "label": "Ancho",
+    "type": "number",
+    "value": "148",
+    "min": 1,
+    "unit": "mm",
+    "max": 2000,
+    "showIf": {
+     "id": "d1953",
+     "value": "Personalizada"
+    }
+   },
+   {
+    "id": "d366",
+    "label": "Largo",
+    "type": "number",
+    "value": "210",
+    "min": 1,
+    "unit": "mm",
+    "max": 2000,
+    "showIf": {
+     "id": "d1953",
+     "value": "Personalizada"
+    }
+   },
+   {
+    "id": "d368",
+    "label": "Papel",
+    "type": "select",
+    "options": [
+     "Estucado Brillo 90 g",
+     "Estucado Brillo 100 g",
+     "Estucado Brillo 115 g",
+     "Estucado Brillo 130 g",
+     "Estucado Brillo 150 g",
+     "Estucado Brillo 170 g",
+     "Estucado Brillo 200 g",
+     "Estucado Brillo 250 g",
+     "Estucado Brillo 300 g",
+     "Estucado Brillo 350 g",
+     "Estucado Mate 90 g",
+     "Estucado Mate 100 g",
+     "Estucado Mate 115 g",
+     "Estucado Mate 130 g",
+     "Estucado Mate 150 g",
+     "Estucado Mate 170 g",
+     "Estucado Mate 200 g",
+     "Estucado Mate 250 g",
+     "Estucado Mate 300 g",
+     "Estucado Mate 350 g"
+    ],
+    "value": "Estucado Brillo 150 g"
+   },
+   {
+    "id": "d370",
+    "label": "Tintas cara",
+    "type": "number",
+    "value": "4",
+    "min": 1,
+    "max": 4,
+    "step": 1
+   },
+   {
+    "id": "d371",
+    "label": "Tintas dorso (0 = solo cara)",
+    "type": "number",
+    "value": "4",
+    "min": 0,
+    "max": 4,
+    "step": 1
+   }
+  ],
+  "delivery": true
+ },
+ {
+  "slug": "revista-grapada",
+  "path": "/es/revistas-y-catalogos/revista-grapada/revista-grapada/",
+  "category": "revistas-y-catalogos",
+  "sub": "revista-grapada",
+  "name": "Revista Grapada",
+  "image": "/img/productos/Revista grapada.jpg",
+  "images": [
+   "/img/productos/Revista grapada.jpg"
+  ],
+  "short": "Consiste en unir las hojas de papel plegadas con una máquina profesional, asegurándolas entre sí mediante grapas metálicas.",
+  "infoHtml": "<p>¡Dale vida a tus ideas con nuestras revistas grapadas de alta calidad! En Imprenta Reyes, te ofrecemos la herramienta perfecta para presentar contenido de manera profesional y atractiva.</p><ul><li><b>Impresión de alta resolución:</b> Permite que los diseños se vean nítidos y vibrantes.</li><li><b>Versatilidad de uso:</b> Formato ideal para catálogos, revistas corporativas, publicaciones informativas o cualquier otro proyecto editorial.</li></ul><p>Desde pequeñas tiradas hasta producciones a gran escala, estamos preparados para cumplir con tus requerimientos editoriales.</p><p>¿Listo para capturar la atención de tus lectores? ¡Contáctanos y descubre cómo elevar la calidad y la presentación de tu contenido impreso!</p>",
+  "deliveryHtml": "<p>Para envíos dentro de Tenerife no se aplicará coste de envío, es decir, son gratuitos. El plazo de entrega te lo indicamos en el presupuesto (plazos estimados no garantizados).</p><p>En cambio, las entregas con destino a las Islas conllevan un recargo que se calcula en base a la dirección, el artículo, su cantidad y peso. Este coste es una estimación inicial y podría aumentar dependiendo de las características específicas del pedido. De ser necesario un pago adicional al ya efectuado, se informará del mismo antes de iniciar la producción del pedido.</p>",
+  "quantity": {
+   "min": 100,
+   "max": 20000,
+   "step": 1,
+   "value": 100
+  },
+  "fields": [
+   {
+    "id": "d854",
+    "label": "Páginas",
+    "type": "number",
+    "value": "16",
+    "min": 4,
+    "max": 64,
+    "step": 4
+   },
+   {
+    "id": "d1954",
+    "label": "Medida",
+    "type": "select",
+    "options": [
+     "A4 Vertical",
+     "A4 Horizontal",
+     "A5 Vertical",
+     "A5 Horizontal",
+     "Cuadrado 21cm",
+     "Cuadrado 14,8cm",
+     "17x24cm Vertical",
+     "24x17cm Horizontal",
+     "21x28cm Vertical",
+     "28x21cm Horizontal",
+     "10,5x21cm Vertical",
+     "Personalizada"
+    ],
+    "value": "A5 Vertical"
+   },
+   {
+    "id": "d852",
+    "label": "Ancho",
+    "type": "number",
+    "value": "148",
+    "min": 1,
+    "unit": "mm",
+    "max": 2000,
+    "showIf": {
+     "id": "d1954",
+     "value": "Personalizada"
+    }
+   },
+   {
+    "id": "d853",
+    "label": "Largo",
+    "type": "number",
+    "value": "210",
+    "min": 1,
+    "unit": "mm",
+    "max": 2000,
+    "showIf": {
+     "id": "d1954",
+     "value": "Personalizada"
+    }
+   },
+   {
+    "id": "d868",
+    "label": "Papel interior",
+    "type": "select",
+    "options": [
+     "Estucado Brillo 90 g",
+     "Estucado Brillo 100 g",
+     "Estucado Brillo 115 g",
+     "Estucado Brillo 130 g",
+     "Estucado Brillo 150 g",
+     "Estucado Brillo 170 g",
+     "Estucado Mate 90 g",
+     "Estucado Mate 100 g",
+     "Estucado Mate 115 g",
+     "Estucado Mate 130 g",
+     "Estucado Mate 150 g",
+     "Estucado Mate 170 g"
+    ],
+    "value": "Estucado Brillo 115 g"
+   },
+   {
+    "id": "d885",
+    "label": "Papel de portada",
+    "type": "select",
+    "options": [
+     "Estucado Brillo 170 g",
+     "Estucado Brillo 200 g",
+     "Estucado Brillo 250 g",
+     "Estucado Brillo 300 g",
+     "Estucado Brillo 350 g",
+     "Estucado Mate 170 g",
+     "Estucado Mate 200 g",
+     "Estucado Mate 250 g",
+     "Estucado Mate 300 g",
+     "Estucado Mate 350 g"
+    ],
+    "value": "Estucado Brillo 300 g"
+   },
+   {
+    "id": "d891",
+    "label": "Plastificado",
+    "type": "select",
+    "options": [
+     "Sí",
+     "No"
+    ],
+    "value": "Sí"
+   },
+   {
+    "id": "d892",
+    "label": "Acabado del plastificado",
+    "type": "select",
+    "options": [
+     "Laminado Brillante",
+     "Laminado Mate"
+    ],
+    "value": "Laminado Mate",
+    "showIf": {
+     "id": "d891",
+     "value": "Sí"
+    }
+   },
+   {
+    "id": "d893",
+    "label": "Caras plastificadas",
+    "type": "select",
+    "options": [
+     "Cara",
+     "Cara/Dorso"
+    ],
+    "value": "Cara",
+    "showIf": {
+     "id": "d891",
+     "value": "Sí"
+    }
+   }
+  ],
+  "delivery": true
+ },
+ {
+  "slug": "tarjeta-de-visita-estandar",
+  "path": "/es/oficina/tarjetas-de-visita/tarjeta-de-visita-estandar/",
+  "category": "oficina",
+  "sub": "tarjetas-de-visita",
+  "name": "Tarjeta de visita Estándar",
+  "image": "/img/productos/Tarjeta visita.jpg",
+  "images": [
+   "/img/productos/Tarjeta visita.jpg"
+  ],
+  "short": "Las tarjetas de visita o tarjetas de presentación recogen los principales datos de contacto de una persona y se suelen entregar en la primera entrevista o como forma de identificación.",
+  "infoHtml": "<p>¡Haz brillar tu negocio con tarjetas de visita impactantes! En Imprenta Reyes, ofrecemos una amplia gama de opciones para que tu tarjeta de presentación sea única y represente a la perfección tu marca. Nuestras tarjetas están diseñadas para destacar y dejar una marca duradera en cada encuentro. Con una gama de opciones de personalización, desde diseños elegantes hasta creativos, puedes representar perfectamente tu marca y personalidad. Además, ofrecemos una calidad excepcional a precios competitivos. ¡Haz que tu tarjeta sea la que todos recuerden! Desde acabados elegantes hasta diseños personalizados, nuestras tarjetas te permitirán convertir tu visión en realidad y se destacarán entre la multitud.</p><p>¿Listo para crear una primera impresión memorable para tu negocio? ¡Contáctanos y descubre cómo nuestras tarjetas pueden llevar tu imagen corporativa al siguiente nivel!</p>",
+  "deliveryHtml": "<p>Para envíos dentro de Tenerife no se aplicará coste de envío, es decir, son gratuitos. El plazo de entrega te lo indicamos en el presupuesto (plazos estimados no garantizados).</p><p>En cambio, las entregas con destino a las Islas conllevan un recargo que se calcula en base a la dirección, el artículo, su cantidad y peso. Este coste es una estimación inicial y podría aumentar dependiendo de las características específicas del pedido. De ser necesario un pago adicional al ya efectuado, se informará del mismo antes de iniciar la producción del pedido.</p>",
+  "quantity": {
+   "min": 50,
+   "max": 20000,
+   "step": 1,
+   "value": 50
+  },
+  "fields": [
+   {
+    "id": "d387",
+    "label": "Ancho",
+    "type": "number",
+    "value": "85",
+    "min": 1,
+    "unit": "mm",
+    "max": 2000
+   },
+   {
+    "id": "d388",
+    "label": "Largo",
+    "type": "number",
+    "value": "55",
+    "min": 1,
+    "unit": "mm",
+    "max": 2000
+   },
+   {
+    "id": "d390",
+    "label": "Papel",
+    "type": "select",
+    "options": [
+     "Estucado Brillo 300 g",
+     "Estucado Brillo 350 g",
+     "Estucado Mate 300 g",
+     "Estucado Mate 350 g"
+    ],
+    "value": "Estucado Mate 300 g"
+   },
+   {
+    "id": "d391",
+    "label": "Plastificado",
+    "type": "select",
+    "options": [
+     "Sí",
+     "No"
+    ],
+    "value": "No"
+   },
+   {
+    "id": "d392",
+    "label": "Acabado del plastificado",
+    "type": "select",
+    "options": [
+     "Laminado Brillante",
+     "Laminado Mate"
+    ],
+    "value": "Laminado Brillante",
+    "showIf": {
+     "id": "d391",
+     "value": "Sí"
+    }
+   },
+   {
+    "id": "d403",
+    "label": "Tintas cara",
+    "type": "number",
+    "value": "4",
+    "min": 1,
+    "max": 4,
+    "step": 1
+   },
+   {
+    "id": "d404",
+    "label": "Tintas dorso (0 = solo cara)",
+    "type": "number",
+    "value": "0",
+    "min": 0,
+    "max": 4,
+    "step": 1
+   },
+   {
+    "id": "d937",
+    "label": "Caras plastificadas",
+    "type": "select",
+    "options": [
+     "Cara",
+     "Cara/Dorso"
+    ],
+    "value": "Cara",
+    "showIf": {
+     "id": "d391",
+     "value": "Sí"
+    }
+   }
+  ],
+  "delivery": true
+ },
+ {
+  "slug": "cuadripticos",
+  "path": "/es/folletos/folletos-plegados/cuadripticos/",
+  "category": "folletos",
+  "sub": "folletos-plegados",
+  "name": "Cuadrípticos",
+  "image": "/img/productos/Cuadriptico-reyes.jpg",
+  "images": [
+   "/img/productos/Cuadriptico-reyes.jpg"
+  ],
+  "short": "Un cuadríptico es un folleto impreso que está doblado en cuatro partes; por su tamaño, se puede incluir mucha más información e imágenes.",
+  "infoHtml": "<p>Cuadrípticos únicos para tu mensaje completo. En Imprenta Reyes, creamos cuadrípticos que despliegan tu contenido en cuatro paneles dinámicos. ¿Qué te ofrecemos?</p><ul><li><b>Experiencia Completa:</b> Cuatro secciones para presentar tu historia o servicios de manera detallada y atractiva.</li><li><b>Calidad Inigualable:</b> Impresiones de alta resolución que resaltan cada aspecto visual.</li><li><b>Personalización Exclusiva:</b> Formatos, papeles y acabados para representar fielmente tu identidad.</li></ul><p>Desde presentaciones detalladas hasta folletos informativos, nuestros cuadrípticos son la herramienta perfecta para comunicar con profundidad y estilo.</p><p>¿Listo para que tu mensaje se despliegue con toda su amplitud? ¡Contáctanos y descubre cómo nuestros cuadrípticos pueden llevar tu comunicación visual al siguiente nivel!</p>",
+  "deliveryHtml": "<p>Para envíos dentro de Tenerife no se aplicará coste de envío, es decir, son gratuitos. El plazo de entrega te lo indicamos en el presupuesto (plazos estimados no garantizados).</p><p>En cambio, las entregas con destino a las Islas conllevan un recargo que se calcula en base a la dirección, el artículo, su cantidad y peso. Este coste es una estimación inicial y podría aumentar dependiendo de las características específicas del pedido. De ser necesario un pago adicional al ya efectuado, se informará del mismo antes de iniciar la producción del pedido.</p>",
+  "quantity": {
+   "min": 100,
+   "max": 20000,
+   "step": 1,
+   "value": 100
+  },
+  "fields": [
+   {
+    "id": "d1955",
+    "label": "Medida",
+    "type": "select",
+    "options": [
+     "DIN A5",
+     "DIN A6",
+     "10x21cm",
+     "Personalizada"
+    ],
+    "value": "10x21cm"
+   },
+   {
+    "id": "d422",
+    "label": "Ancho",
+    "type": "number",
+    "value": "100",
+    "min": 1,
+    "unit": "mm",
+    "max": 2000,
+    "showIf": {
+     "id": "d1955",
+     "value": "Personalizada"
+    }
+   },
+   {
+    "id": "d423",
+    "label": "Largo",
+    "type": "number",
+    "value": "210",
+    "min": 1,
+    "unit": "mm",
+    "max": 2000,
+    "showIf": {
+     "id": "d1955",
+     "value": "Personalizada"
+    }
+   },
+   {
+    "id": "d417",
+    "label": "Papel",
+    "type": "select",
+    "options": [
+     "Estucado Brillo 90 g",
+     "Estucado Brillo 100 g",
+     "Estucado Brillo 115 g",
+     "Estucado Brillo 130 g",
+     "Estucado Brillo 150 g",
+     "Estucado Brillo 170 g",
+     "Estucado Brillo 200 g",
+     "Estucado Brillo 250 g",
+     "Estucado Brillo 300 g",
+     "Estucado Brillo 350 g",
+     "Estucado Mate 90 g",
+     "Estucado Mate 100 g",
+     "Estucado Mate 115 g",
+     "Estucado Mate 130 g",
+     "Estucado Mate 150 g",
+     "Estucado Mate 170 g",
+     "Estucado Mate 200 g",
+     "Estucado Mate 250 g",
+     "Estucado Mate 300 g",
+     "Estucado Mate 350 g"
+    ],
+    "value": "Estucado Brillo 115 g"
+   }
+  ],
+  "delivery": true
+ },
+ {
+  "slug": "posavasos",
+  "path": "/es/salvamanteles-y-posavasos/menaje/posavasos/",
+  "category": "salvamanteles-y-posavasos",
+  "sub": "menaje",
+  "name": "Posavasos",
+  "image": "/img/productos/POSAVASOS.jpg",
+  "images": [
+   "/img/productos/POSAVASOS.jpg"
+  ],
+  "short": "Soporte de papel utilizado para que los vasos de bebida no dejen huella en la mesa.",
+  "infoHtml": "<p>¡Protege tus superficies con estilo con nuestros posavasos personalizados de alta calidad! En Imprenta Reyes, te ofrecemos la oportunidad de añadir un toque único a tus espacios mientras cuidas tus mesas y superficies.</p><ul><li><b>Duraderos y versátiles:</b> Utilizamos materiales resistentes que garantizan una protección eficaz para tus superficies, además de ser funcionales.</li><li><b>Personalización:</b> Ofrecemos posavasos que se ajusten perfectamente a la identidad de tu negocio, eventos especiales o para regalos promocionales. Personalizamos cada detalle: desde el diseño hasta el tamaño y acabado.</li></ul><p>Perfectos para bares, restaurantes, eventos, o para dar un toque especial a tu hogar, nuestros posavasos personalizados son una herramienta práctica y decorativa.</p><p>¿Listo para hacer que tu marca sea recordada de manera única? ¡Contáctanos y descubre cómo nuestros posavasos personalizados pueden ser el complemento ideal para proteger tus superficies y añadir un toque de personalidad a tus eventos o establecimiento</p>",
+  "deliveryHtml": "<p>Para envíos dentro de Tenerife no se aplicará coste de envío, es decir, son gratuitos. El plazo de entrega te lo indicamos en el presupuesto (plazos estimados no garantizados).</p><p>En cambio, las entregas con destino a las Islas conllevan un recargo que se calcula en base a la dirección, el artículo, su cantidad y peso. Este coste es una estimación inicial y podría aumentar dependiendo de las características específicas del pedido. De ser necesario un pago adicional al ya efectuado, se informará del mismo antes de iniciar la producción del pedido.</p>",
+  "quantity": {
+   "min": 100,
+   "max": 50000,
+   "step": 1,
+   "value": 100
+  },
+  "fields": [
+   {
+    "id": "d443",
+    "label": "Ancho",
+    "type": "number",
+    "value": "90",
+    "min": 1,
+    "unit": "mm",
+    "max": 2000
+   },
+   {
+    "id": "d444",
+    "label": "Largo",
+    "type": "number",
+    "value": "90",
+    "min": 1,
+    "unit": "mm",
+    "max": 2000
+   },
+   {
+    "id": "d449",
+    "label": "Papel",
+    "type": "select",
+    "options": [
+     "Especial para posavasos de 230 g"
+    ],
+    "value": "Especial para posavasos de 230 g"
+   },
+   {
+    "id": "d453",
+    "label": "Tintas cara",
+    "type": "number",
+    "value": "4",
+    "min": 1,
+    "max": 4,
+    "step": 1
+   },
+   {
+    "id": "d454",
+    "label": "Tintas dorso (0 = solo cara)",
+    "type": "number",
+    "value": "0",
+    "min": 0,
+    "max": 4,
+    "step": 1
+   }
+  ],
+  "delivery": true
+ },
+ {
+  "slug": "revista-fresada",
+  "path": "/es/revistas-y-catalogos/revista-fresada/revista-fresada/",
+  "category": "revistas-y-catalogos",
+  "sub": "revista-fresada",
+  "name": "Revista Fresada",
+  "image": "/img/productos/Revista fresada.jpg",
+  "images": [
+   "/img/productos/Revista fresada.jpg"
+  ],
+  "short": "La encuadernación fresada es aquella donde el lomo del libro se fresa para producir pequeñas hendiduras en el papel que servirán para encolar las hojas.",
+  "infoHtml": "<p>La encuadernación fresada es aquella donde el lomo del libro se fresa para producir pequeñas hendiduras en el papel que servirán para encolar las hojas.</p>",
+  "deliveryHtml": "<p>Para envíos dentro de Tenerife no se aplicará coste de envío, es decir, son gratuitos. El plazo de entrega te lo indicamos en el presupuesto (plazos estimados no garantizados).</p><p>En cambio, las entregas con destino a las Islas conllevan un recargo que se calcula en base a la dirección, el artículo, su cantidad y peso. Este coste es una estimación inicial y podría aumentar dependiendo de las características específicas del pedido. De ser necesario un pago adicional al ya efectuado, se informará del mismo antes de iniciar la producción del pedido.</p>",
+  "quantity": {
+   "min": 500,
+   "max": 5000,
+   "step": 1,
+   "value": 500
+  },
+  "fields": [
+   {
+    "id": "d656",
+    "label": "Páginas",
+    "type": "number",
+    "value": "16",
+    "min": 4,
+    "max": 120,
+    "step": 4
+   },
+   {
+    "id": "d654",
+    "label": "Ancho",
+    "type": "number",
+    "value": "148",
+    "min": 1,
+    "unit": "mm",
+    "max": 2000
+   },
+   {
+    "id": "d655",
+    "label": "Largo",
+    "type": "number",
+    "value": "210",
+    "min": 1,
+    "unit": "mm",
+    "max": 2000
+   },
+   {
+    "id": "d670",
+    "label": "Papel interior",
+    "type": "select",
+    "options": [
+     "Estucado Brillo 90 g",
+     "Estucado Brillo 100 g",
+     "Estucado Brillo 115 g",
+     "Estucado Brillo 130 g",
+     "Estucado Brillo 150 g",
+     "Estucado Brillo 170 g",
+     "Estucado Mate 90 g",
+     "Estucado Mate 100 g",
+     "Estucado Mate 115 g",
+     "Estucado Mate 130 g",
+     "Estucado Mate 150 g",
+     "Estucado Mate 170 g"
+    ],
+    "value": "Estucado Brillo 115 g"
+   },
+   {
+    "id": "d688",
+    "label": "Papel de portada",
+    "type": "select",
+    "options": [
+     "Estucado Brillo 170 g",
+     "Estucado Brillo 200 g",
+     "Estucado Brillo 250 g",
+     "Estucado Brillo 300 g",
+     "Estucado Brillo 350 g",
+     "Estucado Mate 170 g",
+     "Estucado Mate 200 g",
+     "Estucado Mate 250 g",
+     "Estucado Mate 300 g",
+     "Estucado Mate 350 g"
+    ],
+    "value": "Estucado Brillo 300 g"
+   },
+   {
+    "id": "d694",
+    "label": "Plastificado",
+    "type": "select",
+    "options": [
+     "Sí",
+     "No"
+    ],
+    "value": "Sí"
+   },
+   {
+    "id": "d695",
+    "label": "Acabado del plastificado",
+    "type": "select",
+    "options": [
+     "Laminado Brillante",
+     "Laminado Mate"
+    ],
+    "value": "Laminado Mate",
+    "showIf": {
+     "id": "d694",
+     "value": "Sí"
+    }
+   },
+   {
+    "id": "d696",
+    "label": "Caras plastificadas",
+    "type": "select",
+    "options": [
+     "Cara",
+     "Cara/Dorso"
+    ],
+    "value": "Cara",
+    "showIf": {
+     "id": "d694",
+     "value": "Sí"
+    }
+   }
+  ],
+  "delivery": true
+ },
+ {
+  "slug": "libros-cosidos-tapa-blanda",
+  "path": "/es/libros/libros-cosidos/libros-cosidos-tapa-blanda/",
+  "category": "libros",
+  "sub": "libros-cosidos",
+  "name": "Libros cosidos Tapa Blanda",
+  "image": "/img/productos/Libro cosido.jpg",
+  "images": [
+   "/img/productos/Libro cosido.jpg"
+  ],
+  "short": "La encuadernación cosida se realiza cosiendo los pliegos de papel del libro con hilo, lo que crea una unión mucho más fuerte que la que se consigue con el pegado.",
+  "infoHtml": "<p>¡Haz realidad tu proyecto editorial con nuestros libros! En Imprenta Reyes, te ofrecemos la herramienta perfecta para dar forma a tus ideas y crear obras duraderas y visualmente impactantes.</p><ul><li><b>Calidad y durabilidad:</b> Ideales para obras que buscan perdurar, ya que su construcción resistente asegura una experiencia de lectura cómoda y duradera.</li><li><b>Diversidad de acabados:</b> Ofrecemos un amplio abanico de opciones de papel y acabados para adaptarnos a tu visión, ya sea para novelas, libros de arte, manuales académicos o proyectos especiales</li><li><b>Cosidos o encolados:</b> Ofrecemos la opción de encuadernación encolada o cosida en función de las necesidades de tu proyecto</li></ul><p>Desde pequeñas tiradas hasta producciones a gran escala, estamos listos para imprimir tus libros con la más alta calidad y atención al detalle.</p><p>¿Listo para presentar tu contenido de manera impactante? ¡Contáctanos y descubre cómo nuestros libros cosidos o encolados pueden llevar tus ideas a una presentación profesional y duradera!</p>",
+  "deliveryHtml": "<p>Para envíos dentro de Tenerife no se aplicará coste de envío, es decir, son gratuitos. El plazo de entrega te lo indicamos en el presupuesto (plazos estimados no garantizados).</p><p>En cambio, las entregas con destino a las Islas conllevan un recargo que se calcula en base a la dirección, el artículo, su cantidad y peso. Este coste es una estimación inicial y podría aumentar dependiendo de las características específicas del pedido. De ser necesario un pago adicional al ya efectuado, se informará del mismo antes de iniciar la producción del pedido.</p>",
+  "quantity": {
+   "min": 500,
+   "max": 10000,
+   "step": 1,
+   "value": 500
+  },
+  "fields": [
+   {
+    "id": "d597",
+    "label": "Páginas",
+    "type": "number",
+    "value": "16",
+    "min": 4,
+    "max": 240,
+    "step": 4
+   },
+   {
+    "id": "d595",
+    "label": "Ancho",
+    "type": "number",
+    "value": "148",
+    "min": 1,
+    "unit": "mm",
+    "max": 2000
+   },
+   {
+    "id": "d596",
+    "label": "Largo",
+    "type": "number",
+    "value": "210",
+    "min": 1,
+    "unit": "mm",
+    "max": 2000
+   },
+   {
+    "id": "d611",
+    "label": "Papel interior",
+    "type": "select",
+    "options": [
+     "Estucado Brillo 90 g",
+     "Estucado Brillo 100 g",
+     "Estucado Brillo 115 g",
+     "Estucado Brillo 130 g",
+     "Estucado Brillo 150 g",
+     "Estucado Brillo 170 g",
+     "Estucado Mate 90 g",
+     "Estucado Mate 100 g",
+     "Estucado Mate 115 g",
+     "Estucado Mate 130 g",
+     "Estucado Mate 150 g",
+     "Estucado Mate 170 g"
+    ],
+    "value": "Estucado Brillo 115 g"
+   },
+   {
+    "id": "d629",
+    "label": "Papel de portada",
+    "type": "select",
+    "options": [
+     "Estucado Brillo 170 g",
+     "Estucado Brillo 200 g",
+     "Estucado Brillo 250 g",
+     "Estucado Brillo 300 g",
+     "Estucado Brillo 350 g",
+     "Estucado Mate 170 g",
+     "Estucado Mate 200 g",
+     "Estucado Mate 250 g",
+     "Estucado Mate 300 g",
+     "Estucado Mate 350 g"
+    ],
+    "value": "Estucado Brillo 300 g"
+   },
+   {
+    "id": "d635",
+    "label": "Plastificado",
+    "type": "select",
+    "options": [
+     "Sí",
+     "No"
+    ],
+    "value": "Sí"
+   },
+   {
+    "id": "d636",
+    "label": "Acabado del plastificado",
+    "type": "select",
+    "options": [
+     "Laminado Brillante",
+     "Laminado Mate"
+    ],
+    "value": "Laminado Mate",
+    "showIf": {
+     "id": "d635",
+     "value": "Sí"
+    }
+   },
+   {
+    "id": "d637",
+    "label": "Caras plastificadas",
+    "type": "select",
+    "options": [
+     "Cara",
+     "Cara/Dorso"
+    ],
+    "value": "Cara",
+    "showIf": {
+     "id": "d635",
+     "value": "Sí"
+    }
+   }
+  ],
+  "delivery": true
+ },
+ {
+  "slug": "libros-fresados-tapa-blanda",
+  "path": "/es/libros/libros-fresados/libros-fresados-tapa-blanda/",
+  "category": "libros",
+  "sub": "libros-fresados",
+  "name": "Libros Fresados Tapa Blanda",
+  "image": "/img/productos/Libro fresado.jpg",
+  "images": [
+   "/img/productos/Libro fresado.jpg"
+  ],
+  "short": "Rústica fresada, consiste en «fresar» el borde del bloque de hojas para que, posteriormente, la cola penetre con facilidad y se adhieran las hojas en bloque y, al mismo tiempo, a la cubierta.",
+  "infoHtml": "<p>¡Haz realidad tu proyecto editorial con nuestros libros! En Imprenta Reyes, te ofrecemos la herramienta perfecta para dar forma a tus ideas y crear obras duraderas y visualmente impactantes.</p><ul><li><b>Calidad y durabilidad:</b> Ideales para obras que buscan perdurar, ya que su construcción resistente asegura una experiencia de lectura cómoda y duradera.</li><li><b>Diversidad de acabados:</b> Ofrecemos un amplio abanico de opciones de papel y acabados para adaptarnos a tu visión, ya sea para novelas, libros de arte, manuales académicos o proyectos especiales</li><li><b>Cosidos o encolados:</b> Ofrecemos la opción de encuadernación encolada o cosida en función de las necesidades de tu proyecto</li></ul><p>Desde pequeñas tiradas hasta producciones a gran escala, estamos listos para imprimir tus libros con la más alta calidad y atención al detalle.</p><p>¿Listo para presentar tu contenido de manera impactante? ¡Contáctanos y descubre cómo nuestros libros cosidos o encolados pueden llevar tus ideas a una presentación profesional y duradera!</p>",
+  "deliveryHtml": "<p>Para envíos dentro de Tenerife no se aplicará coste de envío, es decir, son gratuitos. El plazo de entrega te lo indicamos en el presupuesto (plazos estimados no garantizados).</p><p>En cambio, las entregas con destino a las Islas conllevan un recargo que se calcula en base a la dirección, el artículo, su cantidad y peso. Este coste es una estimación inicial y podría aumentar dependiendo de las características específicas del pedido. De ser necesario un pago adicional al ya efectuado, se informará del mismo antes de iniciar la producción del pedido.</p>",
+  "quantity": {
+   "min": 500,
+   "max": 5000,
+   "step": 1,
+   "value": 500
+  },
+  "fields": [
+   {
+    "id": "d656",
+    "label": "Páginas",
+    "type": "number",
+    "value": "16",
+    "min": 4,
+    "max": 120,
+    "step": 4
+   },
+   {
+    "id": "d654",
+    "label": "Ancho",
+    "type": "number",
+    "value": "148",
+    "min": 1,
+    "unit": "mm",
+    "max": 2000
+   },
+   {
+    "id": "d655",
+    "label": "Largo",
+    "type": "number",
+    "value": "210",
+    "min": 1,
+    "unit": "mm",
+    "max": 2000
+   },
+   {
+    "id": "d670",
+    "label": "Papel interior",
+    "type": "select",
+    "options": [
+     "Estucado Brillo 90 g",
+     "Estucado Brillo 100 g",
+     "Estucado Brillo 115 g",
+     "Estucado Brillo 130 g",
+     "Estucado Brillo 150 g",
+     "Estucado Brillo 170 g",
+     "Estucado Mate 90 g",
+     "Estucado Mate 100 g",
+     "Estucado Mate 115 g",
+     "Estucado Mate 130 g",
+     "Estucado Mate 150 g",
+     "Estucado Mate 170 g"
+    ],
+    "value": "Estucado Brillo 115 g"
+   },
+   {
+    "id": "d688",
+    "label": "Papel de portada",
+    "type": "select",
+    "options": [
+     "Estucado Brillo 170 g",
+     "Estucado Brillo 200 g",
+     "Estucado Brillo 250 g",
+     "Estucado Brillo 300 g",
+     "Estucado Brillo 350 g",
+     "Estucado Mate 170 g",
+     "Estucado Mate 200 g",
+     "Estucado Mate 250 g",
+     "Estucado Mate 300 g",
+     "Estucado Mate 350 g"
+    ],
+    "value": "Estucado Brillo 300 g"
+   },
+   {
+    "id": "d694",
+    "label": "Plastificado",
+    "type": "select",
+    "options": [
+     "Sí",
+     "No"
+    ],
+    "value": "Sí"
+   },
+   {
+    "id": "d695",
+    "label": "Acabado del plastificado",
+    "type": "select",
+    "options": [
+     "Laminado Brillante",
+     "Laminado Mate"
+    ],
+    "value": "Laminado Mate",
+    "showIf": {
+     "id": "d694",
+     "value": "Sí"
+    }
+   },
+   {
+    "id": "d696",
+    "label": "Caras plastificadas",
+    "type": "select",
+    "options": [
+     "Cara",
+     "Cara/Dorso"
+    ],
+    "value": "Cara",
+    "showIf": {
+     "id": "d694",
+     "value": "Sí"
+    }
+   }
+  ],
+  "delivery": true
+ },
+ {
+  "slug": "papel-de-carta",
+  "path": "/es/oficina/papeleria/papel-de-carta/",
+  "category": "oficina",
+  "sub": "papeleria",
+  "name": "Papel de Carta",
+  "image": "/img/productos/Papel-de-carta.jpg",
+  "images": [
+   "/img/productos/Papel-de-carta.jpg"
+  ],
+  "short": "Es un folio blanco impreso por 1 cara. En la parte superior con el logotipo de la empresa u organización (membrete), y en la parte inferior con los datos como dirección, datos fiscales, etc.",
+  "infoHtml": "<p>¡Envuelve tu correspondencia con estilo con nuestros sobres personalizados de alta calidad! En Imprenta Reyes, te ofrecemos la herramienta perfecta para destacar tu marca o evento desde el primer contacto.</p><ul><li><b>Personalización:</b> Ofrecemos una amplia gama de tamaños, formas y opciones de personalización, puedes elegir desde acabados especiales hasta la inclusión de tu logotipo, asegurando que cada sobre sea una extensión auténtica de tu marca.</li></ul><p>Desde sobres corporativos hasta invitaciones personalizadas, nuestros sobres son la primera impresión que refleja tu atención al detalle y profesionalismo.</p><p>¿Listo para añadir un toque profesional y distintivo a tus sobres? ¡Contáctanos y descubre cómo nuestra impresión de sobres puede elevar la presentación de tu correspondencia!</p>",
+  "deliveryHtml": "<p>Para envíos dentro de Tenerife no se aplicará coste de envío, es decir, son gratuitos. El plazo de entrega te lo indicamos en el presupuesto (plazos estimados no garantizados).</p><p>En cambio, las entregas con destino a las Islas conllevan un recargo que se calcula en base a la dirección, el artículo, su cantidad y peso. Este coste es una estimación inicial y podría aumentar dependiendo de las características específicas del pedido. De ser necesario un pago adicional al ya efectuado, se informará del mismo antes de iniciar la producción del pedido.</p>",
+  "quantity": {
+   "min": 100,
+   "max": 20000,
+   "step": 1,
+   "value": 100
+  },
+  "fields": [
+   {
+    "id": "d570",
+    "label": "Ancho",
+    "type": "number",
+    "value": "212.5",
+    "min": 1,
+    "unit": "mm",
+    "max": 2000
+   },
+   {
+    "id": "d571",
+    "label": "Largo",
+    "type": "number",
+    "value": "299.5",
+    "min": 1,
+    "unit": "mm",
+    "max": 2000
+   },
+   {
+    "id": "d573",
+    "label": "Papel",
+    "type": "select",
+    "options": [
+     "Offset de 80 g"
+    ],
+    "value": "Offset de 80 g"
+   },
+   {
+    "id": "d578",
+    "label": "Tintas cara",
+    "type": "number",
+    "value": "4",
+    "min": 1,
+    "max": 4,
+    "step": 1
+   }
+  ],
+  "delivery": true
+ },
+ {
+  "slug": "mapa-plegado-en-cruz-8-paginas",
+  "path": "/es/folletos/folletos-plegados/mapa-plegado-en-cruz-8-paginas/",
+  "category": "folletos",
+  "sub": "folletos-plegados",
+  "name": "Mapa plegado en cruz 8 páginas",
+  "image": "/img/productos/Mapa-8-cruz.png",
+  "images": [
+   "/img/productos/Mapa-8-cruz.png"
+  ],
+  "short": "Los plegados en cruz son folletos a los que se les aplica dos plegados, uno en la mitad con la hoja horizontal y otro vertical en la mitad de la hoja, de manera que el folleto una vez plegado, ocupa un cuarto respecto a toda la hoja abierta.",
+  "infoHtml": "<p>Descubre el mundo con impresiones de mapas de calidad de Imprenta Reyes. Nuestro equipo experto se asegurará de que cada detalle de tu mapa se reproduzca con la más alta calidad, desde los nombres de las ciudades hasta los contornos de las montañas.</p><p>¿Por qué elegir Imprenta Reyes para tus impresiones de mapas?</p><ul><li>Calidad incomparable.</li><li>Variedad de tamaños.</li><li>Personalización.</li><li>Precios competitivos.</li></ul><p>¡No esperes más para llevar tus proyectos cartográficos al siguiente nivel! Ponte en contacto con Imprenta Reyes hoy mismo y deja que tus mapas cobren vida con nuestra impresión de primera clase.</p>",
+  "deliveryHtml": "<p>Para envíos dentro de Tenerife no se aplicará coste de envío, es decir, son gratuitos. El plazo de entrega te lo indicamos en el presupuesto (plazos estimados no garantizados).</p><p>En cambio, las entregas con destino a las Islas conllevan un recargo que se calcula en base a la dirección, el artículo, su cantidad y peso. Este coste es una estimación inicial y podría aumentar dependiendo de las características específicas del pedido. De ser necesario un pago adicional al ya efectuado, se informará del mismo antes de iniciar la producción del pedido.</p>",
+  "quantity": {
+   "min": 300,
+   "max": 25000,
+   "step": 1,
+   "value": 300
+  },
+  "fields": [
+   {
+    "id": "d479",
+    "label": "Ancho",
+    "type": "number",
+    "value": "105",
+    "min": 1,
+    "unit": "mm",
+    "max": 2000
+   },
+   {
+    "id": "d480",
+    "label": "Largo",
+    "type": "number",
+    "value": "148",
+    "min": 1,
+    "unit": "mm",
+    "max": 2000
+   },
+   {
+    "id": "d485",
+    "label": "Papel",
+    "type": "select",
+    "options": [
+     "Estucado Brillo 90 g",
+     "Estucado Brillo 100 g",
+     "Estucado Brillo 115 g",
+     "Estucado Brillo 130 g",
+     "Estucado Mate 90 g",
+     "Estucado Mate 100 g",
+     "Estucado Mate 115 g",
+     "Estucado Mate 130 g"
+    ],
+    "value": "Estucado Brillo 115 g"
+   }
+  ],
+  "delivery": true
+ },
+ {
+  "slug": "mapa-12-cuerpos",
+  "path": "/es/folletos/folletos-plegados/mapa-12-cuerpos/",
+  "category": "folletos",
+  "sub": "folletos-plegados",
+  "name": "Mapa 12 cuerpos",
+  "image": "/img/productos/Mapa-cruz-12.jpg",
+  "images": [
+   "/img/productos/Mapa-cruz-12.jpg"
+  ],
+  "short": "Los folletos con plegado combinado (mapas) son aquellos sobre los cuales se realizan dos tipologías distintas de plegados, uno en sentido vertical y el otro en horizontal.",
+  "infoHtml": "<p>Descubre el mundo con impresiones de mapas de calidad de Imprenta Reyes. Nuestro equipo experto se asegurará de que cada detalle de tu mapa se reproduzca con la más alta calidad, desde los nombres de las ciudades hasta los contornos de las montañas.</p><p>¿Por qué elegir Imprenta Reyes para tus impresiones de mapas?</p><ul><li>Calidad incomparable.</li><li>Variedad de tamaños.</li><li>Personalización.</li><li>Precios competitivos.</li></ul><p>¡No esperes más para llevar tus proyectos cartográficos al siguiente nivel! Ponte en contacto con Imprenta Reyes hoy mismo y deja que tus mapas cobren vida con nuestra impresión de primera clase.</p>",
+  "deliveryHtml": "<p>Para envíos dentro de Tenerife no se aplicará coste de envío, es decir, son gratuitos. El plazo de entrega te lo indicamos en el presupuesto (plazos estimados no garantizados).</p><p>En cambio, las entregas con destino a las Islas conllevan un recargo que se calcula en base a la dirección, el artículo, su cantidad y peso. Este coste es una estimación inicial y podría aumentar dependiendo de las características específicas del pedido. De ser necesario un pago adicional al ya efectuado, se informará del mismo antes de iniciar la producción del pedido.</p>",
+  "quantity": {
+   "min": 500,
+   "max": 50000,
+   "step": 1,
+   "value": 500
+  },
+  "fields": [
+   {
+    "id": "d544",
+    "label": "Ancho",
+    "type": "number",
+    "value": "100",
+    "min": 1,
+    "unit": "mm",
+    "max": 2000
+   },
+   {
+    "id": "d545",
+    "label": "Largo",
+    "type": "number",
+    "value": "210",
+    "min": 1,
+    "unit": "mm",
+    "max": 2000
+   },
+   {
+    "id": "d550",
+    "label": "Papel",
+    "type": "select",
+    "options": [
+     "Estucado Brillo 90 g",
+     "Estucado Brillo 100 g",
+     "Estucado Brillo 115 g",
+     "Estucado Mate 90 g",
+     "Estucado Mate 100 g",
+     "Estucado Mate 115 g"
+    ],
+    "value": "Estucado Brillo 115 g"
+   }
+  ],
+  "delivery": true
+ },
+ {
+  "slug": "camisetas-de-colores-serigrafia",
+  "path": "/es/impresion-textil/ropa-de-color/camisetas-de-colores-serigrafia/",
+  "category": "impresion-textil",
+  "sub": "ropa-de-color",
+  "name": "Camisetas de Colores Serigrafía",
+  "image": "/img/productos/Camiseta color.jpg",
+  "images": [
+   "/img/productos/Camiseta color.jpg"
+  ],
+  "short": "Camisetas personalizadas con tu logo, texto o el diseño que más te guste.",
+  "infoHtml": "<p>¡Personaliza tu estilo con nuestras camisetas, sudaderas y polos! En Imprenta Reyes, te ofrecemos la oportunidad de presentar un toque único con nuestros textiles personalizados.</p><ul><li><b>Resistentes a lavados:</b> Empleamos tintas de calidad que aseguran una reproducción precisa de tu diseño, logo o mensaje promocional, manteniendo la viveza de los colores lavado tras lavado.</li><li><b>Personalizamos tus prendas:</b> Consigue que tus prendas reflejen tu estilo personal o la identidad de tu marca de manera auténtica, personalizando cada detalle, desde el diseño hasta los colores, tallas y tipos de tela.</li></ul><p>Perfectos como obsequios promocionales, merchandising, uniformes corporativos o para eventos especiales, son una poderosa herramienta para destacar tu marca.</p><p>¿Listo para llevar tu diseño contigo a donde desees? ¡Contáctanos y descubre cómo nuestros textiles personalizados pueden llevar tu mensaje o marca a donde vayas, combinando calidad, estilo y originalidad!</p>",
+  "deliveryHtml": "<p>Para envíos dentro de Tenerife no se aplicará coste de envío, es decir, son gratuitos. El plazo de entrega te lo indicamos en el presupuesto (plazos estimados no garantizados).</p><p>En cambio, las entregas con destino a las Islas conllevan un recargo que se calcula en base a la dirección, el artículo, su cantidad y peso. Este coste es una estimación inicial y podría aumentar dependiendo de las características específicas del pedido. De ser necesario un pago adicional al ya efectuado, se informará del mismo antes de iniciar la producción del pedido.</p>",
+  "quantity": {
+   "min": 1,
+   "max": 100,
+   "step": 1,
+   "value": 1
+  },
+  "fields": [
+   {
+    "id": "d1066",
+    "label": "Talla",
+    "type": "select",
+    "options": [
+     "XS",
+     "S",
+     "M",
+     "L",
+     "XL",
+     "XXL",
+     "XXXL"
+    ],
+    "value": "XS"
+   },
+   {
+    "id": "d1067",
+    "label": "Tinta",
+    "type": "select",
+    "options": [
+     "1/0 plástica",
+     "1/1 plástica",
+     "2/0 plástica",
+     "2/2 plástica",
+     "3/0 plástica",
+     "3/3 plástica",
+     "4/0 plástica",
+     "4/4 plástica",
+     "5/0 plástica",
+     "5/5 plástica",
+     "6/0 plástica",
+     "6/6 plástica"
+    ],
+    "value": "1/0 plástica"
+   }
+  ],
+  "delivery": true
+ },
+ {
+  "slug": "camisetas-de-colores-digital",
+  "path": "/es/impresion-textil/ropa-de-color/camisetas-de-colores-digital/",
+  "category": "impresion-textil",
+  "sub": "ropa-de-color",
+  "name": "Camisetas de Colores Digital",
+  "image": "/img/productos/POLO Grande.jpeg",
+  "images": [
+   "/img/productos/POLO Grande.jpeg"
+  ],
+  "short": "Polos personalizados con tu logo, texto o el diseño que más te guste.",
+  "infoHtml": "<p>¡Personaliza tu estilo con nuestras camisetas, sudaderas y polos! En Imprenta Reyes, te ofrecemos la oportunidad de presentar un toque único con nuestros textiles personalizados.</p><ul><li><b>Resistentes a lavados:</b> Empleamos tintas de calidad que aseguran una reproducción precisa de tu diseño, logo o mensaje promocional, manteniendo la viveza de los colores lavado tras lavado.</li><li><b>Personalizamos tus prendas:</b> Consigue que tus prendas reflejen tu estilo personal o la identidad de tu marca de manera auténtica, personalizando cada detalle, desde el diseño hasta los colores, tallas y tipos de tela.</li></ul><p>Perfectos como obsequios promocionales, merchandising, uniformes corporativos o para eventos especiales, son una poderosa herramienta para destacar tu marca.</p><p>¿Listo para llevar tu diseño contigo a donde desees? ¡Contáctanos y descubre cómo nuestros textiles personalizados pueden llevar tu mensaje o marca a donde vayas, combinando calidad, estilo y originalidad!</p>",
+  "deliveryHtml": "<p>Para envíos dentro de Tenerife no se aplicará coste de envío, es decir, son gratuitos. El plazo de entrega te lo indicamos en el presupuesto (plazos estimados no garantizados).</p><p>En cambio, las entregas con destino a las Islas conllevan un recargo que se calcula en base a la dirección, el artículo, su cantidad y peso. Este coste es una estimación inicial y podría aumentar dependiendo de las características específicas del pedido. De ser necesario un pago adicional al ya efectuado, se informará del mismo antes de iniciar la producción del pedido.</p>",
+  "quantity": {
+   "min": 1,
+   "max": 100,
+   "step": 1,
+   "value": 1
+  },
+  "fields": [
+   {
+    "id": "d1049",
+    "label": "Talla",
+    "type": "select",
+    "options": [
+     "XS",
+     "S",
+     "M",
+     "L",
+     "XL",
+     "XXL",
+     "XXXL"
+    ],
+    "value": "XS"
+   }
+  ],
+  "delivery": true
+ },
+ {
+  "slug": "camisetas-blancas-serigrafia",
+  "path": "/es/impresion-textil/ropa-blanca/camisetas-blancas-serigrafia/",
+  "category": "impresion-textil",
+  "sub": "ropa-blanca",
+  "name": "Camisetas Blancas Serigrafía",
+  "image": "/img/productos/SUDADERA copia.jpg",
+  "images": [
+   "/img/productos/SUDADERA copia.jpg"
+  ],
+  "short": "Camisetas personalizadas con tu logo, texto o el diseño que más te guste.",
+  "infoHtml": "<p>¡Personaliza tu estilo con nuestras camisetas, sudaderas y polos! En Imprenta Reyes, te ofrecemos la oportunidad de presentar un toque único con nuestros textiles personalizados.</p><ul><li><b>Resistentes a lavados:</b> Empleamos tintas de calidad que aseguran una reproducción precisa de tu diseño, logo o mensaje promocional, manteniendo la viveza de los colores lavado tras lavado.</li><li><b>Personalizamos tus prendas:</b> Consigue que tus prendas reflejen tu estilo personal o la identidad de tu marca de manera auténtica, personalizando cada detalle, desde el diseño hasta los colores, tallas y tipos de tela.</li></ul><p>Perfectos como obsequios promocionales, merchandising, uniformes corporativos o para eventos especiales, son una poderosa herramienta para destacar tu marca.</p><p>¿Listo para llevar tu diseño contigo a donde desees? ¡Contáctanos y descubre cómo nuestros textiles personalizados pueden llevar tu mensaje o marca a donde vayas, combinando calidad, estilo y originalidad!</p>",
+  "deliveryHtml": "<p>Para envíos dentro de Tenerife no se aplicará coste de envío, es decir, son gratuitos. El plazo de entrega te lo indicamos en el presupuesto (plazos estimados no garantizados).</p><p>En cambio, las entregas con destino a las Islas conllevan un recargo que se calcula en base a la dirección, el artículo, su cantidad y peso. Este coste es una estimación inicial y podría aumentar dependiendo de las características específicas del pedido. De ser necesario un pago adicional al ya efectuado, se informará del mismo antes de iniciar la producción del pedido.</p>",
+  "quantity": {
+   "min": 1,
+   "max": 100,
+   "step": 1,
+   "value": 1
+  },
+  "fields": [
+   {
+    "id": "d1057",
+    "label": "Talla",
+    "type": "select",
+    "options": [
+     "XS",
+     "S",
+     "M",
+     "L",
+     "XL",
+     "XXL",
+     "XXXL"
+    ],
+    "value": "XS"
+   },
+   {
+    "id": "d1058",
+    "label": "Tinta",
+    "type": "select",
+    "options": [
+     "1/0 plástica",
+     "1/1 plástica",
+     "2/0 plástica",
+     "2/2 plástica",
+     "3/0 plástica",
+     "3/3 plástica",
+     "4/0 plástica",
+     "4/4 plástica",
+     "5/0 plástica",
+     "5/5 plástica",
+     "6/0 plástica",
+     "6/6 plástica"
+    ],
+    "value": "1/0 plástica"
+   }
+  ],
+  "delivery": true
+ },
+ {
+  "slug": "vinilo",
+  "path": "/es/gran-formato/flexible/vinilo/",
+  "category": "gran-formato",
+  "sub": "flexible",
+  "name": "Vinilo",
+  "image": "/img/productos/Vinilo.jpg",
+  "images": [
+   "/img/productos/Vinilo.jpg"
+  ],
+  "short": "El vinilo es un derivado del plástico, convertido en una película autoadhesiva la cual es utilizada en la rotulación de superficies o para la decoración de interiores y exteriores.",
+  "infoHtml": "<p>¡Vinilos de alta calidad para todos tus proyectos! En Imprenta Reyes, ofrecemos vinilos monoméricos y poliméricos, así como vinilos plastificados en mate y brillo, ideales para cualquier necesidad. Ya sea para exteriores, vehículos, carteles o decoración, nuestros vinilos destacan por su resistencia, durabilidad y fácil aplicación.</p><ul><li><b>Monomérico:</b> Perfecto para aplicaciones temporales.</li><li><b>Polimérico:</b> Ideal para uso prolongado, resistente a condiciones climáticas.</li><li><b>Plastificado Mate/Brillo:</b> Ofrece mayor protección y un acabado profesional. Haz que tus ideas se vean como nunca con Imprenta Reyes. ¡Contáctanos y transforma tu mensaje en algo visualmente impactante!</li></ul>",
+  "deliveryHtml": "<p>Para envíos dentro de Tenerife no se aplicará coste de envío, es decir, son gratuitos. El plazo de entrega te lo indicamos en el presupuesto (plazos estimados no garantizados).</p><p>En cambio, las entregas con destino a las Islas conllevan un recargo que se calcula en base a la dirección, el artículo, su cantidad y peso. Este coste es una estimación inicial y podría aumentar dependiendo de las características específicas del pedido. De ser necesario un pago adicional al ya efectuado, se informará del mismo antes de iniciar la producción del pedido.</p>",
+  "quantity": {
+   "min": 1,
+   "max": 100,
+   "step": 1,
+   "value": 1
+  },
+  "fields": [
+   {
+    "id": "d950",
+    "label": "Ancho visual",
+    "type": "number",
+    "value": "1000",
+    "min": 1,
+    "unit": "mm"
+   },
+   {
+    "id": "d949",
+    "label": "Alto visual",
+    "type": "number",
+    "value": "600",
+    "min": 1,
+    "unit": "mm"
+   },
+   {
+    "id": "d953",
+    "label": "Material",
+    "type": "select",
+    "options": [
+     "Vinilo monomérico laminado brillo",
+     "Vinilo monomérico laminado mate",
+     "Vinilo polimérico laminado brillo",
+     "Vinilo polimérico laminado mate",
+     "Vinilo mate monomérico",
+     "Vinilo brillo polimérico",
+     "Vinilo brillo monomérico",
+     "Vinilo mate polimérico"
+    ],
+    "value": "Vinilo monomérico laminado brillo"
+   }
+  ],
+  "delivery": true
+ },
+ {
+  "slug": "lona",
+  "path": "/es/gran-formato/flexible/lona/",
+  "category": "gran-formato",
+  "sub": "flexible",
+  "name": "Lona",
+  "image": "/img/productos/Lonas.jpg",
+  "images": [
+   "/img/productos/Lonas.jpg"
+  ],
+  "short": "Las lonas son soportes publicitarios resistentes y de alta calidad que pueden instalarse sobre cualquier superficie.",
+  "infoHtml": "<p>¡Dale impacto a tus mensajes con nuestras lonas de gran formato de alta calidad! En Imprenta Reyes, ofrecemos la oportunidad de destacar con lonas personalizadas para tus eventos, promociones o campañas publicitarias.</p><ul><li><b>Durabilidad y calidad de impresión:</b> Utilizamos materiales resistentes que aseguran la longevidad de tus diseños, manteniendo la nitidez de los colores y la definición del mensaje incluso en exteriores.</li><li><b>Personalización:</b> Ofrecemos lonas que se adapten perfectamente a tus necesidades, ya sea para anunciar eventos, promocionar tu negocio o dar visibilidad a tu marca, personalizamos cada detalle: desde el diseño hasta el tamaño, forma y acabado.</li></ul><p>Ofrecemos tanto lonas simples, como microperforadas. Perfectas para vallas publicitarias, decoración de fachadas, eventos al aire libre o cualquier espacio exterior, nuestras lonas de gran formato son una poderosa herramienta de marketing visual.</p><p>¿Listo para captar la atención de tu público? ¡Contáctanos y descubre cómo nuestras lonas de gran formato pueden ser la solución perfecta para transmitir tus mensajes con impacto y profesionalismo en cualquier entorno!</p>",
+  "deliveryHtml": "<p>Para envíos dentro de Tenerife no se aplicará coste de envío, es decir, son gratuitos. El plazo de entrega te lo indicamos en el presupuesto (plazos estimados no garantizados).</p><p>En cambio, las entregas con destino a las Islas conllevan un recargo que se calcula en base a la dirección, el artículo, su cantidad y peso. Este coste es una estimación inicial y podría aumentar dependiendo de las características específicas del pedido. De ser necesario un pago adicional al ya efectuado, se informará del mismo antes de iniciar la producción del pedido.</p>",
+  "quantity": {
+   "min": 1,
+   "max": 100,
+   "step": 1,
+   "value": 1
+  },
+  "fields": [
+   {
+    "id": "d1124",
+    "label": "Ancho visual",
+    "type": "number",
+    "value": "1000",
+    "min": 1,
+    "unit": "mm"
+   },
+   {
+    "id": "d1125",
+    "label": "Alto visual",
+    "type": "number",
+    "value": "600",
+    "min": 1,
+    "unit": "mm"
+   },
+   {
+    "id": "d1122",
+    "label": "Material",
+    "type": "select",
+    "options": [
+     "Lona Microperforada",
+     "Lona"
+    ],
+    "value": "Lona Microperforada"
+   }
+  ],
+  "delivery": true
+ },
+ {
+  "slug": "roll-up",
+  "path": "/es/gran-formato/flexible/roll-up/",
+  "category": "gran-formato",
+  "sub": "flexible",
+  "name": "Roll Up",
+  "image": "/img/productos/Roll-up.jpg",
+  "images": [
+   "/img/productos/Roll-up.jpg"
+  ],
+  "short": "Expositores o Display publicitarios enrollables.",
+  "infoHtml": "<p>¡Destaca tu marca en cualquier lugar con nuestros roll ups de alta calidad! En Imprenta Reyes, te ofrecemos una solución portátil y llamativa para tus necesidades de promoción y marketing.</p><ul><li><b>Diseño retráctil:</b> Permite un montaje rápido y sencillo en cuestión de segundos.</li><li><b>Impresión de alta calidad:</b> Garantiza colores vibrantes y detalles precisos.</li><li><b>Materiales duraderos:</b> Aseguran la resistencia y la longevidad del producto.</li></ul><p>Desde mensajes promocionales hasta información detallada, los roll ups son una forma efectiva de comunicar tu mensaje de manera impactante.</p><p>¿Listo para tener la herramienta perfecta para tus eventos? ¡Contáctanos y descubre cómo llevar tu presentación o promoción al siguiente nivel con nuestros roll ups de calidad profesional!</p>",
+  "deliveryHtml": "<p>Para envíos dentro de Tenerife no se aplicará coste de envío, es decir, son gratuitos. El plazo de entrega te lo indicamos en el presupuesto (plazos estimados no garantizados).</p><p>En cambio, las entregas con destino a las Islas conllevan un recargo que se calcula en base a la dirección, el artículo, su cantidad y peso. Este coste es una estimación inicial y podría aumentar dependiendo de las características específicas del pedido. De ser necesario un pago adicional al ya efectuado, se informará del mismo antes de iniciar la producción del pedido.</p>",
+  "quantity": {
+   "min": 1,
+   "max": 50,
+   "step": 1,
+   "value": 1
+  },
+  "fields": [
+   {
+    "id": "d1156",
+    "label": "Material",
+    "type": "select",
+    "options": [
+     "85x205",
+     "120x205"
+    ],
+    "value": "85x205"
+   }
+  ],
+  "delivery": true
+ },
+ {
+  "slug": "bolsas-de-papel-digital",
+  "path": "/es/bolsas/bolsas-de-papel/bolsas-de-papel-digital/",
+  "category": "bolsas",
+  "sub": "bolsas-de-papel",
+  "name": "Bolsas de Papel Digital",
+  "image": "/img/productos/Bolsa.jpg",
+  "images": [
+   "/img/productos/Bolsa.jpg"
+  ],
+  "short": "Bolsas de Papel Asa Rizada impresión todo color (Digital).",
+  "infoHtml": "<p>¡Personaliza tus bolsas de papel con impresiones de alta calidad que reflejen la esencia de tu marca! En Imprenta Reyes, te ofrecemos servicios de impresión que transforman las bolsas en poderosas herramientas de marketing.</p><ul><li><b>Durabilidad y calidad:</b> Utilizamos tecnología de vanguardia y tintas de alta calidad que garantizan una reproducción fiel de los diseños, logotipos o mensajes promocionales.</li><li><b>Opciones de personalización:</b> Ofrecemos bolsas únicas que potencien la identidad de tu marca y capten la atención de tus clientes, personalizando cada detalle, desde el diseño hasta el tipo de impresión, colores y acabados.</li></ul><p>Perfectas para promocionar eventos, tiendas, regalos corporativos o para el embalaje de productos, nuestras bolsas de papel impresas añaden un valor estético y promocional.</p><p>¿Listo para promocionar tu marca de forma práctica y atractiva? ¡Contáctanos y descubre cómo nuestra impresión en bolsas de papel puede elevar el impacto de tu marca y dejar una impresión duradera en tus clientes!</p>",
+  "deliveryHtml": "<p>Para envíos dentro de Tenerife no se aplicará coste de envío, es decir, son gratuitos. El plazo de entrega te lo indicamos en el presupuesto (plazos estimados no garantizados).</p><p>En cambio, las entregas con destino a las Islas conllevan un recargo que se calcula en base a la dirección, el artículo, su cantidad y peso. Este coste es una estimación inicial y podría aumentar dependiendo de las características específicas del pedido. De ser necesario un pago adicional al ya efectuado, se informará del mismo antes de iniciar la producción del pedido.</p>",
+  "quantity": {
+   "min": 200,
+   "max": 3000,
+   "step": 200,
+   "value": 200
+  },
+  "fields": [
+   {
+    "id": "d1233",
+    "label": "Tamaño",
+    "type": "select",
+    "options": [
+     "22x23x9 Blanca",
+     "25x31x11 Blanca",
+     "30x29x18 Blanca",
+     "32x40x12 Blanca",
+     "22x23x9 Kraft",
+     "25x31x11 Kraft",
+     "30x29x18 Kraft",
+     "32x40x12 Kraft"
+    ],
+    "value": "22x23x9 Blanca"
+   },
+   {
+    "id": "d1230",
+    "label": "Impresión",
+    "type": "select",
+    "options": [
+     "1 Cara",
+     "2 Caras"
+    ],
+    "value": "1 Cara"
+   }
+  ],
+  "delivery": true
+ },
+ {
+  "slug": "bolsas-notejido-digital-blanca",
+  "path": "/es/bolsas/bolsas-notejido/bolsas-notejido-digital-blanca/",
+  "category": "bolsas",
+  "sub": "bolsas-notejido",
+  "name": "Bolsas Notejido Digital (blanca)",
+  "image": "/img/productos/Bolsa notejido.jpg",
+  "images": [
+   "/img/productos/Bolsa notejido.jpg"
+  ],
+  "short": "Las bolsas de no tejido se caracterizan por su textura y respeto al medio ambiente en su proceso de producción, dado que es sin agua y libre de contaminantes.",
+  "infoHtml": "<p>¡Eleva tu marca con nuestras bolsas de no tejido personalizadas y sostenibles! En Imprenta Reyes, te ofrecemos la oportunidad de promover tu negocio de manera eco-amigable con bolsas resistentes y reutilizables.</p><ul><li><b>Durabilidad y versatilidad:</b> Empleamos tecnología de vanguardia y tintas de calidad que garantizan una reproducción fiel de tu diseño, logotipo o mensaje promocional en estas bolsas duraderas y resistentes.</li><li><b>Personalización:</b> Ofrecemos bolsas únicas que reflejen la identidad de tu marca y comuniquen tu mensaje de manera efectiva, personalizando cada detalle.</li></ul><p>Perfectas como regalos corporativos, para eventos promocionales o como parte de tu estrategia de marketing, nuestras bolsas de no tejido impresas ofrecen un alto impacto visual.</p><p>¿Listo para potenciar la visibilidad de tu marca de forma profesional? ¡Contáctanos y descubre cómo nuestras bolsas de no tejido personalizadas pueden ser la elección ideal para destacar y transmitir un mensaje eco-responsable!</p>",
+  "deliveryHtml": "<p>Para envíos dentro de Tenerife no se aplicará coste de envío, es decir, son gratuitos. El plazo de entrega te lo indicamos en el presupuesto (plazos estimados no garantizados).</p><p>En cambio, las entregas con destino a las Islas conllevan un recargo que se calcula en base a la dirección, el artículo, su cantidad y peso. Este coste es una estimación inicial y podría aumentar dependiendo de las características específicas del pedido. De ser necesario un pago adicional al ya efectuado, se informará del mismo antes de iniciar la producción del pedido.</p>",
+  "quantity": {
+   "min": 200,
+   "max": 3000,
+   "step": 200,
+   "value": 200
+  },
+  "fields": [
+   {
+    "id": "d1360",
+    "label": "Tamaño",
+    "type": "select",
+    "options": [
+     "34x26x8 Blanca",
+     "42x40x10 Blanca",
+     "17x40x10 Blanca",
+     "30x40x10 Blanca"
+    ],
+    "value": "34x26x8 Blanca"
+   },
+   {
+    "id": "d1357",
+    "label": "Impresión",
+    "type": "select",
+    "options": [
+     "1 Cara",
+     "2 Caras"
+    ],
+    "value": "1 Cara"
+   }
+  ],
+  "delivery": true
+ },
+ {
+  "slug": "carton-pluma",
+  "path": "/es/gran-formato/rigidos/carton-pluma/",
+  "category": "gran-formato",
+  "sub": "rigidos",
+  "name": "Cartón Pluma",
+  "image": "/img/productos/VINILO copia.jpg",
+  "images": [
+   "/img/productos/VINILO copia.jpg"
+  ],
+  "short": "El cartón pluma es una plancha de poliestireno expandido recubierto por dos caras de cartón habitualmente de color blanco. Se caracteriza por ser un material de gran rigidez y de muy poco peso.",
+  "infoHtml": "<p>¡Dale vida a tus ideas con Imprenta Reyes! Descubre nuestra nueva opción de impresión en vinilo sobre cartón pluma, la combinación perfecta de calidad y versatilidad para tus proyectos.</p><p>¿Qué hace que nuestro servicio sea único? En Imprenta Reyes, nos comprometemos a ofrecerte resultados excepcionales. Nuestro proceso de impresión de última generación garantiza colores vibrantes y detalles nítidos en cada proyecto. El vinilo sobre cartón pluma es la solución ideal para carteles, señalización, exhibiciones en eventos, decoración de interiores y mucho más.</p><p>¿Por qué elegir vinilo sobre cartón pluma? Esta opción combina la durabilidad y ligereza del cartón pluma con la versatilidad del vinilo. Obtén una superficie lisa y resistente que resalta tus diseños, perfecta para captar la atención de tu audiencia.</p>",
+  "deliveryHtml": "<p>Para envíos dentro de Tenerife no se aplicará coste de envío, es decir, son gratuitos. El plazo de entrega te lo indicamos en el presupuesto (plazos estimados no garantizados).</p><p>En cambio, las entregas con destino a las Islas conllevan un recargo que se calcula en base a la dirección, el artículo, su cantidad y peso. Este coste es una estimación inicial y podría aumentar dependiendo de las características específicas del pedido. De ser necesario un pago adicional al ya efectuado, se informará del mismo antes de iniciar la producción del pedido.</p>",
+  "quantity": {
+   "min": 1,
+   "max": 1000,
+   "step": 1,
+   "value": 1
+  },
+  "fields": [
+   {
+    "id": "d985",
+    "label": "Ancho visual",
+    "type": "number",
+    "value": "1000",
+    "min": 1,
+    "unit": "mm"
+   },
+   {
+    "id": "d984",
+    "label": "Alto visual",
+    "type": "number",
+    "value": "600",
+    "min": 1,
+    "unit": "mm"
+   },
+   {
+    "id": "d987",
+    "label": "Material",
+    "type": "select",
+    "options": [
+     "Cartón pluma Polimérico Brillo",
+     "Cartón pluma Monomérico Brillo",
+     "Cartón pluma Laminado Monomérico Brillo",
+     "Cartón pluma Laminado Polimérico Brillo",
+     "Cartón pluma Laminado Monomérico Mate",
+     "Cartón pluma Laminado Polimérico Mate",
+     "Cartón pluma Monomérico Mate",
+     "Cartón pluma Polimérico Mate"
+    ],
+    "value": "Cartón pluma Polimérico Brillo"
+   }
+  ],
+  "delivery": true
+ },
+ {
+  "slug": "pvc",
+  "path": "/es/gran-formato/rigidos/pvc/",
+  "category": "gran-formato",
+  "sub": "rigidos",
+  "name": "PVC",
+  "image": "/img/productos/PVC-mockup.jpg",
+  "images": [
+   "/img/productos/PVC-mockup.jpg"
+  ],
+  "short": "El PVC es un soporte que consiste en la impresión de un vinilo adhesivo pegado sobre una plancha de PVC.",
+  "infoHtml": "<p>¡Destaca con estilo con Imprenta Reyes! Descubre nuestra opción de impresión en vinilo sobre PVC, la combinación perfecta de durabilidad y calidad de impresión. El PVC ofrece una superficie resistente y versátil que resalta tus diseños con colores vibrantes y detalles precisos. Ya sea para señalización exterior, cartelería promocional o decoración de interiores, el vinilo sobre PVC es la elección ideal para proyectos que requieren impacto visual y durabilidad. Ofrecemos vinilos mate y brillo, para exterior (polimérico) y para interior (monomérico) y el acabado de laminado mate o brillo para mayor durabilidad. En Imprenta Reyes, nos comprometemos a brindarte resultados excepcionales. Nuestro equipo de expertos en impresión asegura un acabado impecable en cada proyecto, con una atención personalizada y un servicio rápido y confiable. Eleva tus proyectos al siguiente nivel con nuestra opción de vinilo sobre PVC. ¡Contáctanos hoy mismo y descubre cómo podemos hacer realidad tus ideas!</p>",
+  "deliveryHtml": "<p>Para envíos dentro de Tenerife no se aplicará coste de envío, es decir, son gratuitos. El plazo de entrega te lo indicamos en el presupuesto (plazos estimados no garantizados).</p><p>En cambio, las entregas con destino a las Islas conllevan un recargo que se calcula en base a la dirección, el artículo, su cantidad y peso. Este coste es una estimación inicial y podría aumentar dependiendo de las características específicas del pedido. De ser necesario un pago adicional al ya efectuado, se informará del mismo antes de iniciar la producción del pedido.</p>",
+  "quantity": {
+   "min": 1,
+   "max": 1000,
+   "step": 1,
+   "value": 1
+  },
+  "fields": [
+   {
+    "id": "d1090",
+    "label": "Ancho visual",
+    "type": "number",
+    "value": "1000",
+    "min": 1,
+    "unit": "mm"
+   },
+   {
+    "id": "d1091",
+    "label": "Alto visual",
+    "type": "number",
+    "value": "600",
+    "min": 1,
+    "unit": "mm"
+   },
+   {
+    "id": "d1088",
+    "label": "Material",
+    "type": "select",
+    "options": [
+     "PVC Brillo Polimérico",
+     "PVC Brillo Monomérico",
+     "PVC Laminado Brillo Monomérico",
+     "PVC Laminado Brillo Polimérico",
+     "PVC Laminado Mate Monomérico",
+     "PVC Laminado Mate Polimérico",
+     "PVC Mate Monomérico",
+     "PVC Mate Polimérico"
+    ],
+    "value": "PVC Brillo Polimérico"
+   }
+  ],
+  "delivery": true
+ },
+ {
+  "slug": "tarjeta-de-visita-troquelada",
+  "path": "/es/oficina/tarjetas-de-visita/tarjeta-de-visita-troquelada/",
+  "category": "oficina",
+  "sub": "tarjetas-de-visita",
+  "name": "Tarjeta de visita troquelada",
+  "image": "/img/productos/Tarjeta-de-visita-troqueladas.jpg",
+  "images": [
+   "/img/productos/Tarjeta-de-visita-troqueladas.jpg"
+  ],
+  "short": "Las tarjetas de visita o tarjetas de presentación recogen los principales datos de contacto de una persona y se suelen entregar en la primera entrevista o como forma de identificación.",
+  "infoHtml": "<p>¡Haz brillar tu negocio con tarjetas de visita impactantes! En Imprenta Reyes, ofrecemos una amplia gama de opciones para que tu tarjeta de presentación sea única y represente a la perfección tu marca. Nuestras tarjetas están diseñadas para destacar y dejar una marca duradera en cada encuentro. Con una gama de opciones de personalización, desde diseños elegantes hasta creativos, puedes representar perfectamente tu marca y personalidad. Además, ofrecemos una calidad excepcional a precios competitivos. ¡Haz que tu tarjeta sea la que todos recuerden! Desde acabados elegantes hasta diseños personalizados, nuestras tarjetas te permitirán convertir tu visión en realidad y se destacarán entre la multitud.</p><p>¿Listo para crear una primera impresión memorable para tu negocio? ¡Contáctanos y descubre cómo nuestras tarjetas pueden llevar tu imagen corporativa al siguiente nivel!</p>",
+  "deliveryHtml": "<p>Para envíos dentro de Tenerife no se aplicará coste de envío, es decir, son gratuitos. El plazo de entrega te lo indicamos en el presupuesto (plazos estimados no garantizados).</p><p>En cambio, las entregas con destino a las Islas conllevan un recargo que se calcula en base a la dirección, el artículo, su cantidad y peso. Este coste es una estimación inicial y podría aumentar dependiendo de las características específicas del pedido. De ser necesario un pago adicional al ya efectuado, se informará del mismo antes de iniciar la producción del pedido.</p>",
+  "quantity": {
+   "min": 100,
+   "max": null,
+   "step": 1,
+   "value": 100
+  },
+  "fields": [
+   {
+    "id": "d935",
+    "label": "Ancho",
+    "type": "number",
+    "value": "85",
+    "min": 1,
+    "unit": "mm"
+   },
+   {
+    "id": "d934",
+    "label": "Largo",
+    "type": "number",
+    "value": "55",
+    "min": 1,
+    "unit": "mm"
+   },
+   {
+    "id": "d932",
+    "label": "Papel",
+    "type": "select",
+    "options": [
+     "Estucado Brillo 300 g",
+     "Estucado Brillo 350 g",
+     "Estucado Mate 300 g",
+     "Estucado Mate 350 g"
+    ],
+    "value": "Estucado Mate 300 g"
+   },
+   {
+    "id": "d905",
+    "label": "Tamaño del troquel",
+    "type": "select",
+    "options": [
+     "Troquel Pequeño"
+    ],
+    "value": "Troquel Pequeño"
+   },
+   {
+    "id": "d931",
+    "label": "Plastificado",
+    "type": "select",
+    "options": [
+     "Sí",
+     "No"
+    ],
+    "value": "Sí"
+   },
+   {
+    "id": "d930",
+    "label": "Acabado del plastificado",
+    "type": "select",
+    "options": [
+     "Laminado Brillante",
+     "Laminado Mate"
+    ],
+    "value": "Laminado Brillante",
+    "showIf": {
+     "id": "d931",
+     "value": "Sí"
+    }
+   },
+   {
+    "id": "d909",
+    "label": "Caras plastificadas",
+    "type": "select",
+    "options": [
+     "Cara",
+     "Cara/Dorso"
+    ],
+    "value": "Cara",
+    "showIf": {
+     "id": "d931",
+     "value": "Sí"
+    }
+   },
+   {
+    "id": "d919",
+    "label": "Tintas cara",
+    "type": "number",
+    "value": "4",
+    "min": 1,
+    "max": 4,
+    "step": 1
+   },
+   {
+    "id": "d918",
+    "label": "Tintas dorso (0 = solo cara)",
+    "type": "number",
+    "value": "0",
+    "min": 0,
+    "max": 4,
+    "step": 1
+   }
+  ],
+  "delivery": true
+ },
+ {
+  "slug": "bolsas-de-tela-algodon-serigrafia",
+  "path": "/es/bolsas/bolsas-de-tela-algodon/bolsas-de-tela-algodon-serigrafia/",
+  "category": "bolsas",
+  "sub": "bolsas-de-tela-algodon",
+  "name": "Bolsas de Tela (algodón) Serigrafía",
+  "image": "/img/productos/Bolsa algodon.jpg",
+  "images": [
+   "/img/productos/Bolsa algodon.jpg"
+  ],
+  "short": "Bolsas de Tela (algodón) Impresas en tintas planas (serigrafía).",
+  "infoHtml": "<p>¡Personaliza tus bolsas de tela con impresiones de alta calidad que reflejen la esencia de tu marca! En Imprenta Reyes, te ofrecemos servicios de impresión que transforman las bolsas en poderosas herramientas de marketing.</p><ul><li><b>Durabilidad y calidad:</b> Utilizamos tecnología de vanguardia y tintas de alta calidad que garantizan una reproducción fiel de los diseños, logotipos o mensajes promocionales.</li><li><b>Opciones de personalización:</b> Ofrecemos bolsas únicas que potencien la identidad de tu marca y capten la atención de tus clientes, personalizando cada detalle, desde el diseño hasta el tipo de impresión, colores y acabados.</li></ul><p>Perfectas para promocionar eventos, tiendas, regalos corporativos o para el embalaje de productos, nuestras bolsas de papel impresas añaden un valor estético y promocional.</p><p>¿Listo para promocionar tu marca de forma práctica y atractiva? ¡Contáctanos y descubre cómo nuestra impresión en bolsas de papel puede elevar el impacto de tu marca y dejar una impresión duradera en tus clientes!</p>",
+  "deliveryHtml": "<p>Para envíos dentro de Tenerife no se aplicará coste de envío, es decir, son gratuitos. El plazo de entrega te lo indicamos en el presupuesto (plazos estimados no garantizados).</p><p>En cambio, las entregas con destino a las Islas conllevan un recargo que se calcula en base a la dirección, el artículo, su cantidad y peso. Este coste es una estimación inicial y podría aumentar dependiendo de las características específicas del pedido. De ser necesario un pago adicional al ya efectuado, se informará del mismo antes de iniciar la producción del pedido.</p>",
+  "quantity": {
+   "min": 200,
+   "max": null,
+   "step": 200,
+   "value": 200
+  },
+  "fields": [
+   {
+    "id": "d1297",
+    "label": "Tamaño",
+    "type": "select",
+    "options": [
+     "38x42 Crudo",
+     "45x36x13 Crudo"
+    ],
+    "value": "38x42 Crudo"
+   },
+   {
+    "id": "d1296",
+    "label": "Tinta",
+    "type": "select",
+    "options": [
+     "1/0 plástica",
+     "1/1 plástica",
+     "2/0 plástica",
+     "2/2 plástica",
+     "3/0 plástica",
+     "3/3 plástica",
+     "4/0 plástica",
+     "4/4 plástica",
+     "5/0 plástica",
+     "5/5 plástica",
+     "6/0 plástica",
+     "6/6 plástica"
+    ],
+    "value": "1/0 plástica"
+   }
+  ],
+  "delivery": true
+ },
+ {
+  "slug": "bolsa-notejido-serigrafia",
+  "path": "/es/bolsas/bolsas-notejido/bolsa-notejido-serigrafia/",
+  "category": "bolsas",
+  "sub": "bolsas-notejido",
+  "name": "Bolsa Notejido Serigrafía",
+  "image": "/img/productos/Bolsa notejido.jpg",
+  "images": [
+   "/img/productos/Bolsa notejido.jpg"
+  ],
+  "short": "Las bolsas de no tejido se caracterizan por su textura y respeto al medio ambiente en su proceso de producción, dado que es sin agua y libre de contaminantes.",
+  "infoHtml": "<p>¡Eleva tu marca con nuestras bolsas de no tejido personalizadas y sostenibles! En Imprenta Reyes, te ofrecemos la oportunidad de promover tu negocio de manera eco-amigable con bolsas resistentes y reutilizables.</p><ul><li><b>Durabilidad y versatilidad:</b> Empleamos tecnología de vanguardia y tintas de calidad que garantizan una reproducción fiel de tu diseño, logotipo o mensaje promocional en estas bolsas duraderas y resistentes.</li><li><b>Personalización:</b> Ofrecemos bolsas únicas que reflejen la identidad de tu marca y comuniquen tu mensaje de manera efectiva, personalizando cada detalle.</li></ul><p>Perfectas como regalos corporativos, para eventos promocionales o como parte de tu estrategia de marketing, nuestras bolsas de no tejido impresas ofrecen un alto impacto visual.</p><p>¿Listo para potenciar la visibilidad de tu marca de forma profesional? ¡Contáctanos y descubre cómo nuestras bolsas de no tejido personalizadas pueden ser la elección ideal para destacar y transmitir un mensaje eco-responsable!</p>",
+  "deliveryHtml": "<p>Para envíos dentro de Tenerife no se aplicará coste de envío, es decir, son gratuitos. El plazo de entrega te lo indicamos en el presupuesto (plazos estimados no garantizados).</p><p>En cambio, las entregas con destino a las Islas conllevan un recargo que se calcula en base a la dirección, el artículo, su cantidad y peso. Este coste es una estimación inicial y podría aumentar dependiendo de las características específicas del pedido. De ser necesario un pago adicional al ya efectuado, se informará del mismo antes de iniciar la producción del pedido.</p>",
+  "quantity": {
+   "min": 200,
+   "max": 3000,
+   "step": 200,
+   "value": 200
+  },
+  "fields": [
+   {
+    "id": "d1392",
+    "label": "Tamaño",
+    "type": "select",
+    "options": [
+     "34x26x8 Blanca",
+     "42x40x10 Blanca",
+     "17x40x10 Blanca",
+     "30x40x10 Blanca",
+     "34x26x8 Negra",
+     "42x40x10 Negra",
+     "17x40x10 Burdeos",
+     "17x40x10 Negra",
+     "30x40x10 Negra"
+    ],
+    "value": "34x26x8 Blanca"
+   },
+   {
+    "id": "d1391",
+    "label": "Tinta",
+    "type": "select",
+    "options": [
+     "1/0 plástica",
+     "1/1 plástica",
+     "2/0 plástica",
+     "2/2 plástica",
+     "3/0 plástica",
+     "3/3 plástica",
+     "4/0 plástica",
+     "4/4 plástica",
+     "5/0 plástica",
+     "5/5 plástica",
+     "6/0 plástica",
+     "6/6 plástica"
+    ],
+    "value": "1/0 plástica"
+   }
+  ],
+  "delivery": true
+ },
+ {
+  "slug": "bolsa-de-papel-serigrafia",
+  "path": "/es/bolsas/bolsas-de-papel/bolsa-de-papel-serigrafia/",
+  "category": "bolsas",
+  "sub": "bolsas-de-papel",
+  "name": "Bolsa de Papel Serigrafía",
+  "image": "/img/productos/Bolsa papel.jpg",
+  "images": [
+   "/img/productos/Bolsa papel.jpg"
+  ],
+  "short": "Bolsas de Papel Asa Rizada impresión con tintas planas (Serigrafía).",
+  "infoHtml": "<p>¡Personaliza tus bolsas de papel con impresiones de alta calidad que reflejen la esencia de tu marca! En Imprenta Reyes, te ofrecemos servicios de impresión que transforman las bolsas en poderosas herramientas de marketing.</p><ul><li><b>Durabilidad y calidad:</b> Utilizamos tecnología de vanguardia y tintas de alta calidad que garantizan una reproducción fiel de los diseños, logotipos o mensajes promocionales.</li><li><b>Opciones de personalización:</b> Ofrecemos bolsas únicas que potencien la identidad de tu marca y capten la atención de tus clientes, personalizando cada detalle, desde el diseño hasta el tipo de impresión, colores y acabados.</li></ul><p>Perfectas para promocionar eventos, tiendas, regalos corporativos o para el embalaje de productos, nuestras bolsas de papel impresas añaden un valor estético y promocional.</p><p>¿Listo para promocionar tu marca de forma práctica y atractiva? ¡Contáctanos y descubre cómo nuestra impresión en bolsas de papel puede elevar el impacto de tu marca y dejar una impresión duradera en tus clientes!</p>",
+  "deliveryHtml": "<p>Para envíos dentro de Tenerife no se aplicará coste de envío, es decir, son gratuitos. El plazo de entrega te lo indicamos en el presupuesto (plazos estimados no garantizados).</p><p>En cambio, las entregas con destino a las Islas conllevan un recargo que se calcula en base a la dirección, el artículo, su cantidad y peso. Este coste es una estimación inicial y podría aumentar dependiendo de las características específicas del pedido. De ser necesario un pago adicional al ya efectuado, se informará del mismo antes de iniciar la producción del pedido.</p>",
+  "quantity": {
+   "min": 200,
+   "max": 3000,
+   "step": 200,
+   "value": 200
+  },
+  "fields": [
+   {
+    "id": "d1265",
+    "label": "Tamaño",
+    "type": "select",
+    "options": [
+     "22x23x9 Blanca",
+     "25x31x11 Blanca",
+     "30x29x18 Blanca",
+     "32x40x12 Blanca",
+     "22x23x9 Kraft",
+     "25x31x11 Kraft",
+     "30x29x18 Kraft",
+     "32x40x12 Kraft"
+    ],
+    "value": "22x23x9 Blanca"
+   },
+   {
+    "id": "d1264",
+    "label": "Tinta",
+    "type": "select",
+    "options": [
+     "1/0 laca",
+     "1/1 laca",
+     "2/0 laca",
+     "2/2 laca",
+     "3/0 laca",
+     "3/3 laca",
+     "4/0 laca",
+     "4/4 laca",
+     "5/0 laca",
+     "5/5 laca",
+     "6/0 laca",
+     "6/6 laca"
+    ],
+    "value": "1/0 laca"
+   }
+  ],
+  "delivery": true
+ },
+ {
+  "slug": "bolsas-de-tela-algodon-digital",
+  "path": "/es/bolsas/bolsas-de-tela-algodon/bolsas-de-tela-algodon-digital/",
+  "category": "bolsas",
+  "sub": "bolsas-de-tela-algodon",
+  "name": "Bolsas de Tela (algodón) Digital",
+  "image": "/img/productos/Bolsa algodon.jpg",
+  "images": [
+   "/img/productos/Bolsa algodon.jpg"
+  ],
+  "short": "Bolsas de Tela (algodón) Digital a todo color.",
+  "infoHtml": "<p>¡Personaliza tus bolsas de tela con impresiones de alta calidad que reflejen la esencia de tu marca! En Imprenta Reyes, te ofrecemos servicios de impresión que transforman las bolsas en poderosas herramientas de marketing.</p><ul><li><b>Durabilidad y calidad:</b> Utilizamos tecnología de vanguardia y tintas de alta calidad que garantizan una reproducción fiel de los diseños, logotipos o mensajes promocionales.</li><li><b>Opciones de personalización:</b> Ofrecemos bolsas únicas que potencien la identidad de tu marca y capten la atención de tus clientes, personalizando cada detalle, desde el diseño hasta el tipo de impresión, colores y acabados.</li></ul><p>Perfectas para promocionar eventos, tiendas, regalos corporativos o para el embalaje de productos, nuestras bolsas de papel impresas añaden un valor estético y promocional.</p><p>¿Listo para promocionar tu marca de forma práctica y atractiva? ¡Contáctanos y descubre cómo nuestra impresión en bolsas de papel puede elevar el impacto de tu marca y dejar una impresión duradera en tus clientes!</p>",
+  "deliveryHtml": "<p>Para envíos dentro de Tenerife no se aplicará coste de envío, es decir, son gratuitos. El plazo de entrega te lo indicamos en el presupuesto (plazos estimados no garantizados).</p><p>En cambio, las entregas con destino a las Islas conllevan un recargo que se calcula en base a la dirección, el artículo, su cantidad y peso. Este coste es una estimación inicial y podría aumentar dependiendo de las características específicas del pedido. De ser necesario un pago adicional al ya efectuado, se informará del mismo antes de iniciar la producción del pedido.</p>",
+  "quantity": {
+   "min": 200,
+   "max": 3000,
+   "step": 1,
+   "value": 200
+  },
+  "fields": [
+   {
+    "id": "d1329",
+    "label": "Tamaño",
+    "type": "select",
+    "options": [
+     "38x42 Crudo",
+     "45x36x13 Crudo"
+    ],
+    "value": "38x42 Crudo"
+   },
+   {
+    "id": "d1326",
+    "label": "Impresión",
+    "type": "select",
+    "options": [
+     "1 Cara",
+     "2 Caras"
+    ],
+    "value": "1 Cara"
+   }
+  ],
+  "delivery": true
+ },
+ {
+  "slug": "papel-fotografico-muppi",
+  "path": "/es/gran-formato/flexible/papel-fotografico-muppi/",
+  "category": "gran-formato",
+  "sub": "flexible",
+  "name": "Papel Fotográfico Muppi",
+  "image": "/img/productos/Papel-muppi.jpg",
+  "images": [
+   "/img/productos/Papel-muppi.jpg"
+  ],
+  "short": "Carteles para expositores.",
+  "infoHtml": "<p>¡Dale vida a tus ideas con nuestros carteles en papel fotográfico! En Imprenta Reyes, nos enorgullece ofrecerte carteles de calidad superior, impresos sobre papel fotográfico de alta definición. Este material premium garantiza colores vibrantes, detalles nítidos y una durabilidad excepcional para que tu mensaje destaque como nunca.</p><p>¿Por qué elegir nuestros carteles?</p><ul><li><b>Colores intensos:</b> El papel fotográfico resalta cada tonalidad y contraste, creando imágenes impactantes que capturan la atención.</li><li><b>Durabilidad y resistencia:</b> Ideal para exposiciones, ferias, eventos o publicidad exterior, nuestros carteles resistirán el paso del tiempo sin perder su calidad.</li><li><b>Alta calidad fotográfica:</b> Perfecto para imágenes que necesitan un toque profesional y detalles finos.</li><li><b>Variedad de tamaños:</b> Trabajamos con diferentes formatos, adaptándonos a tus necesidades específicas.</li></ul>",
+  "deliveryHtml": "<p>Para envíos dentro de Tenerife no se aplicará coste de envío, es decir, son gratuitos. El plazo de entrega te lo indicamos en el presupuesto (plazos estimados no garantizados).</p><p>En cambio, las entregas con destino a las Islas conllevan un recargo que se calcula en base a la dirección, el artículo, su cantidad y peso. Este coste es una estimación inicial y podría aumentar dependiendo de las características específicas del pedido. De ser necesario un pago adicional al ya efectuado, se informará del mismo antes de iniciar la producción del pedido.</p>",
+  "quantity": {
+   "min": 1,
+   "max": 100,
+   "step": 1,
+   "value": 1
+  },
+  "fields": [
+   {
+    "id": "d1190",
+    "label": "Ancho visual",
+    "type": "number",
+    "value": "1000",
+    "min": 1,
+    "unit": "mm"
+   },
+   {
+    "id": "d1191",
+    "label": "Alto visual",
+    "type": "number",
+    "value": "600",
+    "min": 1,
+    "unit": "mm"
+   },
+   {
+    "id": "d1188",
+    "label": "Material",
+    "type": "select",
+    "options": [
+     "Papel fotográfico"
+    ],
+    "value": "Papel fotográfico"
+   }
+  ],
+  "delivery": true
+ },
+ {
+  "slug": "camisetas-blancas-digital",
+  "path": "/es/impresion-textil/ropa-blanca/camisetas-blancas-digital/",
+  "category": "impresion-textil",
+  "sub": "ropa-blanca",
+  "name": "Camisetas Blancas Digital",
+  "image": "/img/productos/SUDADERA copia.jpg",
+  "images": [
+   "/img/productos/SUDADERA copia.jpg"
+  ],
+  "short": "Camisetas personalizadas con tu logo, texto o el diseño que más te guste.",
+  "infoHtml": "<p>¡Personaliza tu estilo con nuestras camisetas, sudaderas y polos! En Imprenta Reyes, te ofrecemos la oportunidad de presentar un toque único con nuestros textiles personalizados.</p><ul><li><b>Resistentes a lavados:</b> Empleamos tintas de calidad que aseguran una reproducción precisa de tu diseño, logo o mensaje promocional, manteniendo la viveza de los colores lavado tras lavado.</li><li><b>Personalizamos tus prendas:</b> Consigue que tus prendas reflejen tu estilo personal o la identidad de tu marca de manera auténtica, personalizando cada detalle, desde el diseño hasta los colores, tallas y tipos de tela.</li></ul><p>Perfectos como obsequios promocionales, merchandising, uniformes corporativos o para eventos especiales, son una poderosa herramienta para destacar tu marca.</p><p>¿Listo para llevar tu diseño contigo a donde desees? ¡Contáctanos y descubre cómo nuestros textiles personalizados pueden llevar tu mensaje o marca a donde vayas, combinando calidad, estilo y originalidad!</p>",
+  "deliveryHtml": "<p>Para envíos dentro de Tenerife no se aplicará coste de envío, es decir, son gratuitos. El plazo de entrega te lo indicamos en el presupuesto (plazos estimados no garantizados).</p><p>En cambio, las entregas con destino a las Islas conllevan un recargo que se calcula en base a la dirección, el artículo, su cantidad y peso. Este coste es una estimación inicial y podría aumentar dependiendo de las características específicas del pedido. De ser necesario un pago adicional al ya efectuado, se informará del mismo antes de iniciar la producción del pedido.</p>",
+  "quantity": {
+   "min": 1,
+   "max": 100,
+   "step": 1,
+   "value": 1
+  },
+  "fields": [
+   {
+    "id": "d1028",
+    "label": "Talla",
+    "type": "select",
+    "options": [
+     "XS",
+     "S",
+     "M",
+     "L",
+     "XL",
+     "XXL",
+     "XXXL"
+    ],
+    "value": "XS"
+   }
+  ],
+  "delivery": true
+ }
+]

@@ -1,0 +1,239 @@
+[
+ {
+  "slug": "oficina",
+  "name": "Oficina",
+  "image": "/img/productos/oficina.png",
+  "subs": [
+   {
+    "slug": "carpetas",
+    "name": "Carpetas",
+    "image": "/img/productos/Carpetas.jpg",
+    "title": "Carpetas Personalizadas para Empresas",
+    "intro": "Imprime carpetas personalizadas con distintos formatos, materiales y acabados para presentaciones, documentación comercial y uso corporativo."
+   },
+   {
+    "slug": "papeleria",
+    "name": "Papelería",
+    "image": "/img/productos/Papeleria.jpg",
+    "title": "Papelería Corporativa Personalizada",
+    "intro": "Diseña e imprime papelería corporativa personalizada para tu empresa: cartas, sobres, blocs y otros materiales con una imagen profesional y coherente."
+   },
+   {
+    "slug": "tarjetas-de-visita",
+    "name": "Tarjetas de visita",
+    "image": "/img/productos/Tarjeta visita cuadrada.jpg",
+    "title": "Tarjetas de Visita Personalizadas",
+    "intro": "Da una primera impresión profesional con tarjetas de visita a medida, disponibles en distintos papeles, formatos y acabados para destacar tu marca."
+   }
+  ],
+  "title": "Material de Oficina Personalizado en Tenerife",
+  "intro": "Personaliza material de oficina para tu empresa en Tenerife: carpetas, sobres, blocs y más. Impresión profesional con Imprenta Reyes."
+ },
+ {
+  "slug": "folletos",
+  "name": "Folletos",
+  "image": "/img/productos/folletos.png",
+  "subs": [
+   {
+    "slug": "folletos-plegados",
+    "name": "Folletos plegados",
+    "image": "/img/productos/folletos.png",
+    "title": "Folletos Plegados",
+    "intro": "Presenta tus servicios de forma clara y atractiva con folletos plegados en distintos formatos, papeles y tipos de pliegue para campañas y acciones comerciales."
+   },
+   {
+    "slug": "folletos-sin-plegar",
+    "name": "Folletos sin plegar",
+    "image": "/img/productos/Folleto sin plegar.jpg",
+    "title": "Folletos sin plegar",
+    "intro": "Una opción versátil para promociones, publicidad y comunicación comercial, disponible en diferentes tamaños, papeles y acabados profesionales."
+   }
+  ],
+  "title": "Folletos",
+  "intro": "Imprime folletos publicitarios con calidad profesional. Diferentes formatos, papeles y acabados para promocionar tu negocio."
+ },
+ {
+  "slug": "revistas-y-catalogos",
+  "name": "Revistas y Catálogos",
+  "image": "/img/productos/revistas.png",
+  "subs": [
+   {
+    "slug": "revista-fresada",
+    "name": "Revista Fresada",
+    "image": "/img/productos/Revista fresada.jpg",
+    "title": "Revistas con Encuadernación Fresada",
+    "intro": "Acabado limpio y profesional para revistas, catálogos y publicaciones con lomo fresado, ideal para proyectos editoriales de mayor número de páginas."
+   },
+   {
+    "slug": "revista-grapada",
+    "name": "Revista Grapada",
+    "image": "/img/productos/Revista grapada.jpg",
+    "title": "Revista Grapada",
+    "intro": "Una encuadernación práctica y económica para revistas, catálogos y publicaciones de pocas páginas, con distintos formatos, papeles y acabados."
+   }
+  ],
+  "title": "Revistas y Dossieres",
+  "intro": "Imprime revistas y dossieres con acabado profesional, distintos formatos, papeles y encuadernaciones. Envíos a toda España."
+ },
+ {
+  "slug": "impresion-textil",
+  "name": "Impresión textil",
+  "image": "/img/productos/textil.png",
+  "subs": [
+   {
+    "slug": "ropa-blanca",
+    "name": "Ropa blanca",
+    "image": "/img/productos/POLO Grande.jpeg",
+    "title": "Impresión Textil sobre Ropa Blanca",
+    "intro": "Estampación sobre prendas blancas para camisetas, uniformes, merchandising y promociones, con acabados pensados para una imagen limpia y profesional."
+   },
+   {
+    "slug": "ropa-de-color",
+    "name": "Ropa de color",
+    "image": "/img/productos/CAMISA.jpg",
+    "title": "Impresión Textil sobre Ropa de color",
+    "intro": "Personaliza prendas de color para uniformes, merchandising, eventos y promociones con una impresión cuidada, resistente y adaptada a cada diseño."
+   }
+  ],
+  "title": "Impresión Textil Personalizada",
+  "intro": "Personaliza prendas y productos textiles con impresión profesional para empresas, eventos y promociones."
+ },
+ {
+  "slug": "carteles-y-poster",
+  "name": "Carteles y Póster",
+  "image": "/img/productos/carteles.png",
+  "subs": [
+   {
+    "slug": "carteles-grandes",
+    "name": "Carteles grandes",
+    "image": "/img/productos/Cartel grande.jpg",
+    "title": "Carteles y Pósteres de Gran Formato",
+    "intro": "Gana visibilidad con carteles y pósteres de gran tamaño para publicidad, eventos y espacios comerciales, disponibles en distintos soportes y acabados."
+   },
+   {
+    "slug": "carteles-pequenos",
+    "name": "Carteles pequeños",
+    "image": "/img/productos/cartela3.png",
+    "title": "Carteles y Pósteres de Pequeño Formato",
+    "intro": "Carteles y pósteres en formatos pequeños para promociones, escaparates, señalización y comunicación visual, con diferentes papeles y acabados."
+   }
+  ],
+  "title": "Carteles y Póster",
+  "intro": "Imprime carteles y pósteres personalizados en distintos tamaños, materiales y acabados."
+ },
+ {
+  "slug": "adhesivos",
+  "name": "Adhesivos",
+  "image": "/img/productos/Pegatina-troquelada-reyes.jpg",
+  "subs": [
+   {
+    "slug": "adhesivos",
+    "name": "Adhesivos",
+    "image": "/img/productos/Pegatinas-2.jpg",
+    "title": "Adhesivos y Pegatinas",
+    "intro": "Adhesivos y pegatinas para packaging, promociones, señalización y branding, disponibles en distintos tamaños, formas, materiales y acabados."
+   },
+   {
+    "slug": "adhesivos-troquelados",
+    "name": "Adhesivos troquelados",
+    "image": "/img/productos/Pegatina-troquelada-reyes.jpg",
+    "title": "Adhesivos Troquelados",
+    "intro": "Pegatinas cortadas a la forma de tu diseño para packaging, promociones y branding, disponibles en distintos tamaños, materiales y acabados."
+   }
+  ],
+  "title": "Adhesivos Personalizados e Impresión de Pegatinas",
+  "intro": "Imprime adhesivos y pegatinas personalizadas en diferentes formatos, tamaños y acabados, ideales para productos, packaging, promociones y publicidad."
+ },
+ {
+  "slug": "bolsas",
+  "name": "Bolsas",
+  "image": "/img/productos/Bolsa algodon.jpg",
+  "subs": [
+   {
+    "slug": "bolsas-de-papel",
+    "name": "Bolsas de papel",
+    "image": "/img/productos/Bolsa papel.jpg",
+    "title": "Bolsas de papel",
+    "intro": "Bolsas de papel para comercios, eventos y acciones promocionales, con distintas medidas, acabados y opciones de impresión para reforzar tu marca."
+   },
+   {
+    "slug": "bolsas-de-tela-algodon",
+    "name": "Bolsas de tela (algodón)",
+    "image": "/img/productos/Bolsa algodon.jpg",
+    "title": "Bolsas de Tela Algodón",
+    "intro": "Bolsas de algodón para merchandising, eventos, comercios y regalos corporativos, con impresión de calidad y distintas opciones de diseño y acabado."
+   },
+   {
+    "slug": "bolsas-notejido",
+    "name": "Bolsas de no tejido",
+    "image": "/img/productos/Bolsa notejido.jpg",
+    "title": "Bolsas de Tejido No Tejido",
+    "intro": "Bolsas de tejido no tejido para ferias, comercios, promociones y eventos, con distintas medidas y opciones de impresión para dar visibilidad a tu marca."
+   }
+  ],
+  "title": "Bolsas Personalizadas para Empresas",
+  "intro": "Personaliza bolsas para comercios, eventos y marcas con distintos tamaños, materiales y acabados. Una solución práctica para reforzar tu imagen."
+ },
+ {
+  "slug": "libros",
+  "name": "Libros",
+  "image": "/img/productos/libros.png",
+  "subs": [
+   {
+    "slug": "libros-cosidos",
+    "name": "Libros cosidos",
+    "image": "/img/productos/Libro cosido.jpg",
+    "title": "Libros con Encuadernación Cosida",
+    "intro": "Una encuadernación resistente y duradera para libros y publicaciones de calidad, ideal para proyectos editoriales que requieren un acabado profesional."
+   },
+   {
+    "slug": "libros-fresados",
+    "name": "Libros fresados",
+    "image": "/img/productos/Libro fresado.jpg",
+    "title": "Libros con Encuadernación Fresada",
+    "intro": "Una opción versátil y profesional para libros, manuales y publicaciones, con lomo encolado y distintos formatos, papeles y acabados."
+   }
+  ],
+  "title": "Libros a medida",
+  "intro": "Imprime libros con acabados profesionales, distintos formatos, papeles y tipos de encuadernación para ediciones, publicaciones y proyectos editoriales."
+ },
+ {
+  "slug": "gran-formato",
+  "name": "Gran formato",
+  "image": "/img/productos/Banner colgante.jpg",
+  "subs": [
+   {
+    "slug": "flexible",
+    "name": "Flexible",
+    "image": "/img/productos/Banner colgante.jpg",
+    "title": "Gran Formato Flexible",
+    "intro": "Soluciones de gran formato sobre soportes flexibles para publicidad, eventos, escaparates y comunicación visual, con múltiples tamaños y acabados."
+   },
+   {
+    "slug": "rigidos",
+    "name": "Rígidos",
+    "image": "/img/productos/Gran formato rigido.jpg",
+    "title": "Gran Formato sobre Soportes Rígidos",
+    "intro": "Impresión profesional sobre materiales rígidos para cartelería, señalética, expositores y comunicación visual, con distintos formatos y acabados."
+   }
+  ],
+  "title": "Gran Formato Flexible y Rígido",
+  "intro": "Impresión en gran formato sobre soportes flexibles y rígidos para cartelería, señalética, publicidad y comunicación visual con acabados profesionales."
+ },
+ {
+  "slug": "salvamanteles-y-posavasos",
+  "name": "Salvamanteles y posavasos",
+  "image": "/img/productos/Salvamanteles.jpg",
+  "subs": [
+   {
+    "slug": "menaje",
+    "name": "Menaje",
+    "image": "/img/productos/Salvamanteles.jpg",
+    "title": "Menaje Personalizado para Hostelería",
+    "intro": "Soluciones de menaje para hoteles, bares y restaurantes, pensadas para reforzar la imagen del negocio y cuidar cada detalle de la experiencia del cliente."
+   }
+  ],
+  "title": "Salvamanteles y Posavasos Personalizados para Hostelería",
+  "intro": "Imprime salvamanteles y posavasos personalizados para hoteles, bares y restaurantes, con distintos formatos y acabados para reforzar la imagen de tu negocio"
+ }
+]

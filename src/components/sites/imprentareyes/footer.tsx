@@ -45,8 +45,8 @@ export function Footer() {
         <p>PROGRAMA KIT DIGITAL COFINANCIADO POR LOS FONDOS NEXT GENERATION (EU) DEL MECANISMO DE RECUPERACIÓN Y RESILIENCIA</p>
         <Image src="/img/footer/publico/logos-kit-digital.png" width={1170} height={58} sizes="(max-width:1200px) 100vw, 1170px" alt="Financiado por la Unión Europea NextGenerationEU, Gobierno de España, Red.es, Plan de Recuperación, Transformación y Resiliencia y Kit Digital" />
         <p>PROGRAMA PARA LA MODERNIZACIÓN Y DIVERSIFICACIÓN DEL SECTOR INDUSTRIAL 2024 - SI2024010081</p>
-        <a href={withBase("/img/footer/publico/subvencion-modernizacion2024.jpg")}>
-          <Image src="/img/footer/publico/subvencion-modernizacion2024.jpg" width={228} height={155} sizes="228px" alt="Cartel del programa de modernización y diversificación del sector industrial 2024" />
+        <a href={withBase("/img/footer/publico/subvencion-modernizacion2024.pdf")}>
+          <Image src="/img/footer/publico/subvencion-modernizacion2024.jpg" width={228} height={155} sizes="228px" alt="Cartel del programa de modernización y diversificación del sector industrial 2024 (PDF)" />
         </a>
       </div>
     </footer>

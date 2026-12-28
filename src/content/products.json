@@ -1442,44 +1442,72 @@
    "/img/productos/Revista fresada.jpg"
   ],
   "short": "La encuadernación fresada es aquella donde el lomo del libro se fresa para producir pequeñas hendiduras en el papel que servirán para encolar las hojas.",
-  "infoHtml": "<p>La encuadernación fresada es aquella donde el lomo del libro se fresa para producir pequeñas hendiduras en el papel que servirán para encolar las hojas.</p>",
+  "infoHtml": "<p>¡Dale vida a tus ideas con nuestras revistas fresadas de alta calidad! En Imprenta Reyes, te ofrecemos la herramienta perfecta para presentar contenido de manera profesional y atractiva.</p><ul><li><b>Impresión de alta resolución:</b> Permite que los diseños se vean nítidos y vibrantes.</li><li><b>Versatilidad de uso:</b> Formato ideal para catálogos, revistas corporativas, publicaciones informativas o cualquier otro proyecto editorial.</li></ul><p>Desde pequeñas tiradas hasta producciones a gran escala, estamos preparados para cumplir con tus requerimientos editoriales.</p><p>¿Listo para capturar la atención de tus lectores? ¡Contáctanos y descubre cómo elevar la calidad y la presentación de tu contenido impreso!</p>",
   "deliveryHtml": "<p>Para envíos dentro de Tenerife no se aplicará coste de envío, es decir, son gratuitos. El plazo de entrega te lo indicamos en el presupuesto (plazos estimados no garantizados).</p><p>En cambio, las entregas con destino a las Islas conllevan un recargo que se calcula en base a la dirección, el artículo, su cantidad y peso. Este coste es una estimación inicial y podría aumentar dependiendo de las características específicas del pedido. De ser necesario un pago adicional al ya efectuado, se informará del mismo antes de iniciar la producción del pedido.</p>",
   "quantity": {
-   "min": 500,
-   "max": 5000,
+   "min": 100,
+   "max": 20000,
    "step": 1,
-   "value": 500
+   "value": 100
   },
   "fields": [
    {
-    "id": "d656",
+    "id": "d725",
     "label": "Páginas",
     "type": "number",
     "value": "16",
     "min": 4,
-    "max": 120,
+    "max": 96,
     "step": 4
    },
    {
-    "id": "d654",
+    "id": "d1956",
+    "label": "Medida",
+    "type": "select",
+    "options": [
+     "A4 Vertical",
+     "A4 Horizontal",
+     "A5 Vertical",
+     "A5 Horizontal",
+     "Cuadrado 21cm",
+     "Cuadrado 14,8cm",
+     "17x24cm Vertical",
+     "24x17cm Horizontal",
+     "21x28cm Vertical",
+     "28x21cm Horizontal",
+     "10,5x21cm Vertical",
+     "Personalizada"
+    ],
+    "value": "A5 Vertical"
+   },
+   {
+    "id": "d723",
     "label": "Ancho",
     "type": "number",
     "value": "148",
     "min": 1,
     "unit": "mm",
-    "max": 2000
+    "max": 2000,
+    "showIf": {
+     "id": "d1956",
+     "value": "Personalizada"
+    }
    },
    {
-    "id": "d655",
+    "id": "d724",
     "label": "Largo",
     "type": "number",
     "value": "210",
     "min": 1,
     "unit": "mm",
-    "max": 2000
+    "max": 2000,
+    "showIf": {
+     "id": "d1956",
+     "value": "Personalizada"
+    }
    },
    {
-    "id": "d670",
+    "id": "d739",
     "label": "Papel interior",
     "type": "select",
     "options": [
@@ -1499,7 +1527,7 @@
     "value": "Estucado Brillo 115 g"
    },
    {
-    "id": "d688",
+    "id": "d757",
     "label": "Papel de portada",
     "type": "select",
     "options": [
@@ -1517,7 +1545,7 @@
     "value": "Estucado Brillo 300 g"
    },
    {
-    "id": "d694",
+    "id": "d763",
     "label": "Plastificado",
     "type": "select",
     "options": [
@@ -1527,7 +1555,7 @@
     "value": "Sí"
    },
    {
-    "id": "d695",
+    "id": "d764",
     "label": "Acabado del plastificado",
     "type": "select",
     "options": [
@@ -1536,12 +1564,12 @@
     ],
     "value": "Laminado Mate",
     "showIf": {
-     "id": "d694",
+     "id": "d763",
      "value": "Sí"
     }
    },
    {
-    "id": "d696",
+    "id": "d765",
     "label": "Caras plastificadas",
     "type": "select",
     "options": [
@@ -1550,7 +1578,7 @@
     ],
     "value": "Cara",
     "showIf": {
-     "id": "d694",
+     "id": "d763",
      "value": "Sí"
     }
    }

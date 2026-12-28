@@ -15,8 +15,3 @@ Lista de presupuesto, configurador con mensaje de WhatsApp escrito, buscador y f
 - Textos de entrega y ayuda sin referencias a la compra online.
 - Destino de envío "Península o Baleares" añadido.
 - Sin analítica ni cookies propias.
-
-## Sin archivo original disponible
-
-- Fotos de tres entradas del blog (sostenibilidad, libretas y stickers): se muestra el logo.
-- PDF del cartel de la subvención 2024: se enlaza la imagen.

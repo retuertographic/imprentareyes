@@ -205,7 +205,7 @@
     {
      "img": "assets/nov-configurador.jpg",
      "url": "/folletos/díptico",
-     "texto": "<b>Precio al momento.</b> Cambia al elegir cantidad, medida, papel, tintas y acabados."
+     "texto": "<b>Precio al momento.</b> Cambia al elegir cantidad, medida, papel, tintas y acabados. IGIC no incluido."
     },
     {
      "img": "assets/nov-lista.jpg",
@@ -216,7 +216,7 @@
    "destacado": {
     "titulo": "Cómo llega un pedido.",
     "texto": "Al pulsar «Pedir por WhatsApp», el cliente envía un mensaje ya redactado:",
-    "mensaje": "Hola, Imprenta Reyes. Quiero presupuesto para este pedido: Díptico. Cantidad: 500. Medida: DIN A4. Papel: Estucado Brillo 115 g. Tintas cara: 4. Tintas dorso: 4. Entrega: Envío a Tenerife. Diseño: Envío mi propio PDF. Precio orientativo en la web: 214,98 €."
+    "mensaje": "Hola, Imprenta Reyes. Quiero presupuesto para este pedido: Díptico. Cantidad: 500. Medida: DIN A4. Papel: Estucado Brillo 115 g. Tintas cara: 4. Tintas dorso: 4. Entrega: Envío a Tenerife. Diseño: Envío mi propio PDF. Precio orientativo en la web (sin IGIC): 214,98 €."
    }
   },
   {

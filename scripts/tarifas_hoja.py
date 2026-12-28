@@ -170,10 +170,10 @@ def product_tab(wb, p, t):
     step("pf", "Parte fija (€)", f"={ref['base']}*{ref['fijo']}*(1+SUM($C$7:$C${end}))", EUR, "precio inicial × parte fija × (1 + suma de ajustes fijos)")
     step("pv", "Parte variable (€), sin cantidad", f"={ref['base']}*(1-{ref['fijo']})*(1+SUM($D$7:$D${end}))" + (f"*{calc['fa']}" if area else ""), EUR, "precio inicial × (1 − parte fija) × (1 + suma de ajustes variables)" + (" × factor de área" if area else ""))
     guard = (lambda x: f'=IF({calc["area"]}>{ref["amax"]},"A consultar",{x})') if area else (lambda x: "=" + x)
-    step("total", "PRECIO TOTAL", guard(f"ROUND({calc['pf']}+{calc['pv']}*{calc['fq']},2)"), EUR, "parte fija + parte variable × factor de cantidad", bold=True, size=13, color=ACCENT)
+    step("total", "PRECIO TOTAL (sin IGIC)", guard(f"ROUND({calc['pf']}+{calc['pv']}*{calc['fq']},2)"), EUR, "parte fija + parte variable × factor de cantidad", bold=True, size=13, color=ACCENT)
     step("uni", "Precio por unidad", f'=IFERROR({calc["total"]}/$B$6,"")', '#,##0.000 "€"', "total / cantidad")
-    step("bi", "Base imponible", f'=IFERROR({calc["total"]}/(1+{IGIC}),"")', EUR, "total / (1 + IGIC)")
-    step("ig", "IGIC incluido", f'=IFERROR({calc["total"]}-{calc["bi"]},"")', EUR, "total − base imponible")
+    step("ig", "IGIC", f'=IFERROR({calc["total"]}*{IGIC},"")', EUR, "precio total × IGIC de la pestaña Resumen")
+    step("con", "Total con IGIC", f'=IFERROR({calc["total"]}+{calc["ig"]},"")', EUR, "precio total + IGIC")
 
     # 4 · Tabla por cantidades
     r += 1
@@ -190,7 +190,7 @@ def product_tab(wb, p, t):
     ws.freeze_panes = "A4"
     ws.page_setup.orientation, ws.page_setup.fitToWidth, ws.page_setup.fitToHeight = "landscape", 1, 0
     ws.sheet_properties.pageSetUpPr.fitToPage = True
-    return ws.title, calc["total"].replace("$", ""), calc["uni"].replace("$", ""), calc["bi"].replace("$", ""), ref["base"].replace("$", ""), ref["q0"].replace("$", "")
+    return ws.title, calc["total"].replace("$", ""), calc["uni"].replace("$", ""), calc["con"].replace("$", ""), ref["base"].replace("$", ""), ref["q0"].replace("$", "")
 
 
 def export(path):
@@ -201,13 +201,13 @@ def export(path):
         ws.column_dimensions[col].width = w
     put(ws, "A1", "Imprenta Reyes · Cálculo de precios", name="Poppins", size=18, bold=True); ws.row_dimensions[1].height = 30
     put(ws, "A2", "Retuerto Graphic Design · diciembre 2026 · Pulsa un producto para abrir su cálculo.", color=GREY)
-    put(ws, "A4", "IGIC incluido en el precio", bold=True); put(ws, "C4", .07, "0%", EDIT)
-    header(ws, 6, dict(A="Producto", B="Categoría", C="Precio publicado", D="Cantidad", E="Elección actual: cantidad", F="Total calculado", G="Por unidad", H="Base imponible"))
+    put(ws, "A4", "IGIC (se suma al precio)", bold=True); put(ws, "C4", .07, "0%", EDIT)
+    header(ws, 6, dict(A="Producto", B="Categoría", C="Precio publicado", D="Cantidad", E="Elección actual: cantidad", F="Total sin IGIC", G="Por unidad", H="Total con IGIC"))
     for n, p in enumerate(T.PRODUCTS, 7):
-        name, total, uni, bi, base, q0 = product_tab(wb, p, data[p["slug"]])
+        name, total, uni, con, base, q0 = product_tab(wb, p, data[p["slug"]])
         c = put(ws, f"A{n}", p["name"], color=ACCENT, bold=True); c.hyperlink = f"#'{name}'!A1"; c.font = font(color=ACCENT, bold=True)
         put(ws, f"B{n}", cats[p["category"]], color=GREY)
-        for col, x, fmt in (("C", base, EUR), ("D", q0, "#,##0"), ("E", "B6", "#,##0"), ("F", total, EUR), ("G", uni, '#,##0.000 "€"'), ("H", bi, EUR)):
+        for col, x, fmt in (("C", base, EUR), ("D", q0, "#,##0"), ("E", "B6", "#,##0"), ("F", total, EUR), ("G", uni, '#,##0.000 "€"'), ("H", con, EUR)):
             put(ws, f"{col}{n}", f"='{name}'!{x}", fmt, REAL if col in "CD" else None, bold=col == "F")
         for col in "ABCDEFGH":
             ws[f"{col}{n}"].border = LINE
@@ -222,7 +222,7 @@ def export(path):
         ("Para ajustar un producto", "Pide a la imprenta 3 o 4 precios reales: otra cantidad, otro papel y otra medida. Cambia «Parte fija», «Exponente de cantidad» y los ajustes hasta que coincidan."),
         ("Ajuste sobre parte fija", "Costes que no dependen de la cantidad. Ejemplo: cada color más en serigrafía es otra pantalla."),
         ("Ajuste sobre parte variable", "Costes por unidad: papel, plastificado, material o tamaño."),
-        ("Impuestos", "Las condiciones de compra publicadas indican que el precio mostrado incluye impuestos. El desglose usa el IGIC de la pestaña Resumen."),
+        ("Impuestos", "Todos los precios son sin IGIC. En cada producto se suma aparte el IGIC de la pestaña Resumen."),
         ("No incluido", "Diseño, urgencia y envío fuera de Tenerife. En Tenerife el envío es gratuito."),
         ("Ejemplo", "Tríptico: precio publicado 68,60 € por 100 unidades. Escribe 500 en «Cantidad» y el total se recalcula."),
     ]

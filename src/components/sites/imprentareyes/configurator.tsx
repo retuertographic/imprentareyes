@@ -47,7 +47,7 @@ export function Configurator({ product, tarifa, children }: { product: Pick<Prod
     ...(notes.trim() ? [["Observaciones", notes.trim()] as [string, string]] : []),
   ];
   const valid = () => form.current?.reportValidity() ?? false;
-  const message = () => `Hola, Imprenta Reyes. Quiero presupuesto para este pedido:\n\n${describeItem({ name: product.name, details })}\n- Precio orientativo en la web: ${priceLabel}${extras && price !== null ? ` (sin ${extras})` : ""}\n\nMi nombre: `;
+  const message = () => `Hola, Imprenta Reyes. Quiero presupuesto para este pedido:\n\n${describeItem({ name: product.name, details })}\n- Precio orientativo en la web (sin IGIC): ${priceLabel}${extras && price !== null ? ` (sin ${extras})` : ""}\n\nMi nombre: `;
 
   return (
     <div className="ir-container ir-product">
@@ -115,7 +115,7 @@ export function Configurator({ product, tarifa, children }: { product: Pick<Prod
           <div className="ir-price" role="status">
             <span>Precio orientativo</span>
             <b>{priceLabel}</b>
-            {price !== null && <small>{unitEuros(price / Number(qty))} por unidad, impuestos incluidos{extras && `. No incluye ${extras}`}</small>}
+            {price !== null && <small>{unitEuros(price / Number(qty))} por unidad, IGIC no incluido{extras && `. No incluye ${extras}`}</small>}
           </div>
           <p>{price === null ? "Revisa la cantidad y las medidas, o envíanos el pedido y lo calculamos." : "Te confirmamos el precio final y el plazo, sin compromiso."}</p>
         </div>

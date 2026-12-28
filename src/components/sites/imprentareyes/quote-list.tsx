@@ -43,7 +43,7 @@ export function QuoteList() {
         <div className="ir-price" role="status">
           <span>Total orientativo</span>
           <b>{totalLabel}</b>
-          <small>Impuestos incluidos. Sin diseño ni envíos fuera de Tenerife. Te confirmamos el precio final.</small>
+          <small>IGIC no incluido. Sin diseño ni envíos fuera de Tenerife. Te confirmamos el precio final.</small>
         </div>
         <h2>Tus datos</h2>
         <div className="ir-fields">
@@ -58,8 +58,8 @@ export function QuoteList() {
           onSent={() => setSent(true)}
           build={(f) => lines(
             `Hola, Imprenta Reyes. Quiero presupuesto para ${items.length === 1 ? "este producto" : `estos ${items.length} productos`}:`, "",
-            items.map((i, n) => `${n + 1}. ${describeItem(i)}\n- Precio orientativo en la web: ${priceLabel(i.price)}`).join("\n\n"), "",
-            `Total orientativo: ${totalLabel}`, "",
+            items.map((i, n) => `${n + 1}. ${describeItem(i)}\n- Precio orientativo en la web (sin IGIC): ${priceLabel(i.price)}`).join("\n\n"), "",
+            `Total orientativo (sin IGIC): ${totalLabel}`, "",
             "Mis datos:", line("Nombre", text(f, "nombre")), line("Empresa", text(f, "empresa")), line("Teléfono", text(f, "telefono")), line("Comentario", text(f, "notas")),
           )}
         />

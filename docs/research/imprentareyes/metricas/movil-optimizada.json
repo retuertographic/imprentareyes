@@ -1,0 +1,123 @@
+{
+ "/es/inicio/": {
+  "pageWidth": 390,
+  "viewport": 390,
+  "overflow": [
+   [
+    "img",
+    330
+   ],
+   [
+    "img",
+    680
+   ],
+   [
+    "img",
+    1030
+   ],
+   [
+    "img",
+    1380
+   ],
+   [
+    "img",
+    1730
+   ]
+  ],
+  "tiny": [],
+  "taps": [
+   [
+    "button",
+    "28×28",
+    "Buscar"
+   ]
+  ],
+  "noAlt": [],
+  "badLinks": []
+ },
+ "/es/todos-los-productos/": {
+  "pageWidth": 390,
+  "viewport": 390,
+  "overflow": [
+   [
+    "button",
+    194
+   ],
+   [
+    "small",
+    174
+   ],
+   [
+    "button",
+    375
+   ],
+   [
+    "small",
+    355
+   ],
+   [
+    "button",
+    564
+   ],
+   [
+    "small",
+    544
+   ],
+   [
+    "button",
+    703
+   ],
+   [
+    "small",
+    683
+   ],
+   [
+    "button",
+    817
+   ],
+   [
+    "small",
+    797
+   ]
+  ],
+  "tiny": [],
+  "taps": [],
+  "noAlt": [],
+  "badLinks": []
+ },
+ "/es/folletos/folletos-plegados/diptico/": {
+  "pageWidth": 390,
+  "viewport": 390,
+  "overflow": [],
+  "tiny": [],
+  "taps": [
+   [
+    "input",
+    "28×28",
+    ""
+   ],
+   [
+    "input",
+    "28×28",
+    ""
+   ]
+  ],
+  "noAlt": [],
+  "badLinks": []
+ },
+ "/es/contacto/": {
+  "pageWidth": 390,
+  "viewport": 390,
+  "overflow": [],
+  "tiny": [],
+  "taps": [
+   [
+    "#c-privacidad",
+    "24×24",
+    ""
+   ]
+  ],
+  "noAlt": [],
+  "badLinks": []
+ }
+}

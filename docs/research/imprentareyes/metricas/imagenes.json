@@ -1,0 +1,82 @@
+{
+ "original /es/inicio mobile": {
+  "n": 32,
+  "kb": 6166,
+  "faltan": []
+ },
+ "original /es/inicio desktop": {
+  "n": 32,
+  "kb": 6166,
+  "faltan": []
+ },
+ "nueva /es/inicio mobile": {
+  "n": 23,
+  "kb": 422,
+  "faltan": []
+ },
+ "nueva /es/inicio desktop": {
+  "n": 20,
+  "kb": 253,
+  "faltan": []
+ },
+ "original /es/todos-los-productos mobile": {
+  "n": 55,
+  "kb": 16576,
+  "faltan": []
+ },
+ "original /es/todos-los-productos desktop": {
+  "n": 55,
+  "kb": 16576,
+  "faltan": []
+ },
+ "nueva /es/todos-los-productos mobile": {
+  "n": 38,
+  "kb": 389,
+  "faltan": []
+ },
+ "nueva /es/todos-los-productos desktop": {
+  "n": 38,
+  "kb": 140,
+  "faltan": []
+ },
+ "original /es/folletos/folletos-plegados/diptico mobile": {
+  "n": 14,
+  "kb": 3741,
+  "faltan": []
+ },
+ "original /es/folletos/folletos-plegados/diptico desktop": {
+  "n": 14,
+  "kb": 3741,
+  "faltan": []
+ },
+ "nueva /es/folletos/folletos-plegados/diptico mobile": {
+  "n": 6,
+  "kb": 77,
+  "faltan": []
+ },
+ "nueva /es/folletos/folletos-plegados/diptico desktop": {
+  "n": 6,
+  "kb": 42,
+  "faltan": []
+ },
+ "original /es/contacto mobile": {
+  "n": 11,
+  "kb": 1026,
+  "faltan": []
+ },
+ "nueva /es/contacto mobile": {
+  "n": 3,
+  "kb": 47,
+  "faltan": []
+ },
+ "original /es/contacto desktop": {
+  "n": 11,
+  "kb": 1026,
+  "faltan": []
+ },
+ "nueva /es/contacto desktop": {
+  "n": 3,
+  "kb": 24,
+  "faltan": []
+ }
+}

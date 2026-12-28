@@ -1,0 +1,277 @@
+{
+ "cliente": {
+  "nombre": "Imprenta Reyes",
+  "dominio": "imprentareyes.es",
+  "logo": "assets/cliente-logo.png"
+ },
+ "fecha": "Diciembre 2026",
+ "titulo": [
+  "De la web actual",
+  "a la nueva Imprenta Reyes"
+ ],
+ "lead": "Tres estados en un mismo informe: cómo está hoy imprentareyes.es, cómo queda después de optimizarla y qué herramientas nuevas se han incorporado para pedir presupuesto.",
+ "estados_portada": [
+  "imprentareyes.es",
+  "velocidad, textos y móvil",
+  "lista de presupuesto, WhatsApp y filtros"
+ ],
+ "portada": {
+  "escritorio": "assets/nov-inicio.jpg",
+  "url": "Imprenta Reyes · /inicio",
+  "movil": "assets/nov-m-producto.jpg"
+ },
+ "resumen": {
+  "titulo": "Tres estados de una misma web",
+  "intro": "La nueva versión <b>mantiene la imagen, los textos y los 38 productos</b>, los carga con mucho menos peso y cambia la compra con registro por un <b>presupuesto directo por WhatsApp o email</b>.",
+  "actual": [
+   "38 productos con carrito, registro y pago online.",
+   "El catálogo descarga 16,97 MB de imágenes.",
+   "Ni el teléfono ni el email se pueden pulsar.",
+   "Erratas visibles en fichas de producto."
+  ],
+  "optimizada": [
+   "El catálogo baja a 0,14 MB de imágenes en escritorio.",
+   "Portada visible en 0,2 s en escritorio (antes, 1,7 s).",
+   "Descripción propia para buscadores en los 38 productos.",
+   "0 incidencias de accesibilidad (axe-core)."
+  ],
+  "novedades": [
+   "Lista de presupuesto con varios productos.",
+   "Pedido por WhatsApp o email ya redactado.",
+   "Buscador con sugerencias y filtros por categoría.",
+   "Guía de archivos y 7 preguntas frecuentes."
+  ],
+  "kpis": [
+   {
+    "valor": "−84 %",
+    "texto": "de peso al abrir la portada en escritorio"
+   },
+   {
+    "valor": "0,2 s",
+    "texto": "en mostrar la portada en escritorio; antes, 1,7 s"
+   },
+   {
+    "valor": "38",
+    "texto": "productos que se configuran y se piden por WhatsApp",
+    "novedad": true
+   },
+   {
+    "valor": "0",
+    "texto": "incidencias de accesibilidad, también en lo nuevo",
+    "novedad": true
+   }
+  ],
+  "nota_medicion": "Mediciones con Chromium, diciembre de 2026. Velocidad: mediana de tres pases; móvil 390×844 con 4G y CPU ×4 más lenta. La web actual limita las visitas automáticas: su velocidad se midió en la portada en escritorio, y sus imágenes, accesibilidad y vista móvil, sobre una copia de sus páginas."
+ },
+ "comparativas": [
+  {
+   "titulo": "Técnica: velocidad, buscadores y accesibilidad",
+   "filas": [
+    [
+     "Peso de las imágenes",
+     "Catálogo, 16,97 MB; ficha de Díptico, 3,83 MB",
+     "Catálogo, 0,14 MB; ficha de Díptico, 0,04 MB (en escritorio)",
+     "—"
+    ],
+    [
+     "Descripción para buscadores",
+     "En los 38 productos, solo el nombre: «Díptico»",
+     "Una frase propia en cada producto",
+     "También en la guía de archivos"
+    ],
+    [
+     "Datos estructurados",
+     "No tiene en páginas ni productos",
+     "Negocio, productos y rutas de navegación",
+     "Preguntas frecuentes"
+    ],
+    [
+     "Accesibilidad (axe-core)",
+     "De 6 a 8 tipos de incidencia en cada página analizada",
+     "0 incidencias",
+     "0 incidencias"
+    ],
+    [
+     "Textos",
+     "Erratas como «compeLLvos» o «U;lizamos»",
+     "Corregidas; descripciones con párrafos y listas",
+     "—"
+    ]
+   ]
+  },
+  {
+   "titulo": "Negocio: pedidos, contacto y móvil",
+   "filas": [
+    [
+     "Pedido",
+     "Carrito, registro y pago online",
+     "Mismas opciones de producto, sin registro",
+     "Pedido por WhatsApp o email ya redactado"
+    ],
+    [
+     "Varios productos",
+     "En el carrito",
+     "—",
+     "Lista de presupuesto que se guarda y se envía de una vez"
+    ],
+    [
+     "Encontrar un producto",
+     "Lista de 38 productos",
+     "Dos columnas en móvil: de 16.683 a 7.024 px de alto",
+     "Sugerencias al escribir y filtros con contador"
+    ],
+    [
+     "Teléfono y email",
+     "Texto sin enlace",
+     "Se pulsan para llamar o escribir",
+     "Barra fija en móvil: Presupuesto, Llamar y WhatsApp"
+    ],
+    [
+     "Dudas",
+     "1 pregunta frecuente",
+     "—",
+     "7 preguntas y guía para preparar archivos"
+    ]
+   ],
+   "nota": "«—» indica que en ese estado no hay cambio respecto al anterior."
+  }
+ ],
+ "metricas": {
+  "original": "../metricas/original.json",
+  "optimizada": "../metricas/optimizada.json",
+  "paginas": [
+   {
+    "nombre": "Inicio",
+    "ruta_original": "/es/inicio",
+    "ruta_nueva": "/es/inicio/"
+   },
+   {
+    "nombre": "Catálogo",
+    "ruta_original": "/es/todos-los-productos",
+    "ruta_nueva": "/es/todos-los-productos/"
+   },
+   {
+    "nombre": "Ficha de producto",
+    "ruta_original": "/es/folletos/folletos-plegados/diptico",
+    "ruta_nueva": "/es/folletos/folletos-plegados/diptico/"
+   },
+   {
+    "nombre": "Contacto",
+    "ruta_original": "/es/contacto",
+    "ruta_nueva": "/es/contacto/"
+   }
+  ],
+  "tarjetas": [
+   {
+    "titulo": "Imágenes a medida",
+    "texto": "Cada foto se descarga al tamaño que pide la pantalla, y solo cuando va a verse."
+   },
+   {
+    "titulo": "Menos código",
+    "texto": "Fuera las librerías que no se usaban; las letras se cargan desde la propia web."
+   },
+   {
+    "titulo": "Mapa a petición",
+    "texto": "El mapa de Google se abre al pulsar. Hasta entonces, la web no usa cookies."
+   }
+  ]
+ },
+ "hallazgos": [
+  {
+   "img": "assets/act-erratas.jpg",
+   "url": "imprentareyes.es · Tarjeta de visita",
+   "texto": "<b>Letras rotas.</b> «creaLvos» y «compeLLvos» en una de las fichas principales."
+  },
+  {
+   "img": "assets/act-lona.jpg",
+   "url": "imprentareyes.es · Lona",
+   "texto": "<b>Texto mal cortado.</b> «U;lizamos» y líneas partidas a mitad de frase."
+  },
+  {
+   "img": "assets/act-telefono.jpg",
+   "url": "imprentareyes.es · Contacto",
+   "texto": "<b>Teléfono sin enlace.</b> Ni el número ni el email se pueden pulsar."
+  },
+  {
+   "img": "assets/act-movil.jpg",
+   "url": "imprentareyes.es · móvil",
+   "texto": "<b>Catálogo muy largo en móvil.</b> Un producto por fila: 16.683 px de alto."
+  }
+ ],
+ "novedades": [
+  {
+   "titulo": "Pedir presupuesto en un paso",
+   "capturas": [
+    {
+     "img": "assets/nov-configurador.jpg",
+     "url": "/folletos/díptico",
+     "texto": "<b>Configurador.</b> El resumen se actualiza al elegir medida, papel, tintas y entrega."
+    },
+    {
+     "img": "assets/nov-lista.jpg",
+     "url": "/lista-presupuesto",
+     "texto": "<b>Lista de presupuesto.</b> Varios productos en una sola solicitud."
+    }
+   ],
+   "destacado": {
+    "titulo": "Cómo llega un pedido.",
+    "texto": "Al pulsar «Pedir por WhatsApp», el cliente envía un mensaje ya redactado:",
+    "mensaje": "Hola, Imprenta Reyes. Quiero presupuesto para este pedido: Díptico. Cantidad: 500. Medida: DIN A4. Papel: Estucado Brillo 115 g. Tintas cara: 4. Tintas dorso: 4. Entrega: Envío a Tenerife. Diseño: Envío mi propio PDF."
+   }
+  },
+  {
+   "titulo": "Encontrar y preparar el trabajo",
+   "capturas": [
+    {
+     "img": "assets/nov-filtros.jpg",
+     "url": "/todos-los-productos",
+     "texto": "<b>Filtros por categoría.</b> Con el número de productos en cada una."
+    },
+    {
+     "img": "assets/nov-buscador.jpg",
+     "url": "/inicio",
+     "texto": "<b>Buscador.</b> Sugiere productos al escribir, con o sin tildes."
+    },
+    {
+     "img": "assets/nov-archivos.jpg",
+     "url": "/preparar-archivos",
+     "texto": "<b>Guía de archivos.</b> Seis comprobaciones y medidas con sangrado."
+    },
+    {
+     "img": "assets/nov-ayuda.jpg",
+     "url": "/ayuda",
+     "texto": "<b>Preguntas frecuentes.</b> Precio, envío, cantidades, diseño y horario."
+    }
+   ]
+  },
+  {
+   "titulo": "Pensada para el móvil",
+   "capturas": [
+    {
+     "img": "assets/nov-movil.jpg",
+     "url": "Inicio · móvil",
+     "texto": "<b>Barra fija.</b> Presupuesto, Llamar y WhatsApp siempre a mano."
+    },
+    {
+     "img": "assets/nov-movil-catalogo.jpg",
+     "url": "Catálogo · móvil",
+     "texto": "<b>Dos productos por fila.</b> Con filtros que se deslizan con el dedo."
+    }
+   ],
+   "columnas": [
+    {
+     "titulo": "Sin registro",
+     "texto": "Se pide presupuesto sin crear una cuenta."
+    },
+    {
+     "titulo": "Mismas direcciones",
+     "texto": "Cada producto conserva la dirección que ya tenía."
+    },
+    {
+     "titulo": "Horario en vivo",
+     "texto": "La web indica si la imprenta está abierta."
+    }
+   ]
+  }
+ ]
+}

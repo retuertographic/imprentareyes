@@ -1,0 +1,29 @@
+{
+ "/es/inicio · desktop": {
+  "kb": 4037,
+  "requests": 113,
+  "ttfb": 461,
+  "lcp": 1700,
+  "cls": 0,
+  "types": {
+   "Document": 9,
+   "Stylesheet": 130,
+   "Script": 1141,
+   "Font": 197,
+   "Image": 2893,
+   "XHR": 1
+  },
+  "hosts": [
+   "www.imprentareyes.es",
+   "fonts.googleapis.com",
+   "consent.cookiebot.com",
+   "code.ionicframework.com",
+   "fonts.gstatic.com",
+   "www.google.com",
+   "consentcdn.cookiebot.com",
+   "www.gstatic.com",
+   ""
+  ],
+  "cookies": []
+ }
+}

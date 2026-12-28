@@ -1,0 +1,156 @@
+{
+ "/es/inicio/ · desktop": {
+  "kb": 662,
+  "requests": 85,
+  "ttfb": 48,
+  "lcp": 176,
+  "cls": 0,
+  "types": {
+   "Document": 14,
+   "Stylesheet": 9,
+   "Font": 88,
+   "Image": 263,
+   "Script": 201,
+   "Fetch": 87
+  },
+  "hosts": [
+   "retuertographic.github.io"
+  ],
+  "cookies": []
+ },
+ "/es/todos-los-productos/ · desktop": {
+  "kb": 502,
+  "requests": 77,
+  "ttfb": 45,
+  "lcp": 232,
+  "cls": 0,
+  "types": {
+   "Document": 18,
+   "Stylesheet": 9,
+   "Font": 88,
+   "Image": 134,
+   "Script": 201,
+   "Fetch": 51
+  },
+  "hosts": [
+   "retuertographic.github.io"
+  ],
+  "cookies": []
+ },
+ "/es/folletos/folletos-plegados/diptico/ · desktop": {
+  "kb": 420,
+  "requests": 59,
+  "ttfb": 152,
+  "lcp": 316,
+  "cls": 0,
+  "types": {
+   "Document": 14,
+   "Stylesheet": 9,
+   "Image": 42,
+   "Font": 88,
+   "Script": 204,
+   "Fetch": 62
+  },
+  "hosts": [
+   "retuertographic.github.io",
+   ""
+  ],
+  "cookies": []
+ },
+ "/es/contacto/ · desktop": {
+  "kb": 402,
+  "requests": 53,
+  "ttfb": 40,
+  "lcp": 152,
+  "cls": 0,
+  "types": {
+   "Document": 10,
+   "Stylesheet": 9,
+   "Font": 88,
+   "Image": 21,
+   "Script": 201,
+   "Fetch": 72
+  },
+  "hosts": [
+   "retuertographic.github.io"
+  ],
+  "cookies": []
+ },
+ "/es/inicio/ · mobile": {
+  "kb": 638,
+  "requests": 63,
+  "ttfb": 171,
+  "lcp": 688,
+  "cls": 0,
+  "types": {
+   "Document": 14,
+   "Stylesheet": 9,
+   "Image": 272,
+   "Font": 88,
+   "Script": 198,
+   "Fetch": 57
+  },
+  "hosts": [
+   "retuertographic.github.io"
+  ],
+  "cookies": []
+ },
+ "/es/todos-los-productos/ · mobile": {
+  "kb": 496,
+  "requests": 40,
+  "ttfb": 171,
+  "lcp": 884,
+  "cls": 0,
+  "types": {
+   "Document": 18,
+   "Stylesheet": 9,
+   "Image": 163,
+   "Script": 198,
+   "Font": 88,
+   "Fetch": 19
+  },
+  "hosts": [
+   "retuertographic.github.io"
+  ],
+  "cookies": []
+ },
+ "/es/folletos/folletos-plegados/diptico/ · mobile": {
+  "kb": 374,
+  "requests": 39,
+  "ttfb": 170,
+  "lcp": 648,
+  "cls": 0,
+  "types": {
+   "Document": 14,
+   "Stylesheet": 9,
+   "Image": 23,
+   "Script": 202,
+   "Font": 88,
+   "Fetch": 37
+  },
+  "hosts": [
+   "retuertographic.github.io",
+   ""
+  ],
+  "cookies": []
+ },
+ "/es/contacto/ · mobile": {
+  "kb": 309,
+  "requests": 31,
+  "ttfb": 170,
+  "lcp": 552,
+  "cls": 0,
+  "types": {
+   "Document": 10,
+   "Stylesheet": 9,
+   "Image": 4,
+   "Script": 158,
+   "Font": 88,
+   "Fetch": 39
+  },
+  "hosts": [
+   "retuertographic.github.io"
+  ],
+  "cookies": []
+ }
+}

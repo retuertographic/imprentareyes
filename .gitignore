@@ -50,3 +50,6 @@ temp/
 
 # Variantes WebP (npm run images)
 public/_img/
+
+# Vista previa del informe
+docs/research/*/informe/png/

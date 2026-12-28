@@ -150,7 +150,7 @@ def export(path):
     for n, r in enumerate(rows, first):
         c = H.put(ws, f"A{n}", r["p"]["name"]); c.hyperlink = WEB + r["p"]["path"].rstrip("/"); c.font = H.font(color=H.ACCENT, bold=True)
         H.put(ws, f"B{n}", r["pr"], bold=r["pr"] == "A").alignment = Alignment(horizontal="center", vertical="center")
-        H.put(ws, f"C{n}", r["qty"], "#,##0", bold=True)
+        H.put(ws, f"C{n}", r["qty"], "#,##0", bold=True).alignment = Alignment(horizontal="center", vertical="center")
         H.put(ws, f"D{n}", r["text"] or "Solo la cantidad").alignment = Alignment(wrap_text=True, vertical="center")
         H.put(ws, f"E{n}", None, H.EUR, H.EDIT, bold=True)
         H.put(ws, f"F{n}", r["est"], H.EUR, color=H.GREY)

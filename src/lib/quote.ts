@@ -9,6 +9,8 @@ export interface QuoteItem {
   path: string;
   image: string;
   details: [string, string][];
+  /** Precio orientativo al añadirlo; null si hay que consultarlo. */
+  price?: number | null;
 }
 
 const KEY = "imprentareyes:lista-presupuesto";

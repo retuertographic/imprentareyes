@@ -6,7 +6,7 @@ export const FAQ: { q: string; a: string[] }[] = [
     q: "¿Cómo pido un presupuesto y de qué depende el precio?",
     a: [
       "El costo de su pedido está determinado por el producto que haya seleccionado, la cantidad, las opciones de acabado y el destino de envío.",
-      "Elija su producto, configure cantidad, papel y acabados, y envíe la solicitud por WhatsApp o por email. Le respondemos con el precio final y el plazo de entrega estimado.",
+      "Elija su producto, configure cantidad, papel y acabados, y verá un precio orientativo al momento. Envíe la solicitud por WhatsApp o por email y le respondemos con el precio final y el plazo de entrega estimado.",
       "Si prefiere hablar con un representante de ventas, nuestro equipo experto está disponible para asistirlo con información detallada sobre los productos, precios, descuentos por volumen y opciones de envío.",
     ],
   },

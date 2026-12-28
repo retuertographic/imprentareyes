@@ -1,0 +1,3062 @@
+{
+ "diptico": {
+  "base": 108.37,
+  "cantidad": 100,
+  "fijo": 0.55,
+  "expCantidad": 0.72,
+  "opciones": {
+   "d103": {
+    "v": {
+     "Estucado Brillo 90 g": [
+      0,
+      -0.076
+     ],
+     "Estucado Brillo 100 g": [
+      0,
+      -0.046
+     ],
+     "Estucado Brillo 115 g": [
+      0,
+      0.0
+     ],
+     "Estucado Brillo 130 g": [
+      0,
+      0.046
+     ],
+     "Estucado Brillo 150 g": [
+      0,
+      0.107
+     ],
+     "Estucado Brillo 170 g": [
+      0,
+      0.167
+     ],
+     "Estucado Brillo 200 g": [
+      0,
+      0.259
+     ],
+     "Estucado Brillo 250 g": [
+      0,
+      0.411
+     ],
+     "Estucado Brillo 300 g": [
+      0,
+      0.563
+     ],
+     "Estucado Brillo 350 g": [
+      0,
+      0.715
+     ],
+     "Estucado Mate 90 g": [
+      0,
+      -0.076
+     ],
+     "Estucado Mate 100 g": [
+      0,
+      -0.046
+     ],
+     "Estucado Mate 115 g": [
+      0,
+      0.0
+     ],
+     "Estucado Mate 130 g": [
+      0,
+      0.046
+     ],
+     "Estucado Mate 150 g": [
+      0,
+      0.107
+     ],
+     "Estucado Mate 170 g": [
+      0,
+      0.167
+     ],
+     "Estucado Mate 200 g": [
+      0,
+      0.259
+     ],
+     "Estucado Mate 250 g": [
+      0,
+      0.411
+     ],
+     "Estucado Mate 300 g": [
+      0,
+      0.563
+     ],
+     "Estucado Mate 350 g": [
+      0,
+      0.715
+     ]
+    }
+   }
+  },
+  "numeros": {
+   "d114": {
+    "base": 4.0,
+    "fijo": 0.04,
+    "variable": 0.05
+   },
+   "d115": {
+    "base": 4.0,
+    "fijo": 0.04,
+    "variable": 0.05
+   }
+  },
+  "area": {
+   "ancho": "d100",
+   "alto": "d101",
+   "base": 62370,
+   "exp": 0.85,
+   "max": 700000,
+   "medida": "d1951",
+   "medidas": {
+    "DIN A4": [
+     210,
+     297
+    ],
+    "DIN A5": [
+     148,
+     210
+    ],
+    "DIN A6": [
+     105,
+     148
+    ],
+    "DIN A7": [
+     74,
+     105
+    ],
+    "10x21cm": [
+     100.0,
+     210.0
+    ],
+    "10,5x21cm": [
+     105.0,
+     210.0
+    ]
+   }
+  }
+ },
+ "triptico": {
+  "base": 68.6,
+  "cantidad": 100,
+  "fijo": 0.55,
+  "expCantidad": 0.72,
+  "opciones": {
+   "d130": {
+    "v": {
+     "Estucado Brillo 90 g": [
+      0,
+      -0.108
+     ],
+     "Estucado Brillo 100 g": [
+      0,
+      -0.081
+     ],
+     "Estucado Brillo 115 g": [
+      0,
+      -0.04
+     ],
+     "Estucado Brillo 130 g": [
+      0,
+      0.0
+     ],
+     "Estucado Brillo 150 g": [
+      0,
+      0.054
+     ],
+     "Estucado Brillo 170 g": [
+      0,
+      0.108
+     ],
+     "Estucado Brillo 200 g": [
+      0,
+      0.188
+     ],
+     "Estucado Brillo 250 g": [
+      0,
+      0.323
+     ],
+     "Estucado Brillo 300 g": [
+      0,
+      0.458
+     ],
+     "Estucado Brillo 350 g": [
+      0,
+      0.592
+     ],
+     "Estucado Mate 90 g": [
+      0,
+      -0.108
+     ],
+     "Estucado Mate 100 g": [
+      0,
+      -0.081
+     ],
+     "Estucado Mate 115 g": [
+      0,
+      -0.04
+     ],
+     "Estucado Mate 130 g": [
+      0,
+      0.0
+     ],
+     "Estucado Mate 150 g": [
+      0,
+      0.054
+     ],
+     "Estucado Mate 170 g": [
+      0,
+      0.108
+     ],
+     "Estucado Mate 200 g": [
+      0,
+      0.188
+     ],
+     "Estucado Mate 250 g": [
+      0,
+      0.323
+     ],
+     "Estucado Mate 300 g": [
+      0,
+      0.458
+     ],
+     "Estucado Mate 350 g": [
+      0,
+      0.592
+     ]
+    }
+   }
+  },
+  "numeros": {
+   "d140": {
+    "base": 4.0,
+    "fijo": 0.04,
+    "variable": 0.05
+   },
+   "d141": {
+    "base": 1.0,
+    "fijo": 0.04,
+    "variable": 0.05
+   }
+  },
+  "area": {
+   "ancho": "d127",
+   "alto": "d128",
+   "base": 21000,
+   "exp": 0.85,
+   "max": 700000,
+   "medida": "d1952",
+   "medidas": {
+    "DIN A4": [
+     210,
+     297
+    ],
+    "DIN A5": [
+     148,
+     210
+    ],
+    "DIN A6": [
+     105,
+     148
+    ],
+    "DIN A7": [
+     74,
+     105
+    ],
+    "10x21cm": [
+     100.0,
+     210.0
+    ],
+    "1/3 A3 14x29,7cm": [
+     140.0,
+     297.0
+    ]
+   }
+  }
+ },
+ "carpetas-con-solapa": {
+  "base": 684.54,
+  "cantidad": 100,
+  "fijo": 0.7,
+  "expCantidad": 0.75,
+  "opciones": {
+   "d154": {
+    "v": {
+     "Estucado Brillo 170 g": [
+      0,
+      -0.152
+     ],
+     "Estucado Brillo 200 g": [
+      0,
+      -0.117
+     ],
+     "Estucado Brillo 250 g": [
+      0,
+      -0.058
+     ],
+     "Estucado Brillo 300 g": [
+      0,
+      0.0
+     ],
+     "Estucado Brillo 350 g": [
+      0,
+      0.058
+     ],
+     "Estucado Mate 170 g": [
+      0,
+      -0.152
+     ],
+     "Estucado Mate 200 g": [
+      0,
+      -0.117
+     ],
+     "Estucado Mate 250 g": [
+      0,
+      -0.058
+     ],
+     "Estucado Mate 300 g": [
+      0,
+      0.0
+     ],
+     "Estucado Mate 350 g": [
+      0,
+      0.058
+     ]
+    }
+   },
+   "d169": {
+    "v": {
+     "Sí": [
+      0,
+      0
+     ],
+     "No": [
+      -0.1,
+      -0.2
+     ]
+    }
+   },
+   "d170": {
+    "v": {
+     "Laminado Brillante": [
+      0,
+      0
+     ],
+     "Laminado Mate": [
+      0,
+      0
+     ]
+    }
+   },
+   "d171": {
+    "v": {
+     "Cara": [
+      0,
+      0
+     ],
+     "Cara/Dorso": [
+      0,
+      0.15
+     ]
+    }
+   }
+  },
+  "numeros": {
+   "d164": {
+    "base": 4.0,
+    "fijo": 0.04,
+    "variable": 0.05
+   },
+   "d165": {
+    "base": 0.0,
+    "fijo": 0.04,
+    "variable": 0.05
+   }
+  },
+  "area": {
+   "ancho": "d151",
+   "alto": "d152",
+   "base": 212148,
+   "exp": 0.85,
+   "max": 700000
+  }
+ },
+ "abanico": {
+  "base": 408.81,
+  "cantidad": 100,
+  "fijo": 0.75,
+  "expCantidad": 0.75,
+  "opciones": {
+   "d231": {
+    "v": {
+     "Estucado Brillo 350 g": [
+      0,
+      0.0
+     ],
+     "Estucado Mate 350 g": [
+      0,
+      0.0
+     ]
+    }
+   },
+   "d238": {
+    "v": {
+     "Sí": [
+      0,
+      0
+     ],
+     "No": [
+      -0.1,
+      -0.2
+     ]
+    }
+   },
+   "d239": {
+    "v": {
+     "Laminado Brillante": [
+      0,
+      0
+     ],
+     "Laminado Mate": [
+      0,
+      0
+     ]
+    }
+   },
+   "d240": {
+    "v": {
+     "Cara": [
+      0,
+      -0.15
+     ],
+     "Cara/Dorso": [
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "numeros": {
+   "d235": {
+    "base": 4.0,
+    "fijo": 0.04,
+    "variable": 0.05
+   },
+   "d236": {
+    "base": 4.0,
+    "fijo": 0.04,
+    "variable": 0.05
+   }
+  },
+  "area": {
+   "ancho": "d225",
+   "alto": "d226",
+   "base": 64025,
+   "exp": 0.85,
+   "max": 700000
+  }
+ },
+ "carpetas-dipticas": {
+  "base": 110.76,
+  "cantidad": 100,
+  "fijo": 0.6,
+  "expCantidad": 0.75,
+  "opciones": {
+   "d259": {
+    "v": {
+     "Estucado Brillo 170 g": [
+      0,
+      -0.152
+     ],
+     "Estucado Brillo 200 g": [
+      0,
+      -0.117
+     ],
+     "Estucado Brillo 250 g": [
+      0,
+      -0.058
+     ],
+     "Estucado Brillo 300 g": [
+      0,
+      0.0
+     ],
+     "Estucado Brillo 350 g": [
+      0,
+      0.058
+     ],
+     "Estucado Mate 170 g": [
+      0,
+      -0.152
+     ],
+     "Estucado Mate 200 g": [
+      0,
+      -0.117
+     ],
+     "Estucado Mate 250 g": [
+      0,
+      -0.058
+     ],
+     "Estucado Mate 300 g": [
+      0,
+      0.0
+     ],
+     "Estucado Mate 350 g": [
+      0,
+      0.058
+     ]
+    }
+   },
+   "d267": {
+    "v": {
+     "Sí": [
+      0,
+      0
+     ],
+     "No": [
+      -0.1,
+      -0.2
+     ]
+    }
+   },
+   "d268": {
+    "v": {
+     "Laminado Brillante": [
+      0,
+      0
+     ],
+     "Laminado Mate": [
+      0,
+      0
+     ]
+    }
+   },
+   "d269": {
+    "v": {
+     "Cara": [
+      0,
+      0
+     ],
+     "Cara/Dorso": [
+      0,
+      0.15
+     ]
+    }
+   }
+  },
+  "numeros": {
+   "d264": {
+    "base": 4.0,
+    "fijo": 0.04,
+    "variable": 0.05
+   },
+   "d265": {
+    "base": 0.0,
+    "fijo": 0.04,
+    "variable": 0.05
+   }
+  },
+  "area": {
+   "ancho": "d285",
+   "alto": "d286",
+   "base": 70400,
+   "exp": 0.85,
+   "max": 700000
+  }
+ },
+ "salva-manteles": {
+  "base": 48.11,
+  "cantidad": 100,
+  "fijo": 0.5,
+  "expCantidad": 0.72,
+  "opciones": {
+   "d298": {
+    "v": {
+     "Offset de 80 g": [
+      0,
+      0.0
+     ]
+    }
+   }
+  },
+  "numeros": {
+   "d302": {
+    "base": 4.0,
+    "fijo": 0.04,
+    "variable": 0.05
+   }
+  },
+  "area": {
+   "ancho": "d292",
+   "alto": "d293",
+   "base": 124740,
+   "exp": 0.85,
+   "max": 700000
+  }
+ },
+ "postales": {
+  "base": 55.81,
+  "cantidad": 100,
+  "fijo": 0.6,
+  "expCantidad": 0.72,
+  "opciones": {
+   "d322": {
+    "v": {
+     "Estucado Brillo 350 g": [
+      0,
+      0.0
+     ],
+     "Estucado Mate 350 g": [
+      0,
+      0.0
+     ]
+    }
+   },
+   "d329": {
+    "v": {
+     "Sí": [
+      0,
+      0
+     ],
+     "No": [
+      -0.1,
+      -0.2
+     ]
+    }
+   },
+   "d330": {
+    "v": {
+     "Laminado Brillante": [
+      0,
+      0
+     ],
+     "Laminado Mate": [
+      0,
+      0
+     ]
+    }
+   },
+   "d331": {
+    "v": {
+     "Cara": [
+      0,
+      0
+     ],
+     "Cara/Dorso": [
+      0,
+      0.15
+     ]
+    }
+   }
+  },
+  "numeros": {},
+  "area": {
+   "ancho": "d316",
+   "alto": "d317",
+   "base": 15000,
+   "exp": 0.85,
+   "max": 700000
+  }
+ },
+ "pegatinas": {
+  "base": 240.03,
+  "cantidad": 100,
+  "fijo": 0.8,
+  "expCantidad": 0.75,
+  "opciones": {
+   "d824": {
+    "v": {
+     "Adhesivo brillo de 80 g": [
+      0,
+      0.0
+     ],
+     "Adhesivo mate de 80 g": [
+      0,
+      0.0
+     ]
+    }
+   }
+  },
+  "numeros": {
+   "d832": {
+    "base": 4.0,
+    "fijo": 0.04,
+    "variable": 0.05
+   }
+  },
+  "area": {
+   "ancho": "d822",
+   "alto": "d823",
+   "base": 2000,
+   "exp": 0.85,
+   "max": 700000
+  }
+ },
+ "pegatinas-troqueladas": {
+  "base": 240.03,
+  "cantidad": 100,
+  "fijo": 0.8,
+  "expCantidad": 0.75,
+  "opciones": {
+   "d794": {
+    "v": {
+     "Adhesivo brillo de 80 g": [
+      0,
+      0.0
+     ],
+     "Adhesivo mate de 80 g": [
+      0,
+      0.0
+     ]
+    }
+   },
+   "d808": {
+    "v": {
+     "Troquel Pequeño": [
+      0,
+      0
+     ],
+     "Troquel Mediano": [
+      0.1,
+      0
+     ],
+     "Troquel Grande": [
+      0.2,
+      0
+     ]
+    }
+   }
+  },
+  "numeros": {
+   "d802": {
+    "base": 4.0,
+    "fijo": 0.04,
+    "variable": 0.05
+   }
+  },
+  "area": {
+   "ancho": "d792",
+   "alto": "d793",
+   "base": 2000,
+   "exp": 0.85,
+   "max": 700000
+  }
+ },
+ "cartel-a3": {
+  "base": 43.73,
+  "cantidad": 10,
+  "fijo": 0.5,
+  "expCantidad": 0.8,
+  "opciones": {
+   "d344": {
+    "v": {
+     "Estucado Brillo 90 g": [
+      0,
+      -0.12
+     ],
+     "Estucado Brillo 100 g": [
+      0,
+      -0.1
+     ],
+     "Estucado Brillo 115 g": [
+      0,
+      -0.07
+     ],
+     "Estucado Brillo 130 g": [
+      0,
+      -0.04
+     ],
+     "Estucado Brillo 150 g": [
+      0,
+      0.0
+     ],
+     "Estucado Brillo 170 g": [
+      0,
+      0.04
+     ],
+     "Estucado Brillo 200 g": [
+      0,
+      0.1
+     ],
+     "Estucado Mate 90 g": [
+      0,
+      -0.12
+     ],
+     "Estucado Mate 100 g": [
+      0,
+      -0.1
+     ],
+     "Estucado Mate 115 g": [
+      0,
+      -0.07
+     ],
+     "Estucado Mate 130 g": [
+      0,
+      -0.04
+     ],
+     "Estucado Mate 150 g": [
+      0,
+      0.0
+     ],
+     "Estucado Mate 170 g": [
+      0,
+      0.04
+     ],
+     "Estucado Mate 200 g": [
+      0,
+      0.1
+     ]
+    }
+   }
+  },
+  "numeros": {},
+  "area": {
+   "ancho": "d341",
+   "alto": "d342",
+   "base": 124740,
+   "exp": 0.85,
+   "max": 700000
+  }
+ },
+ "flyer": {
+  "base": 26.77,
+  "cantidad": 50,
+  "fijo": 0.6,
+  "expCantidad": 0.68,
+  "opciones": {
+   "d368": {
+    "v": {
+     "Estucado Brillo 90 g": [
+      0,
+      -0.14
+     ],
+     "Estucado Brillo 100 g": [
+      0,
+      -0.117
+     ],
+     "Estucado Brillo 115 g": [
+      0,
+      -0.082
+     ],
+     "Estucado Brillo 130 g": [
+      0,
+      -0.047
+     ],
+     "Estucado Brillo 150 g": [
+      0,
+      0.0
+     ],
+     "Estucado Brillo 170 g": [
+      0,
+      0.047
+     ],
+     "Estucado Brillo 200 g": [
+      0,
+      0.117
+     ],
+     "Estucado Brillo 250 g": [
+      0,
+      0.233
+     ],
+     "Estucado Brillo 300 g": [
+      0,
+      0.35
+     ],
+     "Estucado Brillo 350 g": [
+      0,
+      0.467
+     ],
+     "Estucado Mate 90 g": [
+      0,
+      -0.14
+     ],
+     "Estucado Mate 100 g": [
+      0,
+      -0.117
+     ],
+     "Estucado Mate 115 g": [
+      0,
+      -0.082
+     ],
+     "Estucado Mate 130 g": [
+      0,
+      -0.047
+     ],
+     "Estucado Mate 150 g": [
+      0,
+      0.0
+     ],
+     "Estucado Mate 170 g": [
+      0,
+      0.047
+     ],
+     "Estucado Mate 200 g": [
+      0,
+      0.117
+     ],
+     "Estucado Mate 250 g": [
+      0,
+      0.233
+     ],
+     "Estucado Mate 300 g": [
+      0,
+      0.35
+     ],
+     "Estucado Mate 350 g": [
+      0,
+      0.467
+     ]
+    }
+   }
+  },
+  "numeros": {
+   "d370": {
+    "base": 4.0,
+    "fijo": 0.04,
+    "variable": 0.05
+   },
+   "d371": {
+    "base": 4.0,
+    "fijo": 0.04,
+    "variable": 0.05
+   }
+  },
+  "area": {
+   "ancho": "d365",
+   "alto": "d366",
+   "base": 31080,
+   "exp": 0.85,
+   "max": 700000,
+   "medida": "d1953",
+   "medidas": {
+    "DIN A3": [
+     297,
+     420
+    ],
+    "DIN A4": [
+     210,
+     297
+    ],
+    "DIN A5": [
+     148,
+     210
+    ],
+    "DIN A6": [
+     105,
+     148
+    ],
+    "DIN A7": [
+     74,
+     105
+    ],
+    "DIN A8": [
+     52,
+     74
+    ],
+    "Cuadrado 10,5cm": [
+     105.0,
+     105.0
+    ],
+    "Cuadrado 12cm": [
+     120.0,
+     120.0
+    ],
+    "Cuadrado 14,8cm": [
+     148.0,
+     148.0
+    ],
+    "Cuadrado 16cm": [
+     160.0,
+     160.0
+    ],
+    "Cuadrado 21cm": [
+     210.0,
+     210.0
+    ],
+    "8,5x5,5cm": [
+     85.0,
+     55.0
+    ],
+    "21x10cm": [
+     210.0,
+     100.0
+    ],
+    "21x10,5cm": [
+     210.0,
+     105.0
+    ],
+    "21x7,5cm": [
+     210.0,
+     75.0
+    ]
+   }
+  }
+ },
+ "revista-grapada": {
+  "base": 604.45,
+  "cantidad": 100,
+  "fijo": 0.55,
+  "expCantidad": 0.78,
+  "opciones": {
+   "d868": {
+    "v": {
+     "Estucado Brillo 90 g": [
+      0,
+      -0.065
+     ],
+     "Estucado Brillo 100 g": [
+      0,
+      -0.039
+     ],
+     "Estucado Brillo 115 g": [
+      0,
+      0.0
+     ],
+     "Estucado Brillo 130 g": [
+      0,
+      0.039
+     ],
+     "Estucado Brillo 150 g": [
+      0,
+      0.091
+     ],
+     "Estucado Brillo 170 g": [
+      0,
+      0.143
+     ],
+     "Estucado Mate 90 g": [
+      0,
+      -0.065
+     ],
+     "Estucado Mate 100 g": [
+      0,
+      -0.039
+     ],
+     "Estucado Mate 115 g": [
+      0,
+      0.0
+     ],
+     "Estucado Mate 130 g": [
+      0,
+      0.039
+     ],
+     "Estucado Mate 150 g": [
+      0,
+      0.091
+     ],
+     "Estucado Mate 170 g": [
+      0,
+      0.143
+     ]
+    },
+    "paginas": true
+   },
+   "d885": {
+    "v": {
+     "Estucado Brillo 170 g": [
+      0,
+      -0.065
+     ],
+     "Estucado Brillo 200 g": [
+      0,
+      -0.05
+     ],
+     "Estucado Brillo 250 g": [
+      0,
+      -0.025
+     ],
+     "Estucado Brillo 300 g": [
+      0,
+      0.0
+     ],
+     "Estucado Brillo 350 g": [
+      0,
+      0.025
+     ],
+     "Estucado Mate 170 g": [
+      0,
+      -0.065
+     ],
+     "Estucado Mate 200 g": [
+      0,
+      -0.05
+     ],
+     "Estucado Mate 250 g": [
+      0,
+      -0.025
+     ],
+     "Estucado Mate 300 g": [
+      0,
+      0.0
+     ],
+     "Estucado Mate 350 g": [
+      0,
+      0.025
+     ]
+    }
+   },
+   "d891": {
+    "v": {
+     "Sí": [
+      0,
+      0
+     ],
+     "No": [
+      -0.1,
+      -0.2
+     ]
+    }
+   },
+   "d892": {
+    "v": {
+     "Laminado Brillante": [
+      0,
+      0
+     ],
+     "Laminado Mate": [
+      0,
+      0
+     ]
+    }
+   },
+   "d893": {
+    "v": {
+     "Cara": [
+      0,
+      0
+     ],
+     "Cara/Dorso": [
+      0,
+      0.15
+     ]
+    }
+   }
+  },
+  "numeros": {
+   "d854": {
+    "base": 16.0,
+    "fijo": 0.0219,
+    "variable": 0.0437
+   }
+  },
+  "area": {
+   "ancho": "d852",
+   "alto": "d853",
+   "base": 31080,
+   "exp": 0.85,
+   "max": 700000,
+   "medida": "d1954",
+   "medidas": {
+    "A4 Vertical": [
+     210,
+     297
+    ],
+    "A4 Horizontal": [
+     297,
+     210
+    ],
+    "A5 Vertical": [
+     148,
+     210
+    ],
+    "A5 Horizontal": [
+     210,
+     148
+    ],
+    "Cuadrado 21cm": [
+     210.0,
+     210.0
+    ],
+    "Cuadrado 14,8cm": [
+     148.0,
+     148.0
+    ],
+    "17x24cm Vertical": [
+     170.0,
+     240.0
+    ],
+    "24x17cm Horizontal": [
+     240.0,
+     170.0
+    ],
+    "21x28cm Vertical": [
+     210.0,
+     280.0
+    ],
+    "28x21cm Horizontal": [
+     280.0,
+     210.0
+    ],
+    "10,5x21cm Vertical": [
+     105.0,
+     210.0
+    ]
+   }
+  },
+  "paginas": "d854"
+ },
+ "tarjeta-de-visita-estandar": {
+  "base": 21.35,
+  "cantidad": 50,
+  "fijo": 0.65,
+  "expCantidad": 0.7,
+  "opciones": {
+   "d390": {
+    "v": {
+     "Estucado Brillo 300 g": [
+      0,
+      0.0
+     ],
+     "Estucado Brillo 350 g": [
+      0,
+      0.042
+     ],
+     "Estucado Mate 300 g": [
+      0,
+      0.0
+     ],
+     "Estucado Mate 350 g": [
+      0,
+      0.042
+     ]
+    }
+   },
+   "d391": {
+    "v": {
+     "Sí": [
+      0.1,
+      0.35
+     ],
+     "No": [
+      0,
+      0
+     ]
+    }
+   },
+   "d392": {
+    "v": {
+     "Laminado Brillante": [
+      0,
+      0
+     ],
+     "Laminado Mate": [
+      0,
+      0
+     ]
+    }
+   },
+   "d937": {
+    "v": {
+     "Cara": [
+      0,
+      0
+     ],
+     "Cara/Dorso": [
+      0,
+      0.15
+     ]
+    }
+   }
+  },
+  "numeros": {
+   "d403": {
+    "base": 4.0,
+    "fijo": 0.04,
+    "variable": 0.05
+   },
+   "d404": {
+    "base": 0.0,
+    "fijo": 0.04,
+    "variable": 0.05
+   }
+  },
+  "area": {
+   "ancho": "d387",
+   "alto": "d388",
+   "base": 4675,
+   "exp": 0.85,
+   "max": 700000
+  }
+ },
+ "cuadripticos": {
+  "base": 179.31,
+  "cantidad": 100,
+  "fijo": 0.55,
+  "expCantidad": 0.72,
+  "opciones": {
+   "d417": {
+    "v": {
+     "Estucado Brillo 90 g": [
+      0,
+      -0.076
+     ],
+     "Estucado Brillo 100 g": [
+      0,
+      -0.046
+     ],
+     "Estucado Brillo 115 g": [
+      0,
+      0.0
+     ],
+     "Estucado Brillo 130 g": [
+      0,
+      0.046
+     ],
+     "Estucado Brillo 150 g": [
+      0,
+      0.107
+     ],
+     "Estucado Brillo 170 g": [
+      0,
+      0.167
+     ],
+     "Estucado Brillo 200 g": [
+      0,
+      0.259
+     ],
+     "Estucado Brillo 250 g": [
+      0,
+      0.411
+     ],
+     "Estucado Brillo 300 g": [
+      0,
+      0.563
+     ],
+     "Estucado Brillo 350 g": [
+      0,
+      0.715
+     ],
+     "Estucado Mate 90 g": [
+      0,
+      -0.076
+     ],
+     "Estucado Mate 100 g": [
+      0,
+      -0.046
+     ],
+     "Estucado Mate 115 g": [
+      0,
+      0.0
+     ],
+     "Estucado Mate 130 g": [
+      0,
+      0.046
+     ],
+     "Estucado Mate 150 g": [
+      0,
+      0.107
+     ],
+     "Estucado Mate 170 g": [
+      0,
+      0.167
+     ],
+     "Estucado Mate 200 g": [
+      0,
+      0.259
+     ],
+     "Estucado Mate 250 g": [
+      0,
+      0.411
+     ],
+     "Estucado Mate 300 g": [
+      0,
+      0.563
+     ],
+     "Estucado Mate 350 g": [
+      0,
+      0.715
+     ]
+    }
+   }
+  },
+  "numeros": {},
+  "area": {
+   "ancho": "d422",
+   "alto": "d423",
+   "base": 21000,
+   "exp": 0.85,
+   "max": 700000,
+   "medida": "d1955",
+   "medidas": {
+    "DIN A5": [
+     148,
+     210
+    ],
+    "DIN A6": [
+     105,
+     148
+    ],
+    "10x21cm": [
+     100.0,
+     210.0
+    ]
+   }
+  }
+ },
+ "posavasos": {
+  "base": 555.22,
+  "cantidad": 100,
+  "fijo": 0.75,
+  "expCantidad": 0.72,
+  "opciones": {
+   "d449": {
+    "v": {
+     "Especial para posavasos de 230 g": [
+      0,
+      0.0
+     ]
+    }
+   }
+  },
+  "numeros": {
+   "d453": {
+    "base": 4.0,
+    "fijo": 0.04,
+    "variable": 0.05
+   },
+   "d454": {
+    "base": 0.0,
+    "fijo": 0.04,
+    "variable": 0.05
+   }
+  },
+  "area": {
+   "ancho": "d443",
+   "alto": "d444",
+   "base": 8100,
+   "exp": 0.85,
+   "max": 700000
+  }
+ },
+ "revista-fresada": {
+  "base": 589.42,
+  "cantidad": 100,
+  "fijo": 0.55,
+  "expCantidad": 0.78,
+  "opciones": {
+   "d739": {
+    "v": {
+     "Estucado Brillo 90 g": [
+      0,
+      -0.065
+     ],
+     "Estucado Brillo 100 g": [
+      0,
+      -0.039
+     ],
+     "Estucado Brillo 115 g": [
+      0,
+      0.0
+     ],
+     "Estucado Brillo 130 g": [
+      0,
+      0.039
+     ],
+     "Estucado Brillo 150 g": [
+      0,
+      0.091
+     ],
+     "Estucado Brillo 170 g": [
+      0,
+      0.143
+     ],
+     "Estucado Mate 90 g": [
+      0,
+      -0.065
+     ],
+     "Estucado Mate 100 g": [
+      0,
+      -0.039
+     ],
+     "Estucado Mate 115 g": [
+      0,
+      0.0
+     ],
+     "Estucado Mate 130 g": [
+      0,
+      0.039
+     ],
+     "Estucado Mate 150 g": [
+      0,
+      0.091
+     ],
+     "Estucado Mate 170 g": [
+      0,
+      0.143
+     ]
+    },
+    "paginas": true
+   },
+   "d757": {
+    "v": {
+     "Estucado Brillo 170 g": [
+      0,
+      -0.065
+     ],
+     "Estucado Brillo 200 g": [
+      0,
+      -0.05
+     ],
+     "Estucado Brillo 250 g": [
+      0,
+      -0.025
+     ],
+     "Estucado Brillo 300 g": [
+      0,
+      0.0
+     ],
+     "Estucado Brillo 350 g": [
+      0,
+      0.025
+     ],
+     "Estucado Mate 170 g": [
+      0,
+      -0.065
+     ],
+     "Estucado Mate 200 g": [
+      0,
+      -0.05
+     ],
+     "Estucado Mate 250 g": [
+      0,
+      -0.025
+     ],
+     "Estucado Mate 300 g": [
+      0,
+      0.0
+     ],
+     "Estucado Mate 350 g": [
+      0,
+      0.025
+     ]
+    }
+   },
+   "d763": {
+    "v": {
+     "Sí": [
+      0,
+      0
+     ],
+     "No": [
+      -0.1,
+      -0.2
+     ]
+    }
+   },
+   "d764": {
+    "v": {
+     "Laminado Brillante": [
+      0,
+      0
+     ],
+     "Laminado Mate": [
+      0,
+      0
+     ]
+    }
+   },
+   "d765": {
+    "v": {
+     "Cara": [
+      0,
+      0
+     ],
+     "Cara/Dorso": [
+      0,
+      0.15
+     ]
+    }
+   }
+  },
+  "numeros": {
+   "d725": {
+    "base": 16.0,
+    "fijo": 0.0219,
+    "variable": 0.0437
+   }
+  },
+  "area": {
+   "ancho": "d723",
+   "alto": "d724",
+   "base": 31080,
+   "exp": 0.85,
+   "max": 700000,
+   "medida": "d1956",
+   "medidas": {
+    "A4 Vertical": [
+     210,
+     297
+    ],
+    "A4 Horizontal": [
+     297,
+     210
+    ],
+    "A5 Vertical": [
+     148,
+     210
+    ],
+    "A5 Horizontal": [
+     210,
+     148
+    ],
+    "Cuadrado 21cm": [
+     210.0,
+     210.0
+    ],
+    "Cuadrado 14,8cm": [
+     148.0,
+     148.0
+    ],
+    "17x24cm Vertical": [
+     170.0,
+     240.0
+    ],
+    "24x17cm Horizontal": [
+     240.0,
+     170.0
+    ],
+    "21x28cm Vertical": [
+     210.0,
+     280.0
+    ],
+    "28x21cm Horizontal": [
+     280.0,
+     210.0
+    ],
+    "10,5x21cm Vertical": [
+     105.0,
+     210.0
+    ]
+   }
+  },
+  "paginas": "d725"
+ },
+ "libros-cosidos-tapa-blanda": {
+  "base": 1545.7,
+  "cantidad": 500,
+  "fijo": 0.5,
+  "expCantidad": 0.8,
+  "opciones": {
+   "d611": {
+    "v": {
+     "Estucado Brillo 90 g": [
+      0,
+      -0.065
+     ],
+     "Estucado Brillo 100 g": [
+      0,
+      -0.039
+     ],
+     "Estucado Brillo 115 g": [
+      0,
+      0.0
+     ],
+     "Estucado Brillo 130 g": [
+      0,
+      0.039
+     ],
+     "Estucado Brillo 150 g": [
+      0,
+      0.091
+     ],
+     "Estucado Brillo 170 g": [
+      0,
+      0.143
+     ],
+     "Estucado Mate 90 g": [
+      0,
+      -0.065
+     ],
+     "Estucado Mate 100 g": [
+      0,
+      -0.039
+     ],
+     "Estucado Mate 115 g": [
+      0,
+      0.0
+     ],
+     "Estucado Mate 130 g": [
+      0,
+      0.039
+     ],
+     "Estucado Mate 150 g": [
+      0,
+      0.091
+     ],
+     "Estucado Mate 170 g": [
+      0,
+      0.143
+     ]
+    },
+    "paginas": true
+   },
+   "d629": {
+    "v": {
+     "Estucado Brillo 170 g": [
+      0,
+      -0.065
+     ],
+     "Estucado Brillo 200 g": [
+      0,
+      -0.05
+     ],
+     "Estucado Brillo 250 g": [
+      0,
+      -0.025
+     ],
+     "Estucado Brillo 300 g": [
+      0,
+      0.0
+     ],
+     "Estucado Brillo 350 g": [
+      0,
+      0.025
+     ],
+     "Estucado Mate 170 g": [
+      0,
+      -0.065
+     ],
+     "Estucado Mate 200 g": [
+      0,
+      -0.05
+     ],
+     "Estucado Mate 250 g": [
+      0,
+      -0.025
+     ],
+     "Estucado Mate 300 g": [
+      0,
+      0.0
+     ],
+     "Estucado Mate 350 g": [
+      0,
+      0.025
+     ]
+    }
+   },
+   "d635": {
+    "v": {
+     "Sí": [
+      0,
+      0
+     ],
+     "No": [
+      -0.1,
+      -0.2
+     ]
+    }
+   },
+   "d636": {
+    "v": {
+     "Laminado Brillante": [
+      0,
+      0
+     ],
+     "Laminado Mate": [
+      0,
+      0
+     ]
+    }
+   },
+   "d637": {
+    "v": {
+     "Cara": [
+      0,
+      0
+     ],
+     "Cara/Dorso": [
+      0,
+      0.15
+     ]
+    }
+   }
+  },
+  "numeros": {
+   "d597": {
+    "base": 16.0,
+    "fijo": 0.0219,
+    "variable": 0.0437
+   }
+  },
+  "area": {
+   "ancho": "d595",
+   "alto": "d596",
+   "base": 31080,
+   "exp": 0.85,
+   "max": 700000
+  },
+  "paginas": "d597"
+ },
+ "libros-fresados-tapa-blanda": {
+  "base": 1307.67,
+  "cantidad": 500,
+  "fijo": 0.5,
+  "expCantidad": 0.8,
+  "opciones": {
+   "d670": {
+    "v": {
+     "Estucado Brillo 90 g": [
+      0,
+      -0.065
+     ],
+     "Estucado Brillo 100 g": [
+      0,
+      -0.039
+     ],
+     "Estucado Brillo 115 g": [
+      0,
+      0.0
+     ],
+     "Estucado Brillo 130 g": [
+      0,
+      0.039
+     ],
+     "Estucado Brillo 150 g": [
+      0,
+      0.091
+     ],
+     "Estucado Brillo 170 g": [
+      0,
+      0.143
+     ],
+     "Estucado Mate 90 g": [
+      0,
+      -0.065
+     ],
+     "Estucado Mate 100 g": [
+      0,
+      -0.039
+     ],
+     "Estucado Mate 115 g": [
+      0,
+      0.0
+     ],
+     "Estucado Mate 130 g": [
+      0,
+      0.039
+     ],
+     "Estucado Mate 150 g": [
+      0,
+      0.091
+     ],
+     "Estucado Mate 170 g": [
+      0,
+      0.143
+     ]
+    },
+    "paginas": true
+   },
+   "d688": {
+    "v": {
+     "Estucado Brillo 170 g": [
+      0,
+      -0.065
+     ],
+     "Estucado Brillo 200 g": [
+      0,
+      -0.05
+     ],
+     "Estucado Brillo 250 g": [
+      0,
+      -0.025
+     ],
+     "Estucado Brillo 300 g": [
+      0,
+      0.0
+     ],
+     "Estucado Brillo 350 g": [
+      0,
+      0.025
+     ],
+     "Estucado Mate 170 g": [
+      0,
+      -0.065
+     ],
+     "Estucado Mate 200 g": [
+      0,
+      -0.05
+     ],
+     "Estucado Mate 250 g": [
+      0,
+      -0.025
+     ],
+     "Estucado Mate 300 g": [
+      0,
+      0.0
+     ],
+     "Estucado Mate 350 g": [
+      0,
+      0.025
+     ]
+    }
+   },
+   "d694": {
+    "v": {
+     "Sí": [
+      0,
+      0
+     ],
+     "No": [
+      -0.1,
+      -0.2
+     ]
+    }
+   },
+   "d695": {
+    "v": {
+     "Laminado Brillante": [
+      0,
+      0
+     ],
+     "Laminado Mate": [
+      0,
+      0
+     ]
+    }
+   },
+   "d696": {
+    "v": {
+     "Cara": [
+      0,
+      0
+     ],
+     "Cara/Dorso": [
+      0,
+      0.15
+     ]
+    }
+   }
+  },
+  "numeros": {
+   "d656": {
+    "base": 16.0,
+    "fijo": 0.0219,
+    "variable": 0.0437
+   }
+  },
+  "area": {
+   "ancho": "d654",
+   "alto": "d655",
+   "base": 31080,
+   "exp": 0.85,
+   "max": 700000
+  },
+  "paginas": "d656"
+ },
+ "papel-de-carta": {
+  "base": 33.75,
+  "cantidad": 100,
+  "fijo": 0.6,
+  "expCantidad": 0.7,
+  "opciones": {
+   "d573": {
+    "v": {
+     "Offset de 80 g": [
+      0,
+      0.0
+     ]
+    }
+   }
+  },
+  "numeros": {
+   "d578": {
+    "base": 4.0,
+    "fijo": 0.04,
+    "variable": 0.05
+   }
+  },
+  "area": {
+   "ancho": "d570",
+   "alto": "d571",
+   "base": 63644,
+   "exp": 0.85,
+   "max": 700000
+  }
+ },
+ "mapa-plegado-en-cruz-8-paginas": {
+  "base": 140.19,
+  "cantidad": 300,
+  "fijo": 0.6,
+  "expCantidad": 0.75,
+  "opciones": {
+   "d485": {
+    "v": {
+     "Estucado Brillo 90 g": [
+      0,
+      -0.076
+     ],
+     "Estucado Brillo 100 g": [
+      0,
+      -0.046
+     ],
+     "Estucado Brillo 115 g": [
+      0,
+      0.0
+     ],
+     "Estucado Brillo 130 g": [
+      0,
+      0.046
+     ],
+     "Estucado Mate 90 g": [
+      0,
+      -0.076
+     ],
+     "Estucado Mate 100 g": [
+      0,
+      -0.046
+     ],
+     "Estucado Mate 115 g": [
+      0,
+      0.0
+     ],
+     "Estucado Mate 130 g": [
+      0,
+      0.046
+     ]
+    }
+   }
+  },
+  "numeros": {},
+  "area": {
+   "ancho": "d479",
+   "alto": "d480",
+   "base": 15540,
+   "exp": 0.85,
+   "max": 700000
+  }
+ },
+ "mapa-12-cuerpos": {
+  "base": 598.86,
+  "cantidad": 500,
+  "fijo": 0.65,
+  "expCantidad": 0.75,
+  "opciones": {
+   "d550": {
+    "v": {
+     "Estucado Brillo 90 g": [
+      0,
+      -0.076
+     ],
+     "Estucado Brillo 100 g": [
+      0,
+      -0.046
+     ],
+     "Estucado Brillo 115 g": [
+      0,
+      0.0
+     ],
+     "Estucado Mate 90 g": [
+      0,
+      -0.076
+     ],
+     "Estucado Mate 100 g": [
+      0,
+      -0.046
+     ],
+     "Estucado Mate 115 g": [
+      0,
+      0.0
+     ]
+    }
+   }
+  },
+  "numeros": {},
+  "area": {
+   "ancho": "d544",
+   "alto": "d545",
+   "base": 21000,
+   "exp": 0.85,
+   "max": 700000
+  }
+ },
+ "camisetas-de-colores-serigrafia": {
+  "base": 70.16,
+  "cantidad": 1,
+  "fijo": 0.85,
+  "expCantidad": 0.92,
+  "opciones": {
+   "d1066": {
+    "v": {
+     "XS": [
+      0,
+      0
+     ],
+     "S": [
+      0,
+      0
+     ],
+     "M": [
+      0,
+      0
+     ],
+     "L": [
+      0,
+      0
+     ],
+     "XL": [
+      0,
+      0
+     ],
+     "XXL": [
+      0,
+      0
+     ],
+     "XXXL": [
+      0,
+      0
+     ]
+    }
+   },
+   "d1067": {
+    "v": {
+     "1/0 plástica": [
+      0.0,
+      0.0
+     ],
+     "1/1 plástica": [
+      0.3,
+      0.12
+     ],
+     "2/0 plástica": [
+      0.3,
+      0.12
+     ],
+     "2/2 plástica": [
+      0.9,
+      0.36
+     ],
+     "3/0 plástica": [
+      0.6,
+      0.24
+     ],
+     "3/3 plástica": [
+      1.5,
+      0.6
+     ],
+     "4/0 plástica": [
+      0.9,
+      0.36
+     ],
+     "4/4 plástica": [
+      2.1,
+      0.84
+     ],
+     "5/0 plástica": [
+      1.2,
+      0.48
+     ],
+     "5/5 plástica": [
+      2.7,
+      1.08
+     ],
+     "6/0 plástica": [
+      1.5,
+      0.6
+     ],
+     "6/6 plástica": [
+      3.3,
+      1.32
+     ]
+    }
+   }
+  },
+  "numeros": {}
+ },
+ "camisetas-de-colores-digital": {
+  "base": 33.54,
+  "cantidad": 1,
+  "fijo": 0.35,
+  "expCantidad": 0.95,
+  "opciones": {
+   "d1049": {
+    "v": {
+     "XS": [
+      0,
+      0
+     ],
+     "S": [
+      0,
+      0
+     ],
+     "M": [
+      0,
+      0
+     ],
+     "L": [
+      0,
+      0
+     ],
+     "XL": [
+      0,
+      0
+     ],
+     "XXL": [
+      0,
+      0
+     ],
+     "XXXL": [
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "numeros": {}
+ },
+ "camisetas-blancas-serigrafia": {
+  "base": 69.94,
+  "cantidad": 1,
+  "fijo": 0.85,
+  "expCantidad": 0.92,
+  "opciones": {
+   "d1057": {
+    "v": {
+     "XS": [
+      0,
+      0
+     ],
+     "S": [
+      0,
+      0
+     ],
+     "M": [
+      0,
+      0
+     ],
+     "L": [
+      0,
+      0
+     ],
+     "XL": [
+      0,
+      0
+     ],
+     "XXL": [
+      0,
+      0
+     ],
+     "XXXL": [
+      0,
+      0
+     ]
+    }
+   },
+   "d1058": {
+    "v": {
+     "1/0 plástica": [
+      0.0,
+      0.0
+     ],
+     "1/1 plástica": [
+      0.3,
+      0.12
+     ],
+     "2/0 plástica": [
+      0.3,
+      0.12
+     ],
+     "2/2 plástica": [
+      0.9,
+      0.36
+     ],
+     "3/0 plástica": [
+      0.6,
+      0.24
+     ],
+     "3/3 plástica": [
+      1.5,
+      0.6
+     ],
+     "4/0 plástica": [
+      0.9,
+      0.36
+     ],
+     "4/4 plástica": [
+      2.1,
+      0.84
+     ],
+     "5/0 plástica": [
+      1.2,
+      0.48
+     ],
+     "5/5 plástica": [
+      2.7,
+      1.08
+     ],
+     "6/0 plástica": [
+      1.5,
+      0.6
+     ],
+     "6/6 plástica": [
+      3.3,
+      1.32
+     ]
+    }
+   }
+  },
+  "numeros": {}
+ },
+ "vinilo": {
+  "base": 109.58,
+  "cantidad": 1,
+  "fijo": 0.5,
+  "expCantidad": 0.92,
+  "opciones": {
+   "d953": {
+    "v": {
+     "Vinilo monomérico laminado brillo": [
+      0,
+      0.0
+     ],
+     "Vinilo monomérico laminado mate": [
+      0,
+      0.0
+     ],
+     "Vinilo polimérico laminado brillo": [
+      0,
+      0.125
+     ],
+     "Vinilo polimérico laminado mate": [
+      0,
+      0.125
+     ],
+     "Vinilo mate monomérico": [
+      0,
+      -0.167
+     ],
+     "Vinilo brillo polimérico": [
+      0,
+      -0.042
+     ],
+     "Vinilo brillo monomérico": [
+      0,
+      -0.167
+     ],
+     "Vinilo mate polimérico": [
+      0,
+      -0.042
+     ]
+    }
+   }
+  },
+  "numeros": {},
+  "area": {
+   "ancho": "d950",
+   "alto": "d949",
+   "base": 600000,
+   "exp": 0.95,
+   "max": 30000000
+  }
+ },
+ "lona": {
+  "base": 88.11,
+  "cantidad": 1,
+  "fijo": 0.5,
+  "expCantidad": 0.92,
+  "opciones": {
+   "d1122": {
+    "v": {
+     "Lona Microperforada": [
+      0,
+      0
+     ],
+     "Lona": [
+      0,
+      -0.1
+     ]
+    }
+   }
+  },
+  "numeros": {},
+  "area": {
+   "ancho": "d1124",
+   "alto": "d1125",
+   "base": 600000,
+   "exp": 0.95,
+   "max": 30000000
+  }
+ },
+ "roll-up": {
+  "base": 115.18,
+  "cantidad": 1,
+  "fijo": 0.2,
+  "expCantidad": 0.95,
+  "opciones": {
+   "d1156": {
+    "v": {
+     "85x205": [
+      0,
+      0
+     ],
+     "120x205": [
+      0,
+      0.45
+     ]
+    }
+   }
+  },
+  "numeros": {}
+ },
+ "bolsas-de-papel-digital": {
+  "base": 76.65,
+  "cantidad": 200,
+  "fijo": 0.25,
+  "expCantidad": 0.95,
+  "opciones": {
+   "d1233": {
+    "v": {
+     "22x23x9 Blanca": [
+      0,
+      0.0
+     ],
+     "25x31x11 Blanca": [
+      0,
+      0.396
+     ],
+     "30x29x18 Blanca": [
+      0,
+      0.667
+     ],
+     "32x40x12 Blanca": [
+      0,
+      1.028
+     ],
+     "22x23x9 Kraft": [
+      0,
+      -0.035
+     ],
+     "25x31x11 Kraft": [
+      0,
+      0.341
+     ],
+     "30x29x18 Kraft": [
+      0,
+      0.598
+     ],
+     "32x40x12 Kraft": [
+      0,
+      0.942
+     ]
+    }
+   },
+   "d1230": {
+    "v": {
+     "1 Cara": [
+      0,
+      0
+     ],
+     "2 Caras": [
+      0,
+      0.6
+     ]
+    }
+   }
+  },
+  "numeros": {}
+ },
+ "bolsas-notejido-digital-blanca": {
+  "base": 114.54,
+  "cantidad": 200,
+  "fijo": 0.2,
+  "expCantidad": 0.95,
+  "opciones": {
+   "d1360": {
+    "v": {
+     "34x26x8 Blanca": [
+      0,
+      0.0
+     ],
+     "42x40x10 Blanca": [
+      0,
+      0.633
+     ],
+     "17x40x10 Blanca": [
+      0,
+      -0.008
+     ],
+     "30x40x10 Blanca": [
+      0,
+      0.326
+     ]
+    }
+   },
+   "d1357": {
+    "v": {
+     "1 Cara": [
+      0,
+      0
+     ],
+     "2 Caras": [
+      0,
+      0.6
+     ]
+    }
+   }
+  },
+  "numeros": {}
+ },
+ "carton-pluma": {
+  "base": 131.13,
+  "cantidad": 1,
+  "fijo": 0.45,
+  "expCantidad": 0.92,
+  "opciones": {
+   "d987": {
+    "v": {
+     "Cartón pluma Polimérico Brillo": [
+      0,
+      0.0
+     ],
+     "Cartón pluma Monomérico Brillo": [
+      0,
+      -0.13
+     ],
+     "Cartón pluma Laminado Monomérico Brillo": [
+      0,
+      0.043
+     ],
+     "Cartón pluma Laminado Polimérico Brillo": [
+      0,
+      0.174
+     ],
+     "Cartón pluma Laminado Monomérico Mate": [
+      0,
+      0.043
+     ],
+     "Cartón pluma Laminado Polimérico Mate": [
+      0,
+      0.174
+     ],
+     "Cartón pluma Monomérico Mate": [
+      0,
+      -0.13
+     ],
+     "Cartón pluma Polimérico Mate": [
+      0,
+      0.0
+     ]
+    }
+   }
+  },
+  "numeros": {},
+  "area": {
+   "ancho": "d985",
+   "alto": "d984",
+   "base": 600000,
+   "exp": 0.95,
+   "max": 30000000
+  }
+ },
+ "pvc": {
+  "base": 130.85,
+  "cantidad": 1,
+  "fijo": 0.45,
+  "expCantidad": 0.92,
+  "opciones": {
+   "d1088": {
+    "v": {
+     "PVC Brillo Polimérico": [
+      0,
+      0.0
+     ],
+     "PVC Brillo Monomérico": [
+      0,
+      -0.13
+     ],
+     "PVC Laminado Brillo Monomérico": [
+      0,
+      0.043
+     ],
+     "PVC Laminado Brillo Polimérico": [
+      0,
+      0.174
+     ],
+     "PVC Laminado Mate Monomérico": [
+      0,
+      0.043
+     ],
+     "PVC Laminado Mate Polimérico": [
+      0,
+      0.174
+     ],
+     "PVC Mate Monomérico": [
+      0,
+      -0.13
+     ],
+     "PVC Mate Polimérico": [
+      0,
+      0.0
+     ]
+    }
+   }
+  },
+  "numeros": {},
+  "area": {
+   "ancho": "d1090",
+   "alto": "d1091",
+   "base": 600000,
+   "exp": 0.95,
+   "max": 30000000
+  }
+ },
+ "tarjeta-de-visita-troquelada": {
+  "base": 269.79,
+  "cantidad": 100,
+  "fijo": 0.8,
+  "expCantidad": 0.75,
+  "opciones": {
+   "d932": {
+    "v": {
+     "Estucado Brillo 300 g": [
+      0,
+      0.0
+     ],
+     "Estucado Brillo 350 g": [
+      0,
+      0.042
+     ],
+     "Estucado Mate 300 g": [
+      0,
+      0.0
+     ],
+     "Estucado Mate 350 g": [
+      0,
+      0.042
+     ]
+    }
+   },
+   "d905": {
+    "v": {
+     "Troquel Pequeño": [
+      0,
+      0
+     ]
+    }
+   },
+   "d931": {
+    "v": {
+     "Sí": [
+      0,
+      0
+     ],
+     "No": [
+      -0.1,
+      -0.2
+     ]
+    }
+   },
+   "d930": {
+    "v": {
+     "Laminado Brillante": [
+      0,
+      0
+     ],
+     "Laminado Mate": [
+      0,
+      0
+     ]
+    }
+   },
+   "d909": {
+    "v": {
+     "Cara": [
+      0,
+      0
+     ],
+     "Cara/Dorso": [
+      0,
+      0.15
+     ]
+    }
+   }
+  },
+  "numeros": {
+   "d919": {
+    "base": 4.0,
+    "fijo": 0.04,
+    "variable": 0.05
+   },
+   "d918": {
+    "base": 0.0,
+    "fijo": 0.04,
+    "variable": 0.05
+   }
+  },
+  "area": {
+   "ancho": "d935",
+   "alto": "d934",
+   "base": 4675,
+   "exp": 0.85,
+   "max": 700000
+  }
+ },
+ "bolsas-de-tela-algodon-serigrafia": {
+  "base": 353.23,
+  "cantidad": 200,
+  "fijo": 0.25,
+  "expCantidad": 0.92,
+  "opciones": {
+   "d1297": {
+    "v": {
+     "38x42 Crudo": [
+      0,
+      0.0
+     ],
+     "45x36x13 Crudo": [
+      0,
+      0.216
+     ]
+    }
+   },
+   "d1296": {
+    "v": {
+     "1/0 plástica": [
+      0.0,
+      0.0
+     ],
+     "1/1 plástica": [
+      0.3,
+      0.12
+     ],
+     "2/0 plástica": [
+      0.3,
+      0.12
+     ],
+     "2/2 plástica": [
+      0.9,
+      0.36
+     ],
+     "3/0 plástica": [
+      0.6,
+      0.24
+     ],
+     "3/3 plástica": [
+      1.5,
+      0.6
+     ],
+     "4/0 plástica": [
+      0.9,
+      0.36
+     ],
+     "4/4 plástica": [
+      2.1,
+      0.84
+     ],
+     "5/0 plástica": [
+      1.2,
+      0.48
+     ],
+     "5/5 plástica": [
+      2.7,
+      1.08
+     ],
+     "6/0 plástica": [
+      1.5,
+      0.6
+     ],
+     "6/6 plástica": [
+      3.3,
+      1.32
+     ]
+    }
+   }
+  },
+  "numeros": {}
+ },
+ "bolsa-notejido-serigrafia": {
+  "base": 193.23,
+  "cantidad": 200,
+  "fijo": 0.35,
+  "expCantidad": 0.92,
+  "opciones": {
+   "d1392": {
+    "v": {
+     "34x26x8 Blanca": [
+      0,
+      0.0
+     ],
+     "42x40x10 Blanca": [
+      0,
+      0.633
+     ],
+     "17x40x10 Blanca": [
+      0,
+      -0.008
+     ],
+     "30x40x10 Blanca": [
+      0,
+      0.326
+     ],
+     "34x26x8 Negra": [
+      0,
+      0.056
+     ],
+     "42x40x10 Negra": [
+      0,
+      0.74
+     ],
+     "17x40x10 Burdeos": [
+      0,
+      0.048
+     ],
+     "17x40x10 Negra": [
+      0,
+      0.048
+     ],
+     "30x40x10 Negra": [
+      0,
+      0.408
+     ]
+    }
+   },
+   "d1391": {
+    "v": {
+     "1/0 plástica": [
+      0.0,
+      0.0
+     ],
+     "1/1 plástica": [
+      0.3,
+      0.12
+     ],
+     "2/0 plástica": [
+      0.3,
+      0.12
+     ],
+     "2/2 plástica": [
+      0.9,
+      0.36
+     ],
+     "3/0 plástica": [
+      0.6,
+      0.24
+     ],
+     "3/3 plástica": [
+      1.5,
+      0.6
+     ],
+     "4/0 plástica": [
+      0.9,
+      0.36
+     ],
+     "4/4 plástica": [
+      2.1,
+      0.84
+     ],
+     "5/0 plástica": [
+      1.2,
+      0.48
+     ],
+     "5/5 plástica": [
+      2.7,
+      1.08
+     ],
+     "6/0 plástica": [
+      1.5,
+      0.6
+     ],
+     "6/6 plástica": [
+      3.3,
+      1.32
+     ]
+    }
+   }
+  },
+  "numeros": {}
+ },
+ "bolsa-de-papel-serigrafia": {
+  "base": 165.73,
+  "cantidad": 200,
+  "fijo": 0.4,
+  "expCantidad": 0.92,
+  "opciones": {
+   "d1265": {
+    "v": {
+     "22x23x9 Blanca": [
+      0,
+      0.0
+     ],
+     "25x31x11 Blanca": [
+      0,
+      0.396
+     ],
+     "30x29x18 Blanca": [
+      0,
+      0.667
+     ],
+     "32x40x12 Blanca": [
+      0,
+      1.028
+     ],
+     "22x23x9 Kraft": [
+      0,
+      -0.035
+     ],
+     "25x31x11 Kraft": [
+      0,
+      0.341
+     ],
+     "30x29x18 Kraft": [
+      0,
+      0.598
+     ],
+     "32x40x12 Kraft": [
+      0,
+      0.942
+     ]
+    }
+   },
+   "d1264": {
+    "v": {
+     "1/0 laca": [
+      0.0,
+      0.0
+     ],
+     "1/1 laca": [
+      0.3,
+      0.12
+     ],
+     "2/0 laca": [
+      0.3,
+      0.12
+     ],
+     "2/2 laca": [
+      0.9,
+      0.36
+     ],
+     "3/0 laca": [
+      0.6,
+      0.24
+     ],
+     "3/3 laca": [
+      1.5,
+      0.6
+     ],
+     "4/0 laca": [
+      0.9,
+      0.36
+     ],
+     "4/4 laca": [
+      2.1,
+      0.84
+     ],
+     "5/0 laca": [
+      1.2,
+      0.48
+     ],
+     "5/5 laca": [
+      2.7,
+      1.08
+     ],
+     "6/0 laca": [
+      1.5,
+      0.6
+     ],
+     "6/6 laca": [
+      3.3,
+      1.32
+     ]
+    }
+   }
+  },
+  "numeros": {}
+ },
+ "bolsas-de-tela-algodon-digital": {
+  "base": 1045.56,
+  "cantidad": 200,
+  "fijo": 0.05,
+  "expCantidad": 0.95,
+  "opciones": {
+   "d1329": {
+    "v": {
+     "38x42 Crudo": [
+      0,
+      0.0
+     ],
+     "45x36x13 Crudo": [
+      0,
+      0.216
+     ]
+    }
+   },
+   "d1326": {
+    "v": {
+     "1 Cara": [
+      0,
+      0
+     ],
+     "2 Caras": [
+      0,
+      0.6
+     ]
+    }
+   }
+  },
+  "numeros": {}
+ },
+ "papel-fotografico-muppi": {
+  "base": 76.38,
+  "cantidad": 1,
+  "fijo": 0.5,
+  "expCantidad": 0.92,
+  "opciones": {
+   "d1188": {
+    "v": {
+     "Papel fotográfico": [
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "numeros": {},
+  "area": {
+   "ancho": "d1190",
+   "alto": "d1191",
+   "base": 600000,
+   "exp": 0.95,
+   "max": 30000000
+  }
+ },
+ "camisetas-blancas-digital": {
+  "base": 26.03,
+  "cantidad": 1,
+  "fijo": 0.4,
+  "expCantidad": 0.95,
+  "opciones": {
+   "d1028": {
+    "v": {
+     "XS": [
+      0,
+      0
+     ],
+     "S": [
+      0,
+      0
+     ],
+     "M": [
+      0,
+      0
+     ],
+     "L": [
+      0,
+      0
+     ],
+     "XL": [
+      0,
+      0
+     ],
+     "XXL": [
+      0,
+      0
+     ],
+     "XXXL": [
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "numeros": {}
+ }
+}

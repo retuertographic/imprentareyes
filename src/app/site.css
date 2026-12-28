@@ -195,11 +195,18 @@
 .ir-summary { position: sticky; top: 100px; display: grid; gap: 10px; }
 .ir-summary-box { padding: 28px 24px; border-radius: 24px; background: #f2f2f2; }
 .ir-summary h2 { margin-bottom: 14px; font-size: 24px; font-weight: 700; line-height: 28px; }
-.ir-summary-list { max-height: max(160px, calc(100vh - 480px)); overflow-y: auto; font-size: 14px; line-height: 22px; }
+.ir-summary-list { max-height: max(160px, calc(100vh - 600px)); overflow-y: auto; font-size: 14px; line-height: 22px; }
 .ir-summary dl > div { display: flex; justify-content: space-between; gap: 12px; margin-bottom: 6px; line-height: 20px; }
 .ir-summary dt { flex: 0 1 auto; }
 .ir-summary dd { max-width: 62%; font-weight: 600; text-align: right; overflow-wrap: anywhere; }
-.ir-summary-box > p { margin-top: 10px; padding-top: 14px; border-top: 2px solid #d6d6d6; font-size: 14px; line-height: 20px; }
+.ir-price { display: grid; gap: 2px; margin-top: 10px; padding-top: 14px; border-top: 2px solid #d6d6d6; }
+.ir-price span, .ir-price-inline span { font-size: 14px; line-height: 20px; }
+.ir-price b { font-size: 32px; font-weight: 700; line-height: 38px; color: var(--ir-pink); }
+.ir-price small { font-size: 14px; line-height: 20px; }
+.ir-quote .ir-price { margin: 0 0 24px; padding: 0 0 20px; border: 0; border-bottom: 2px solid #d6d6d6; }
+.ir-item-price { margin-top: 6px; font-size: 18px; font-weight: 700; }
+.ir-price-inline { display: none; }
+.ir-summary-box > p { margin-top: 10px; font-size: 14px; line-height: 20px; }
 .ir-added { min-height: 24px; text-align: center; font-size: 15px; }
 
 /* Lista de presupuesto */
@@ -318,6 +325,8 @@
   .ir-banner h1 { margin-inline: auto; font-size: 32px; line-height: 40px; }
   .ir-product { grid-template-columns: 1fr; margin-bottom: 80px; }
   .ir-summary { position: static; }
+  .ir-price-inline { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-top: 20px; padding: 14px 20px; border-radius: 16px; background: #f2f2f2; }
+  .ir-price-inline b { font-size: 24px; color: var(--ir-pink); }
   .ir-summary-list { max-height: none; }
   .ir-two, .ir-contact, .ir-quote { grid-template-columns: minmax(0, 1fr); margin-bottom: 80px; }
   .ir-two-eyebrow { margin-top: 48px; }

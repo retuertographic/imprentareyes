@@ -3,6 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
+import { euros } from "@/lib/pricing";
 import { clearQuote, describeItem, removeFromQuote, useQuoteList } from "@/lib/quote";
 import { PrivacyCheck } from "./privacy-check";
 import { SendActions, line, lines, text } from "./send-actions";
@@ -19,6 +20,10 @@ export function QuoteList() {
       </div>
     );
   }
+  const total = items.reduce((sum, i) => sum + (i.price ?? 0), 0);
+  const unpriced = items.filter((i) => typeof i.price !== "number").length;
+  const totalLabel = `${euros(total)}${unpriced ? ` + ${unpriced} a consultar` : ""}`;
+  const priceLabel = (price?: number | null) => (typeof price === "number" ? euros(price) : "A consultar");
   return (
     <div className="ir-container ir-quote">
       <ul>
@@ -28,12 +33,18 @@ export function QuoteList() {
             <div>
               <h2><Link href={i.path}>{i.name}</Link></h2>
               <dl>{i.details.map(([k, v]) => <div key={k}><dt>{k}:</dt> <dd>{v}</dd></div>)}</dl>
+              <p className="ir-item-price">{priceLabel(i.price)}</p>
               <button type="button" className="ir-link" aria-label={`Quitar ${i.name}`} onClick={() => removeFromQuote(i.id)}>Quitar</button>
             </div>
           </li>
         ))}
       </ul>
       <form className="ir-form" onSubmit={(e) => e.preventDefault()}>
+        <div className="ir-price" role="status">
+          <span>Total orientativo</span>
+          <b>{totalLabel}</b>
+          <small>Impuestos incluidos. Sin diseño ni envíos fuera de Tenerife. Te confirmamos el precio final.</small>
+        </div>
         <h2>Tus datos</h2>
         <div className="ir-fields">
           <div><label htmlFor="q-nombre">Nombre</label><input id="q-nombre" name="nombre" autoComplete="name" required /></div>
@@ -47,7 +58,8 @@ export function QuoteList() {
           onSent={() => setSent(true)}
           build={(f) => lines(
             `Hola, Imprenta Reyes. Quiero presupuesto para ${items.length === 1 ? "este producto" : `estos ${items.length} productos`}:`, "",
-            items.map((i, n) => `${n + 1}. ${describeItem(i)}`).join("\n\n"), "",
+            items.map((i, n) => `${n + 1}. ${describeItem(i)}\n- Precio orientativo en la web: ${priceLabel(i.price)}`).join("\n\n"), "",
+            `Total orientativo: ${totalLabel}`, "",
             "Mis datos:", line("Nombre", text(f, "nombre")), line("Empresa", text(f, "empresa")), line("Teléfono", text(f, "telefono")), line("Comentario", text(f, "notas")),
           )}
         />

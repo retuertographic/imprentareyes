@@ -8,7 +8,7 @@ const link = (name: string, path: string, note = "") => `- [${name}](${absoluteU
 export function GET() {
   const text = [
     "# Imprenta Reyes", "",
-    "> Imprenta digital y offset en Santa Cruz de Tenerife. Los pedidos se configuran en la web y se piden por WhatsApp o email, con presupuesto sin compromiso.", "",
+    "> Imprenta digital y offset en Santa Cruz de Tenerife. Los pedidos se configuran en la web, con precio orientativo al momento, y se piden por WhatsApp o email, con presupuesto sin compromiso.", "",
     `- Dirección: ${ADDRESS.join(", ")}`,
     `- Teléfono: +34 ${CONTACT.phoneLabel} · WhatsApp: +34 ${CONTACT.whatsappLabel} · Email: ${CONTACT.email}`,
     "- Horario: lunes a viernes, de 8:00 a 15:00",

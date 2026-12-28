@@ -1,3 +1,4 @@
+import { tarifaOf } from "@/lib/pricing";
 import Image from "next/image";
 import { Configurator } from "@/components/sites/imprentareyes/configurator";
 import { ProductTabs } from "@/components/sites/imprentareyes/product-tabs";
@@ -30,7 +31,7 @@ export default async function Page({ params }: Props) {
       <Breadcrumbs items={[...crumbs.map((x) => ({ name: x.name, href: x.path })), { name: p.name }]} />
       <JsonLd data={crumbsLd([...crumbs, { name: p.name, path: p.path }])} />
       <JsonLd data={{ "@context": "https://schema.org", "@type": "Service", name: p.name, description: p.short, image: absoluteUrl(encodeURI(p.image)), url: absoluteUrl(p.path), category: c.name, areaServed: "Canarias", provider: { "@id": BUSINESS_ID } }} />
-      <Configurator product={{ name: p.name, path: p.path, image: p.image, fields: p.fields, quantity: p.quantity, delivery: p.delivery }}>
+      <Configurator tarifa={tarifaOf(p.slug)} product={{ name: p.name, path: p.path, image: p.image, fields: p.fields, quantity: p.quantity, delivery: p.delivery }}>
         <h1 className="ir-product-name">{p.name}</h1>
         <div className="ir-product-info">
           <div className="ir-gallery" {...(p.images.length > 1 ? { tabIndex: 0, role: "group", "aria-label": "Fotos del producto" } : {})}>

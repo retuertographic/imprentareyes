@@ -1,10 +1,10 @@
-"""Tarifa orientativa. Fuente única de la web y de la hoja de cálculo.
+"""Tarifa de precios. Fuente única de la web y de la hoja de cálculo. scripts/ajustar.py la calcula con los precios reales.
 
-  python3 scripts/tarifas.py estimar  base.json     crea src/content/tarifas.json a partir de los precios publicados
-  python3 scripts/tarifas.py exportar hoja.xlsx     crea la hoja con una pestaña y sus fórmulas por producto
-  python3 scripts/tarifas.py importar hoja.xlsx     lleva a la web los precios y coeficientes editados en la hoja
+  python3 scripts/tarifas.py exportar hoja.xlsx     crea la hoja editable, con una pestaña por producto
+  python3 scripts/tarifas.py importar hoja.xlsx     lleva a la web los precios editados en la hoja
 
-Total = base × [ fijo × (1 + Σ ajustes fijos) + (1 − fijo) × (cantidad/cantidad base)^expC × (área/área base)^expA × (1 + Σ ajustes variables) ]
+Total = (precio de la medida para esa cantidad + suplementos de las opciones) × (1 + recargo)
+Entre dos cantidades comprobadas se interpola. Donde la web original da error, el precio es None (a consultar).
 """
 import json, re, sys
 from pathlib import Path
@@ -13,20 +13,6 @@ ROOT = Path(__file__).resolve().parent.parent / "src/content"
 PRODUCTS = json.loads((ROOT / "products.json").read_text())
 TARIFAS = ROOT / "tarifas.json"
 SIZES = {"DIN A3": (297, 420), "DIN A4": (210, 297), "DIN A5": (148, 210), "DIN A6": (105, 148), "DIN A7": (74, 105), "DIN A8": (52, 74)}
-
-# Estimaciones por producto: parte fija, exponente de cantidad, peso del papel en la parte variable.
-P = {
-    "diptico": (.55, .72, .35), "triptico": (.55, .72, .35), "cuadripticos": (.55, .72, .35), "flyer": (.6, .68, .35), "postales": (.6, .72, .3),
-    "carpetas-con-solapa": (.7, .75, .35), "carpetas-dipticas": (.6, .75, .35), "abanico": (.75, .75, .3), "salva-manteles": (.5, .72, 0),
-    "pegatinas": (.8, .75, 0), "pegatinas-troqueladas": (.8, .75, 0), "cartel-a3": (.5, .8, .3), "posavasos": (.75, .72, 0), "papel-de-carta": (.6, .7, 0),
-    "tarjeta-de-visita-estandar": (.65, .7, .25), "tarjeta-de-visita-troquelada": (.8, .75, .25), "mapa-plegado-en-cruz-8-paginas": (.6, .75, .35), "mapa-12-cuerpos": (.65, .75, .35),
-    "revista-grapada": (.55, .78, .3), "revista-fresada": (.55, .78, .3), "libros-cosidos-tapa-blanda": (.5, .8, .3), "libros-fresados-tapa-blanda": (.5, .8, .3),
-    "camisetas-de-colores-serigrafia": (.85, .92, 0), "camisetas-blancas-serigrafia": (.85, .92, 0), "camisetas-de-colores-digital": (.35, .95, 0), "camisetas-blancas-digital": (.4, .95, 0),
-    "vinilo": (.5, .92, 0), "lona": (.5, .92, 0), "papel-fotografico-muppi": (.5, .92, 0), "carton-pluma": (.45, .92, 0), "pvc": (.45, .92, 0), "roll-up": (.2, .95, 0),
-    "bolsas-de-papel-digital": (.25, .95, 0), "bolsas-notejido-digital-blanca": (.2, .95, 0), "bolsas-de-tela-algodon-digital": (.05, .95, 0),
-    "bolsas-de-tela-algodon-serigrafia": (.25, .92, 0), "bolsa-notejido-serigrafia": (.35, .92, 0), "bolsa-de-papel-serigrafia": (.4, .92, 0),
-}
-LARGE = {"vinilo", "lona", "papel-fotografico-muppi", "carton-pluma", "pvc"}
 
 
 def size(option):
@@ -45,111 +31,148 @@ def grams(option):
     return int(re.search(r"(\d+) g", option)[1])
 
 
-def material(option):
-    return 1 + .15 * ("polimérico" in option.lower()) + .2 * ("laminado" in option.lower())
-
-
-def bag(option):
-    n = [int(x) for x in re.findall(r"\d+", option)] + [0]
-    extra = {"Kraft": -.05, "Negra": .08, "Burdeos": .08}.get(option.split()[-1], 0)
-    return (n[0] + n[2]) * n[1] * (1 + extra)
-
-
-def inks(option):
-    return sum(int(x) for x in re.match(r"(\d)/(\d)", option).groups())
-
-
-def adjust(field, option, weight):
-    """(ajuste fijo, ajuste variable) de una opción respecto a la opción inicial."""
-    label, base = field["label"], field["value"]
-    if label.startswith("Papel"):
-        w = weight if label != "Papel de portada" else .15
-        return 0, w * (grams(option) / grams(base) - 1)
-    if label == "Material" and "x" not in base:
-        if base.startswith("Lona"):
-            return 0, 0 if option == base else -.1
-        return 0, (material(option) / material(base) - 1) if "fotográfico" not in base else 0
-    if label == "Material":
-        return 0, 0 if option == base else .45
-    if label == "Tamaño":
-        return 0, .7 * (bag(option) / bag(base) - 1)
-    if label == "Tinta":
-        d = inks(option) - inks(base)
-        return .3 * d, .12 * d
-    if label == "Impresión":
-        return 0, 0 if option == base else .6
-    if label == "Tamaño del troquel":
-        return {"Troquel Pequeño": 0, "Troquel Mediano": .1, "Troquel Grande": .2}[option], 0
-    if label == "Plastificado" and option != base:
-        return (.1, .35) if option == "Sí" else (-.1, -.2)
-    if label == "Caras plastificadas" and option != base:
-        return 0, .15 if "Dorso" in option else -.15
-    return 0, 0
-
-
-def estimate(path):
-    published = json.loads(Path(path).read_text())
-    out = {}
-    for p in PRODUCTS:
-        slug = p["slug"]
-        fixed, exp_q, weight = P[slug]
-        by_label = {f["label"].replace(" visual", ""): f for f in p["fields"]}
-        t = {"base": published[slug]["precio"], "cantidad": published[slug]["cantidad"], "fijo": fixed, "expCantidad": exp_q, "opciones": {}, "numeros": {}}
-        assert t["cantidad"] == p["quantity"]["value"], slug
-        if "Ancho" in by_label:
-            w, h = by_label["Ancho"], by_label.get("Largo") or by_label["Alto"]
-            med = by_label.get("Medida")
-            bw, bh = size(med["value"]) if med else (float(w["value"]), float(h["value"]))
-            t["area"] = {"ancho": w["id"], "alto": h["id"], "base": round(bw * bh), "exp": .95 if slug in LARGE else .85, "max": 30_000_000 if slug in LARGE else 700_000}
-            if med:
-                t["area"] |= {"medida": med["id"], "medidas": {o: list(size(o)) for o in med["options"] if size(o)}}
-        for f in p["fields"]:
-            if f["type"] == "select" and f["label"] != "Medida":
-                o = {"v": {k: [round(x, 3) for x in adjust(f, k, weight)] for k in f["options"]}}
-                if f["label"] == "Papel interior":
-                    o["paginas"] = True
-                t["opciones"][f["id"]] = o
-            elif f["label"].startswith("Tintas"):
-                t["numeros"][f["id"]] = {"base": float(f["value"]), "fijo": .04, "variable": .05}
-            elif f["label"] == "Páginas":
-                t["numeros"][f["id"]] = {"base": float(f["value"]), "fijo": round(.35 / 16, 4), "variable": round(.7 / 16, 4)}
-                t["paginas"] = f["id"]
-        out[slug] = t
-    save(out)
-
-
 def save(data):
-    TARIFAS.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n")
+    text = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
+    TARIFAS.write_text(re.sub(r'(?<=[}]),(?="[a-z0-9-]+":\{"curvas")', ",\n", text) + "\n")
     print(len(data), "productos")
+
+
+def at(points, qty, extend=False):
+    """Valor de una curva [[cantidad, euros|None], …]. Con extend, sigue la última pendiente hasta el doble de lo medido."""
+    for q, y in points:
+        if q == qty:
+            return y
+    if len(points) == 1:
+        return points[0][1] if extend else None
+    if qty > points[-1][0] and not extend:
+        return None
+    if extend and qty > points[-1][0]:
+        points = [p for p in points if p[1] is not None]
+        if not points or qty > 2 * points[-1][0]:
+            return None
+        if len(points) < 2:
+            return points[0][1]
+    (xa, ya), (xb, yb) = next((s for s in zip(points, points[1:]) if qty <= s[1][0]), points[-2:])
+    return None if ya is None or yb is None else ya + (yb - ya) * (qty - xa) / (xb - xa)
+
+
+def shown(p, values):
+    return {f["id"] for f in p["fields"] if not f.get("showIf") or values[f["showIf"]["id"]] == f["showIf"]["value"]}
+
+
+def base_of(t, qty, values):
+    """(precio de la medida, área respecto a la inicial)."""
+    curves, m = t["curvas"], t.get("medida")
+    if not m:
+        return at(curves[0]["p"], qty), 1
+    ref = curves[0]["w"] * curves[0]["h"]
+    name = values.get(m.get("campo"))
+    for c in curves:
+        if name and c.get("n") == name:
+            return at(c["p"], qty), c["w"] * c["h"] / ref
+    if "ancho" not in m:
+        return None, 1
+    w, h = float(values[m["ancho"]]), float(values[m["alto"]])
+    for c in curves:
+        if (w, h) == (c["w"], c["h"]):
+            return at(c["p"], qty), w * h / ref
+    # Medida libre: se sitúa entre las medidas comprobadas por el papel que gasta cada pieza
+    use = lambda w, h: spend(w, h, m.get("pliego"))
+    sizes = sorted(((use(c["w"], c["h"]), c) for c in curves), key=lambda x: (x[0] or 9e9, x[1]["w"] * x[1]["h"]))
+    mine = use(w, h)
+    if not m.get("pliego") or mine is None or sizes[0][0] is None:
+        use = lambda w, h: w * h
+        sizes, mine = sorted(((use(c["w"], c["h"]), c) for c in curves), key=lambda x: x[0]), w * h
+        if mine > sizes[-1][0]:
+            return None, mine / ref
+    ratio = mine / (use(curves[0]["w"], curves[0]["h"]) or mine)
+    top = next((i for i, (x, _) in enumerate(sizes) if x is None or mine <= x), None)
+    if top is None:
+        return None, ratio
+    xb, b = sizes[top]
+    if xb == mine or top == 0:
+        return at(b["p"], qty), ratio
+    if xb is None:
+        return None, ratio
+    xa, a = sizes[top - 1]
+    ya, yb = at(a["p"], qty), at(b["p"], qty)
+    return (None if ya is None or yb is None else ya + (yb - ya) * (mine - xa) / (xb - xa)), ratio
+
+
+def spend(w, h, sheet):
+    """Parte de pliego que gasta una pieza (1 / piezas que caben), o None si no cabe."""
+    if not sheet:
+        return None
+    W, H, gap = sheet
+    n = 0
+    for a, c in ((w + gap, h + gap), (h + gap, w + gap)):
+        for k in range(int(H // c) + 1):
+            n = max(n, int(W // a) * k + int(W // c) * int((H - k * c) // a))
+    return 1 / n if n else None
+
+
+def extra(o, qty, value, ratio):
+    """Suplemento de una opción. Lo que crece con la cantidad crece también con la medida."""
+    def one(points):
+        if points is None:
+            return None
+        y = at(points, qty, True)
+        first = points[0][1]
+        return None if y is None or first is None else first + (y - first) * ratio
+    if not o.get("numero"):
+        return one(o["v"].get(value))
+    levels = sorted((float(k), v) for k, v in o["v"].items())
+    x = float(value)
+    for k, v in levels:
+        if k == x:
+            return one(v)
+    if x < levels[0][0] or x > levels[-1][0]:
+        return None
+    (a, va), (b, vb) = next(s for s in zip(levels, levels[1:]) if x < s[1][0])
+    ya, yb = one(va), one(vb)
+    return None if ya is None or yb is None else ya + (yb - ya) * (x - a) / (b - a)
+
+
+def ink_key(t, values):
+    """«cara/dorso» comprobado que corresponde: si falta, el siguiente número de tintas."""
+    v = t["opciones"]["tintas"]["v"]
+    a, b = (int(float(values[i])) for i in t["tintas"])
+    return next((k for x in range(a, 5) for y in range(b, 5) if (k := f"{x}/{y}") in v and (b or not y)), "")
+
+
+def raw(p, t, qty, values):
+    total, ratio = base_of(t, qty, values)
+    if total is None:
+        return None
+    if t.get("medida", {}).get("fijo"):
+        ratio = min(ratio, 1)
+    base, seen = total, shown(p, values)
+    if t.get("tintas"):
+        y = extra(t["opciones"]["tintas"], qty, ink_key(t, values), ratio)
+        if y is None:
+            return None
+        total += y
+    for i, o in t["opciones"].items():
+        if i in seen:
+            pages = float(values[o["paginas"][0]]) / o["paginas"][1] if o.get("paginas") else 1
+            y = extra(o, qty, values[i], ratio * pages)
+            if y is None:
+                return None
+            total += y
+    return total if total >= .4 * base else None  # demasiados descuentos juntos: a consultar
 
 
 def price(p, t, qty, values):
     """Mismo cálculo que src/lib/pricing.ts; se usa en las comprobaciones."""
-    fields = {f["id"]: f for f in p["fields"]}
-    fx = va = 0
-    for i, o in t["opciones"].items():
-        s = fields[i].get("showIf")
-        if s and values[s["id"]] != s["value"]:
-            continue
-        a, b = o["v"][values[i]]
-        fx, va = fx + a, va + b * (float(values[t["paginas"]]) / t["numeros"][t["paginas"]]["base"] if o.get("paginas") else 1)
-    for i, n in t["numeros"].items():
-        d = float(values[i]) - n["base"]
-        fx, va = fx + d * n["fijo"], va + d * n["variable"]
-    k = 1
-    if a := t.get("area"):
-        w, h = a.get("medidas", {}).get(values.get(a.get("medida")), (values[a["ancho"]], values[a["alto"]]))
-        area = float(w) * float(h)
-        if area > a["max"]:
-            return None
-        k = (area / a["base"]) ** a["exp"]
-    return round(t["base"] * (t["fijo"] * (1 + fx) + (1 - t["fijo"]) * (qty / t["cantidad"]) ** t["expCantidad"] * k * (1 + va)) + 1e-9, 2)
+    seen, start = shown(p, values), {f["id"]: f["value"] for f in p["fields"]}
+    num = lambda x: x.replace(".", "", 1).isdigit()
+    same = lambda a, b: a == b or num(a) and num(b) and float(a) == float(b)
+    y = next((x[2] for x in t["exactos"] if x[0] == qty and all(same(values[i], x[1].get(i, start[i])) for i in seen)), 0)
+    if y == 0:
+        y = raw(p, t, qty, values)
+    return None if y is None else round(y * (1 + t["recargo"]) + 1e-9, 2)
 
 
 if __name__ == "__main__":
-    command, path = sys.argv[1:3]
-    if command == "estimar":
-        estimate(path)
-    else:
-        import tarifas_hoja
-        tarifas_hoja.run(command, path)
+    import tarifas_hoja
+    tarifas_hoja.run(*sys.argv[1:3])
